@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(git commit:*)",
+      "Bash(git commit *)",
+      "Bash(git push:*)",
+      "Bash(git push *)",
+      "Bash(git add:*)",
+      "Bash(git add *)",
+      "Bash(git reset:*)",
+      "Bash(git reset *)",
+      "Bash(git rebase:*)",
+      "Bash(git rebase *)",
+      "Bash(git clean:*)",
+      "Bash(git clean *)",
+      "Bash(git remote:*)",
+      "Bash(git remote *)",
+      "Bash(gh:*)",
+      "Bash(gh *)",
+      "Read(./.env)",
+      "Read(./.env.*)"
+    ],
+    "allow": [
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)"
+    ]
+  }
+}

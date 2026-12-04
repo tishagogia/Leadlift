@@ -1,0 +1,47 @@
+# Progress log (Claude's memory; update after every task)
+
+## Current status
+- Project name: Leadlift (DECIDED 2026-12-03, see `docs/adr/0001-project-name.md`)
+- Phase: 0 not started; Claude's part of Step 0 (setup checks) is done
+- Next action: Tisha renames the folder to `leadlift`, runs `git init`, finishes the manual steps below, commits the setup, then says "Start Phase 0, task P0.1"
+
+## Completed tasks
+| Date | Phase.Task | What was done | Tests | Suggested commit message |
+|---|---|---|---|---|
+| 2026-12-03 | Step 0 setup | Read the docs, tested the git commit block, checked folders, added `spikes/.gitkeep` | `git commit` refused by permissions (PASS); no code, so no pytest | `Add project kit and Phase 0 spikes folder` |
+| 2026-12-03 | Rename | Project renamed to Leadlift in all searchable files; HubSpot marker is now `[leadlift:<id>]`; ADR 0001 added | Old-name search: only ADR 0001 and the CLAUDE.md Naming line match (PASS; `.env.example` not searched) | `Rename project to Leadlift and add ADR 0001` |
+
+### 2026-12-03: Rename to Leadlift
+- What I did: changed the titles in CLAUDE.md and SPEC.md, added the tagline and Naming line, changed the HubSpot marker in SPEC.md and the Phase 0 playbook, and wrote ADR 0001. Tisha approved the plan and the marker change, and created the GitHub repo `Leadlift`.
+- Why it matters: one consistent name before any code, database or HubSpot record uses it.
+- How to check it: search for the old name in CLAUDE.md, docs, .claude, .gitignore and spikes; only ADR 0001 and the CLAUDE.md Naming line should match.
+- Files changed: `CLAUDE.md`, `docs/SPEC.md`, `docs/playbook/phase-0.md`, `docs/adr/0001-project-name.md`, `docs/PROGRESS.md`
+- What is next: rename the folder, `git init`, first commit, manual steps, then P0.1
+- Suggested commit message: `Rename project to Leadlift and add ADR 0001`
+
+### 2026-12-03: Step 0 setup
+- What I did: tried `git commit --allow-empty -m test` once through the Bash tool; the permission system refused it. Confirmed the Phase 0 folders exist (`docs/adr`, `docs/phase-reports`, `docs/playbook`, `spikes`). Added `spikes/.gitkeep` because git does not track empty folders. Phase 1+ folders were deliberately not created.
+- Why it matters: only Tisha makes commits, and the folder is ready for the spikes.
+- How to check it: `ls -A spikes` (shows `.gitkeep`)
+- Files changed: `spikes/.gitkeep`, `docs/PROGRESS.md`
+- What is next: manual steps below, then P0.1
+- Suggested commit message: `Add project kit and Phase 0 spikes folder`
+
+## Open questions / blockers
+- The folder is not a git repository yet: run `git init`.
+- The deny rules in `.claude/settings.json` name only the Bash tool. Commits through other tools (for example PowerShell) or other spellings (for example `git -C . commit`) are UNVERIFIED. CLAUDE.md still forbids them.
+- `.env.example` exists, but a read that included it was denied and the rule `Read(./.env.*)` covers it, so Claude has not checked its contents.
+
+## Things I must do by hand
+- [x] Create the GitHub repo `Leadlift`
+- [ ] Rename the local folder to `leadlift`
+- [ ] Check `.env.example` for the old name (Claude cannot read it)
+- [ ] `git init`
+- [ ] HubSpot developer account + developer test account
+- [ ] Legacy private app with contacts, tasks and notes scopes; get its token
+- [ ] Install a tunnel (cloudflared or ngrok) and read its free-tier terms
+- [ ] Free Gemini or Groq key
+- [ ] Copy `.env.example` to `.env` and fill it in (never commit or paste it)
+
+## Postponed ideas (do not build yet)
+- Salesforce / multi-CRM, real email, Clay, multi-tenant auth, RAG, bandits, Snowflake, Kubernetes.

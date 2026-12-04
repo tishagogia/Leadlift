@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+.pytest_cache/
+.ruff_cache/
+*.log
+spikes/*.log
+spikes/captured_webhooks/
+pgdata/
+.DS_Store
