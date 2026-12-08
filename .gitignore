@@ -1,6 +1,10 @@
 .env
 .env.*
 !.env.example
+# HubSpot CLI login files (contain a personal access key)
+hubspot.config.yml
+hubspot.config.yaml
+.hscli/
 __pycache__/
 *.pyc
 .venv/
