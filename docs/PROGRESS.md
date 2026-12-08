@@ -3,7 +3,8 @@
 ## Current status
 - Project name: Leadlift (DECIDED 2026-12-03, see `docs/adr/0001-project-name.md`)
 - Phase: 0 in progress; P0.1 done
-- Next action: Tisha finishes the HubSpot, tunnel and LLM-key manual steps below, then says "Start Phase 0, task P0.2"
+- HubSpot app type: new-platform static-auth project app (ADR 0002, accepted 2026-12-08), because legacy private apps can no longer be created
+- Next action: install HubSpot CLI, build and install the static-auth app in `leadlift-test`, put its token in `.env`, then "Start Phase 0, task P0.2"
 
 ## Completed tasks
 | Date | Phase.Task | What was done | Tests | Suggested commit message |
@@ -45,10 +46,11 @@
 - [x] Rename the local folder to `leadlift`
 - [ ] Check `.env.example` for the old name (Claude cannot read it)
 - [x] `git init`, first commit and push (2026-12-04)
-- [ ] HubSpot developer account + developer test account
-- [ ] Legacy private app with contacts, tasks and notes scopes; get its token
+- [x] HubSpot account + developer test account `leadlift-test` (2026-12-08, active)
+- [x] Gemini API key in `.env` (2026-12-08; Claude confirmed `.env` exists and is git-ignored, did not read it)
+- [ ] ~~Legacy private app~~ NOT POSSIBLE since 2026-10-26 (see decisions.md). Instead: install HubSpot CLI and build a static-auth project app with Claude's help; needs an ADR because SPEC assumed a legacy private app
 - [ ] Install a tunnel (cloudflared or ngrok) and read its free-tier terms
-- [ ] Free Gemini or Groq key
+- [x] Free Gemini or Groq key (Gemini)
 - [ ] Copy `.env.example` to `.env` and fill it in (never commit or paste it)
 
 ## Postponed ideas (do not build yet)
