@@ -6,6 +6,12 @@
 - HubSpot app type: new-platform static-auth project app (ADR 0002, accepted 2026-12-08), because legacy private apps can no longer be created
 - Next action: setup for P0.2 is complete (token works). Tisha commits, then says "Start Phase 0, task P0.2"
 
+## Where we stopped (2026-12-08), in plain words
+- **The goal:** Leadlift is a helper for sales teams. When a new lead arrives, an AI suggests a follow-up, a human approves it, the system writes it into HubSpot safely (it can be undone), and then we measure with real statistics whether it actually helped.
+- **Done so far:** set up the project and GitHub; wrote the spike checklist (`spikes/README.md`, 7 questions); made a HubSpot account plus an empty test account; installed the HubSpot tool; built a tiny HubSpot app (old method was removed by HubSpot, see ADR 0002); got its key and confirmed it works (HTTP 200); got a free Gemini AI key.
+- **Next session starts with:** "Start Phase 0, task P0.2". Claude shows a plan for spikes 1, 2, 3 and 6 (small scripts that test HubSpot with fake contacts) and waits for OK.
+- **Lessons from today:** never paste keys in chat; in the editor terminal, pass keys with `$k = Get-Clipboard`; HubSpot's docs and screens change, so check before assuming.
+
 ## Completed tasks
 | Date | Phase.Task | What was done | Tests | Suggested commit message |
 |---|---|---|---|---|
