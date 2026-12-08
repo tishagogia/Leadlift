@@ -2,14 +2,23 @@
 
 ## Current status
 - Project name: Leadlift (DECIDED 2026-12-03, see `docs/adr/0001-project-name.md`)
-- Phase: 0 not started; Claude's part of Step 0 (setup checks) is done
-- Next action: Tisha renames the folder to `leadlift`, runs `git init`, finishes the manual steps below, commits the setup, then says "Start Phase 0, task P0.1"
+- Phase: 0 in progress; P0.1 done
+- Next action: Tisha finishes the HubSpot, tunnel and LLM-key manual steps below, then says "Start Phase 0, task P0.2"
 
 ## Completed tasks
 | Date | Phase.Task | What was done | Tests | Suggested commit message |
 |---|---|---|---|---|
+| 2026-12-08 | P0.1 | Spike checklist `spikes/README.md` with 7 questions, pass rules, all PENDING; removed `spikes/.gitkeep` | No code, so no pytest; checked the file lists 7 spikes, all PENDING | `Add Phase 0 spike checklist` |
 | 2026-12-03 | Step 0 setup | Read the docs, tested the git commit block, checked folders, added `spikes/.gitkeep` | `git commit` refused by permissions (PASS); no code, so no pytest | `Add project kit and Phase 0 spikes folder` |
 | 2026-12-03 | Rename | Project renamed to Leadlift in all searchable files; HubSpot marker is now `[leadlift:<id>]`; ADR 0001 added | Old-name search: only ADR 0001 and the CLAUDE.md Naming line match (PASS; `.env.example` not searched) | `Rename project to Leadlift and add ADR 0001` |
+
+### 2026-12-08: P0.1 Spike checklist
+- What I did: wrote `spikes/README.md`, a checklist of the 7 Phase 0 questions. Each has a plain-words question, what "pass" means, which task builds it (P0.2/P0.3/P0.4), a planned script name, and empty notes. All results start as PENDING. Removed `spikes/.gitkeep` because the README now keeps the folder in git. Tisha asked Claude to choose the spike 7 pass mark: 19 of 20 valid JSON answers (95%).
+- Why it matters: we agree on what "works" means before testing, so results are honest.
+- How to check it: open `spikes/README.md`; the summary table has 7 rows, all PENDING.
+- Files changed: `spikes/README.md` (new), `spikes/.gitkeep` (deleted), `docs/PROGRESS.md`
+- What is next: manual steps (HubSpot accounts, private app token, tunnel, LLM key, `.env`), then P0.2
+- Suggested commit message: `Add Phase 0 spike checklist`
 
 ### 2026-12-03: Rename to Leadlift
 - What I did: changed the titles in CLAUDE.md and SPEC.md, added the tagline and Naming line, changed the HubSpot marker in SPEC.md and the Phase 0 playbook, and wrote ADR 0001. Tisha approved the plan and the marker change, and created the GitHub repo `Leadlift`.
@@ -28,15 +37,14 @@
 - Suggested commit message: `Add project kit and Phase 0 spikes folder`
 
 ## Open questions / blockers
-- The folder is not a git repository yet: run `git init`.
 - The deny rules in `.claude/settings.json` name only the Bash tool. Commits through other tools (for example PowerShell) or other spellings (for example `git -C . commit`) are UNVERIFIED. CLAUDE.md still forbids them.
 - `.env.example` exists, but a read that included it was denied and the rule `Read(./.env.*)` covers it, so Claude has not checked its contents.
 
 ## Things I must do by hand
 - [x] Create the GitHub repo `Leadlift`
-- [ ] Rename the local folder to `leadlift`
+- [x] Rename the local folder to `leadlift`
 - [ ] Check `.env.example` for the old name (Claude cannot read it)
-- [ ] `git init`
+- [x] `git init`, first commit and push (2026-12-04)
 - [ ] HubSpot developer account + developer test account
 - [ ] Legacy private app with contacts, tasks and notes scopes; get its token
 - [ ] Install a tunnel (cloudflared or ngrok) and read its free-tier terms
