@@ -11,6 +11,8 @@ Format: `YYYY-MM-DD | topic | result | source/spike | VERIFIED or UNVERIFIED`
 - 2026-12-08 | HubSpot accounts | Sign up: https://app.hubspot.com/signup-hubspot/crm?intent=developer . Test account: Development > Testing > Test Accounts > Create developer test account. Max 10 per account; expires after 90 days with no API calls. | https://developers.hubspot.com/docs/getting-started/account-types | VERIFIED (docs)
 - 2026-12-08 | HubSpot CLI | `npm install -g @hubspot/cli`, then `hs account auth`. Needs Node.js 20+. This laptop has Node v20.15.0; CLI not installed yet. | https://developers.hubspot.com/docs/developer-tooling/local-development/hubspot-cli/install-the-cli | VERIFIED (docs + local check)
 
+- 2026-12-08 | HubSpot static-auth app works | CLI 8.20.0 `hs project create --project-base app --distribution private --auth static` made the app; `hs project upload` to the DEVELOPER_TEST account built and deployed it; installed via Distribution tab > Install now > Connect app; token shown on the Distribution tab. GET /crm/v3/objects/contacts?limit=1 with the token returned HTTP 200. | own test + https://developers.hubspot.com/docs/apps/developer-platform/build-apps/manage-apps-in-hubspot | VERIFIED
+
 ## Items to verify in Phase 0
 - Which webhook path works on my HubSpot account (legacy private app vs developer-platform project app)
 - Webhook signature scheme (v1 vs v3) and replay window

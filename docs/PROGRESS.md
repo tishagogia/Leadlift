@@ -4,7 +4,7 @@
 - Project name: Leadlift (DECIDED 2026-12-03, see `docs/adr/0001-project-name.md`)
 - Phase: 0 in progress; P0.1 done
 - HubSpot app type: new-platform static-auth project app (ADR 0002, accepted 2026-12-08), because legacy private apps can no longer be created
-- Next action: install HubSpot CLI, build and install the static-auth app in `leadlift-test`, put its token in `.env`, then "Start Phase 0, task P0.2"
+- Next action: setup for P0.2 is complete (token works). Tisha commits, then says "Start Phase 0, task P0.2"
 
 ## Completed tasks
 | Date | Phase.Task | What was done | Tests | Suggested commit message |
@@ -48,6 +48,10 @@
 - [x] `git init`, first commit and push (2026-12-04)
 - [x] HubSpot account + developer test account `leadlift-test` (2026-12-08, active)
 - [x] HubSpot CLI 8.20.0 installed and logged in to the test account (name `leadlifttest`, type DEVELOPER_TEST, default) on 2026-12-08. Login is stored in `~/.hscli/config.yml`, outside the repo. Tip: in an editor terminal the hidden key prompt garbles pasted keys; use `$k = Get-Clipboard` then `hs account auth --personal-access-key $k`. Two personal access keys were exposed in chat during setup and were regenerated.
+- [x] HubSpot app project created in `hubspot-app/` (platform 2026.09, private, static auth, scopes: oauth + contacts read/write), validated, uploaded and deployed to `leadlifttest` on 2026-12-08 (build 1, deploy 1). Uploading straight to the DEVELOPER_TEST account worked.
+- [x] App installed in `leadlifttest`; access token in `.env` as `HUBSPOT_TOKEN` (2026-12-08). Token is on the app's **Distribution** tab after "Install now" (not an Auth tab). Check: GET /crm/v3/objects/contacts?limit=1 returned HTTP 200.
+- [ ] Client secret into `.env` as `HUBSPOT_APP_SECRET` (needed only for P0.3 webhooks; docs say Auth tab > Client credentials, UNVERIFIED for static apps)
+- [ ] Tunnel tool (needed only for P0.3)
 - [x] Gemini API key in `.env` (2026-12-08; Claude confirmed `.env` exists and is git-ignored, did not read it)
 - [ ] ~~Legacy private app~~ NOT POSSIBLE since 2026-10-26 (see decisions.md). Instead: install HubSpot CLI and build a static-auth project app with Claude's help; needs an ADR because SPEC assumed a legacy private app
 - [ ] Install a tunnel (cloudflared or ngrok) and read its free-tier terms
