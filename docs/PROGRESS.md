@@ -2,9 +2,24 @@
 
 ## Current status
 - Project name: Leadlift (DECIDED 2026-12-03, see `docs/adr/0001-project-name.md`)
-- Phase: 0 in progress; P0.1 and P0.2 done
+- Phase: 0 in progress; P0.1 and P0.2 done; **P0.3 half done (paused 2026-12-10)**
 - HubSpot app type: new-platform static-auth project app (ADR 0002, accepted 2026-12-08), because legacy private apps can no longer be created
-- Next action: Tisha commits P0.2, then says "Start Phase 0, task P0.3" (webhooks; needs a tunnel tool and the app secret first)
+- Next action: resume P0.3 at **step 4c** (see "P0.3 paused" below). Tisha says "Continue P0.3".
+
+## P0.3 paused (2026-12-10): exactly where we are
+Done:
+- Code written, 17 offline tests PASS (`python -m pytest spikes -q`): `spikes/spike_04_webhooks/signature.py` (v3 + v1; v1 test matches the HubSpot docs example hash), `app.py` (logs to `spikes/captured_webhooks/webhooks.jsonl`, always answers 200 in this spike), `analyse.py`, `test_signature.py`, `test_app.py`.
+- `hubspot-app/src/app/webhooks/webhook-hsmeta.json` (contact creation + propertyChange on lifecyclestage and jobtitle, target `https://fragrance-unthawed-uplifted.ngrok-free.dev/webhooks/hubspot`). `hs project validate` OK; Tisha uploaded; **build #2 SUCCESS and deployed** (so HubSpot accepted a webhooks component on a static-auth app).
+- ngrok (v3.39.11, already installed): free account, free static domain `fragrance-unthawed-uplifted.ngrok-free.dev` (auto-given on signup). Authtoken saved. Gotcha: the laptop first had an older ngrok account's token -> ERR_NGROK_320 "domain reserved for another account"; fixed by re-running `ngrok config add-authtoken` with the new account's token.
+- `HUBSPOT_APP_SECRET` added to `.env` by Tisha. Still to record: where exactly she found it (Auth tab?).
+- Checked: local server and public tunnel both returned `{"ok":true,"secret_configured":true}`.
+
+To resume (steps left):
+1. Terminal 1: `python -m uvicorn app:app --app-dir spikes/spike_04_webhooks --port 8000` (from repo root)
+2. Terminal 2: `ngrok http 8000 --url https://fragrance-unthawed-uplifted.ngrok-free.dev`
+3. Step 4c: in the test account create contact `test+webhook1@example.com` (Webhook Test), then change Job title -> `Tester` and Lifecycle stage -> MQL; wait ~1 min.
+4. Claude runs `python spikes/spike_04_webhooks/analyse.py`, then records in decisions.md + spikes/README.md (spikes 4 and 5): signature version actually sent, events count/order, eventId repeats, events per request; static-auth webhook support; where the secret lives; ngrok free-tier limits (Claude looks these up).
+5. Archive the test contact afterwards.
 
 ## Where we stopped (2026-12-10), in plain words
 - **The goal:** Leadlift is a helper for sales teams. When a new lead arrives, an AI suggests a follow-up, a human approves it, the system writes it into HubSpot safely (it can be undone), and then we measure with real statistics whether it actually helped.
