@@ -2,22 +2,32 @@
 
 ## Current status
 - Project name: Leadlift (DECIDED 2026-12-03, see `docs/adr/0001-project-name.md`)
-- Phase: 0 in progress; P0.1 done
+- Phase: 0 in progress; P0.1 and P0.2 done
 - HubSpot app type: new-platform static-auth project app (ADR 0002, accepted 2026-12-08), because legacy private apps can no longer be created
-- Next action: setup for P0.2 is complete (token works). Tisha commits, then says "Start Phase 0, task P0.2"
+- Next action: Tisha commits P0.2, then says "Start Phase 0, task P0.3" (webhooks; needs a tunnel tool and the app secret first)
 
-## Where we stopped (2026-12-08), in plain words
+## Where we stopped (2026-12-10), in plain words
 - **The goal:** Leadlift is a helper for sales teams. When a new lead arrives, an AI suggests a follow-up, a human approves it, the system writes it into HubSpot safely (it can be undone), and then we measure with real statistics whether it actually helped.
-- **Done so far:** set up the project and GitHub; wrote the spike checklist (`spikes/README.md`, 7 questions); made a HubSpot account plus an empty test account; installed the HubSpot tool; built a tiny HubSpot app (old method was removed by HubSpot, see ADR 0002); got its key and confirmed it works (HTTP 200); got a free Gemini AI key.
-- **Next session starts with:** "Start Phase 0, task P0.2". Claude shows a plan for spikes 1, 2, 3 and 6 (small scripts that test HubSpot with fake contacts) and waits for OK.
-- **Lessons from today:** never paste keys in chat; in the editor terminal, pass keys with `$k = Get-Clipboard`; HubSpot's docs and screens change, so check before assuming.
+- **Done so far:** project setup, spike checklist, HubSpot test account and static-auth app with a working token, Gemini key, and now the 4 CRM spikes (1, 2, 3, 6), which all ran against the test account.
+- **Big lessons from P0.2:** (1) HubSpot can return HTTP 200 and silently ignore a change (moving lifecyclestage backwards), so always re-read after a write; (2) search needs ~7 s before a new task/note is findable, so our own database must remember what we created; (3) partial batch failures return HTTP 207, and `objectWriteTraceId` tells us which item failed.
+- **Next session starts with:** "Start Phase 0, task P0.3" (webhooks). Before that, install a tunnel (cloudflared or ngrok) and find the app's client secret.
+- **For the Phase 0 report / an ADR:** SPEC section on idempotency says "look for the marker before retrying". Spike 3 shows that check alone is not safe because of the indexing delay. Needs an ADR (DB-first idempotency, marker as backup) once Tisha agrees. Rollback design must handle "clear then set" for lifecyclestage.
 
 ## Completed tasks
 | Date | Phase.Task | What was done | Tests | Suggested commit message |
 |---|---|---|---|---|
+| 2026-12-10 | P0.2 | CRM spikes 1, 2, 3, 6 scripts + helper; results in decisions.md and spikes/README.md | 3 offline pytest PASS; spikes 1, 2, 6 PASS, 3 PARTIAL (indexing delay) | `Add HubSpot CRM spikes 1, 2, 3 and 6 with results` |
 | 2026-12-08 | P0.1 | Spike checklist `spikes/README.md` with 7 questions, pass rules, all PENDING; removed `spikes/.gitkeep` | No code, so no pytest; checked the file lists 7 spikes, all PENDING | `Add Phase 0 spike checklist` |
 | 2026-12-03 | Step 0 setup | Read the docs, tested the git commit block, checked folders, added `spikes/.gitkeep` | `git commit` refused by permissions (PASS); no code, so no pytest | `Add project kit and Phase 0 spikes folder` |
 | 2026-12-03 | Rename | Project renamed to Leadlift in all searchable files; HubSpot marker is now `[leadlift:<id>]`; ADR 0001 added | Old-name search: only ADR 0001 and the CLAUDE.md Naming line match (PASS; `.env.example` not searched) | `Rename project to Leadlift and add ADR 0001` |
+
+### 2026-12-10: P0.2 CRM spikes
+- What I did: wrote a small helper (`spikes/_hubspot.py`) that reads the token from `.env` and blanks it out of everything printed, plus 4 scripts that talk to the HubSpot test account with fake contacts and clean up afterwards. Spike 1 (create/read/batch update) PASS. Spike 2 (history) PASS, but found that moving lifecyclestage backwards is silently ignored (fix: clear, then set). Spike 3 (task/note marker) PARTIAL: works with only contacts scopes, but search needs ~7 s to find new items. Spike 6 (objectWriteTraceId) PASS: it labels each result and error in a batch, but is not saved on the record.
+- Why it matters: rollback and "never create duplicates" now rest on tested facts instead of guesses.
+- How to check it: `python -m pytest spikes -q` (offline), then `python spikes/spike_01_contacts.py` (and 02, 03, 06) for the live runs.
+- Files changed: `spikes/_hubspot.py`, `spikes/test_hubspot_helper.py`, `spikes/spike_01_contacts.py`, `spikes/spike_02_history.py`, `spikes/spike_03_marker.py`, `spikes/spike_06_trace_id.py` (all new), `spikes/README.md`, `docs/decisions.md`, `docs/PROGRESS.md`
+- What is next: P0.3 webhooks (spikes 4 and 5)
+- Suggested commit message: `Add HubSpot CRM spikes 1, 2, 3 and 6 with results`
 
 ### 2026-12-08: P0.1 Spike checklist
 - What I did: wrote `spikes/README.md`, a checklist of the 7 Phase 0 questions. Each has a plain-words question, what "pass" means, which task builds it (P0.2/P0.3/P0.4), a planned script name, and empty notes. All results start as PENDING. Removed `spikes/.gitkeep` because the README now keeps the folder in git. Tisha asked Claude to choose the spike 7 pass mark: 19 of 20 valid JSON answers (95%).

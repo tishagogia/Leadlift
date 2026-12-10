@@ -10,15 +10,15 @@ Result values: `PENDING` (not run yet), `PASS`, `FAIL`, `PARTIAL` (works with a 
 
 | # | Question (plain words) | Built in | Script | Result |
 |---|---|---|---|---|
-| 1 | Can my token create, read and batch-update contacts? | P0.2 | `spike_01_contacts.py` | PENDING |
-| 2 | After an update, does HubSpot remember the old value? | P0.2 | `spike_02_history.py` | PENDING |
-| 3 | Can I find a task/note later by a marker like `[leadlift:<id>]`? | P0.2 | `spike_03_marker.py` | PENDING |
+| 1 | Can my token create, read and batch-update contacts? | P0.2 | `spike_01_contacts.py` | PASS |
+| 2 | After an update, does HubSpot remember the old value? | P0.2 | `spike_02_history.py` | PASS |
+| 3 | Can I find a task/note later by a marker like `[leadlift:<id>]`? | P0.2 | `spike_03_marker.py` | PARTIAL |
 | 4 | Can HubSpot send webhooks to my laptop through a tunnel? | P0.3 | `spike_04_webhooks/` | PENDING |
 | 5 | How do I prove a webhook really came from HubSpot (v1 vs v3)? | P0.3 | `spike_04_webhooks/` | PENDING |
-| 6 | Does `objectWriteTraceId` help trace our writes? | P0.2 | `spike_06_trace_id.py` | PENDING |
+| 6 | Does `objectWriteTraceId` help trace our writes? | P0.2 | `spike_06_trace_id.py` | PASS |
 | 7 | Does a free LLM return valid JSON for a Pydantic schema? | P0.4 | `spike_07_llm/` | PENDING |
 
-Script names are planned, not created yet.
+Spikes 1, 2, 3, 6 exist (run from repo root: `python spikes/spike_01_contacts.py`). Shared helper: `_hubspot.py`; offline test: `python -m pytest spikes -q`. Spike 4/5/7 scripts are planned, not created yet.
 
 ---
 
@@ -27,16 +27,16 @@ Script names are planned, not created yet.
 - **Question:** Can I create, read, and batch-update contacts with my private app token?
 - **Pass means:** create returns a contact id; reading it back returns the same values; a batch update returns success and a re-read shows the new values.
 - **Rules:** synthetic contacts only (e.g. `test+spike1@example.com`). Never print the token.
-- **Result:** PENDING
-- **Notes:**
+- **Result:** PASS (2026-12-10)
+- **Notes:** create 201, read 200, batch update 200 COMPLETE, re-read shows new values. Batch results come back in a different order than sent: match by id. HubSpot sets lifecyclestage=lead on create.
 
 ## Spike 2: propertiesWithHistory
 
 - **Question:** Does `propertiesWithHistory` return prior values after an update?
 - **Pass means:** after changing a property, a read with `propertiesWithHistory=<property>` lists both the old and the new value, with timestamps.
 - **Why we care:** rollback needs to know the old value.
-- **Result:** PENDING
-- **Notes:**
+- **Result:** PASS (2026-12-10)
+- **Notes:** history lists old and new values newest-first with timestamp, sourceType, sourceId (65796773 = our app). Catch for rollback: moving lifecyclestage backwards returns 200 but silently does nothing; clear it to "" first, then set it. Always re-read after writing.
 
 ## Spike 3: Find tasks/notes by marker
 
@@ -44,8 +44,8 @@ Script names are planned, not created yet.
 - **Pass means:** a search finds the task and the note by the marker. Also record how many seconds it took before search could find them (search indexing delay).
 - **Why we care:** this is how we avoid creating duplicate tasks when we retry (SPEC section on idempotency).
 - **If it fails:** propose an alternative (e.g. store the HubSpot id in our own database) instead of guessing.
-- **Result:** PENDING
-- **Notes:**
+- **Result:** PARTIAL (2026-12-10)
+- **Notes:** task and note created with contact associations (204, 202) using only contacts scopes; CONTAINS_TOKEN finds the marker (full marker or id alone). PARTIAL because search needs ~7 s to index, so it cannot stop a fast retry from duplicating. Plan: our DB stores the HubSpot id as the main idempotency record; marker search is a backup check.
 
 ## Spike 4: Webhooks through a tunnel
 
@@ -68,8 +68,8 @@ Script names are planned, not created yet.
 
 - **Question:** Does the batch upsert field `objectWriteTraceId` do anything useful for tracing writes?
 - **Pass means:** we can say clearly "useful" or "not useful", with the exact API response as proof. Either answer counts as done; "not useful" just means we trace writes another way.
-- **Result:** PENDING
-- **Notes:**
+- **Result:** PASS (2026-12-10)
+- **Notes:** useful per request: the id is echoed on each result and each error (context.objectWriteTraceId) in batch upsert/create; partial failure = HTTP 207. Not stored on the record. Use our action id as the trace id.
 
 ## Spike 7: Free LLM structured output
 
