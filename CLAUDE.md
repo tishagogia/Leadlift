@@ -22,6 +22,8 @@ A governed, measured AI agent workflow for inbound leads. An agent proposes foll
 - After each task, give me a suggested commit message (one line, imperative) and the list of files changed. I will commit.
 
 ## How to work
+**Update 2026-12-17 (decided by Tisha, overrides the matching rules below):** build phase by phase without stopping after each task; stop at the end of each phase with commit commands. For [LEARN] tasks Claude writes the code, then explains it in plain words with interview Q&A. Database: local Postgres 18 (not Docker). Design changes still need an ADR and Tisha's OK.
+
 - Plan first, show the plan, wait for my OK before editing files.
 - Do ONE task, then stop. Do not start the next task or phase unless I say so.
 - Write tests with every change. Run them. Show me the result honestly, including failures.
