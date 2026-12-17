@@ -4,7 +4,10 @@
 - Project name: Leadlift (DECIDED 2026-12-03, see `docs/adr/0001-project-name.md`)
 - Phase: 0 in progress; P0.1-P0.3 done; **P0.4 done 2026-12-17 (spike 7 PARTIAL)**. All 7 spikes now have a recorded answer.
 - HubSpot app type: new-platform static-auth project app (ADR 0002, accepted 2026-12-08), because legacy private apps can no longer be created
-- Next action: Tisha decides on spike 7 (accept PARTIAL, or rerun later / try another provider), then the Phase 0 report (`docs/phase-reports/phase-0.md`). Small open item: write down which tab holds the app client secret.
+- Spike 7 decision (2026-12-17): **accept PARTIAL**. Format is proven; the 503 "busy" failures become a design rule (async LLM calls, retry, fallback provider, lead processing never waits on the AI). Groq stays an optional later add-on.
+- Client secret tab: Tisha does not remember; not recorded. It works (v3 signatures verified), so this item is closed.
+- ADR 0003 (DB-first idempotency) written 2026-12-17, status **Proposed**, waiting for Tisha's decision.
+- Next action: Tisha accepts or rejects ADR 0003; then the Phase 0 report (`docs/phase-reports/phase-0.md`), when Tisha says so.
 
 ## P0.3 history (paused 2026-12-10, finished 2026-12-17)
 Done:
