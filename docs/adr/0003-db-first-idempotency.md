@@ -1,6 +1,6 @@
 # ADR 0003: Our database is the main "did we already do this?" record
 
-- Status: **Proposed** (waiting for Tisha's decision)
+- Status: **Accepted** (DECIDED by Tisha, 2026-12-17)
 - Date: 2026-12-17
 - Changes: SPEC section 4, "Idempotency" layer 3 (outbound) and the rollback line "Created objects are archived only if the marker matches". Nothing else in SPEC changes.
 
