@@ -15,5 +15,6 @@ dist/
 *.log
 spikes/*.log
 spikes/captured_webhooks/
+spikes/llm_results/
 pgdata/
 .DS_Store
