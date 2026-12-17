@@ -2,11 +2,11 @@
 
 ## Current status
 - Project name: Leadlift (DECIDED 2026-12-03, see `docs/adr/0001-project-name.md`)
-- Phase: 0 in progress; P0.1 and P0.2 done; **P0.3 half done (paused 2026-12-10)**
+- Phase: 0 in progress; P0.1-P0.3 done; **P0.4 done 2026-12-17 (spike 7 PARTIAL)**. All 7 spikes now have a recorded answer.
 - HubSpot app type: new-platform static-auth project app (ADR 0002, accepted 2026-12-08), because legacy private apps can no longer be created
-- Next action: resume P0.3 at **step 4c** (see "P0.3 paused" below). Tisha says "Continue P0.3".
+- Next action: Tisha decides on spike 7 (accept PARTIAL, or rerun later / try another provider), then the Phase 0 report (`docs/phase-reports/phase-0.md`). Small open item: write down which tab holds the app client secret.
 
-## P0.3 paused (2026-12-10): exactly where we are
+## P0.3 history (paused 2026-12-10, finished 2026-12-17)
 Done:
 - Code written, 17 offline tests PASS (`python -m pytest spikes -q`): `spikes/spike_04_webhooks/signature.py` (v3 + v1; v1 test matches the HubSpot docs example hash), `app.py` (logs to `spikes/captured_webhooks/webhooks.jsonl`, always answers 200 in this spike), `analyse.py`, `test_signature.py`, `test_app.py`.
 - `hubspot-app/src/app/webhooks/webhook-hsmeta.json` (contact creation + propertyChange on lifecyclestage and jobtitle, target `https://fragrance-unthawed-uplifted.ngrok-free.dev/webhooks/hubspot`). `hs project validate` OK; Tisha uploaded; **build #2 SUCCESS and deployed** (so HubSpot accepted a webhooks component on a static-auth app).
@@ -31,10 +31,30 @@ To resume (steps left):
 ## Completed tasks
 | Date | Phase.Task | What was done | Tests | Suggested commit message |
 |---|---|---|---|---|
+| 2026-12-17 | P0.4 | Spike 7: provider interface (Gemini/Groq/Ollama), Pydantic proposal schema, 5 fake leads, 20-call runner; results in decisions.md and spikes/README.md | 41 offline pytest PASS (24 new); live: 14/14 answers valid, 6/20 calls lost to HTTP 503 -> PARTIAL | `Add LLM structured-output spike 7 with provider interface` |
+| 2026-12-17 | P0.3 | Webhook spikes 4 and 5 run live; results, v3 algorithm and ngrok free limits in decisions.md and spikes/README.md | 17 offline pytest PASS; live run: 3 requests / 4 events, 3/3 v3 signatures valid | `Record HubSpot webhook spike 4 and 5 results` |
 | 2026-12-10 | P0.2 | CRM spikes 1, 2, 3, 6 scripts + helper; results in decisions.md and spikes/README.md | 3 offline pytest PASS; spikes 1, 2, 6 PASS, 3 PARTIAL (indexing delay) | `Add HubSpot CRM spikes 1, 2, 3 and 6 with results` |
 | 2026-12-08 | P0.1 | Spike checklist `spikes/README.md` with 7 questions, pass rules, all PENDING; removed `spikes/.gitkeep` | No code, so no pytest; checked the file lists 7 spikes, all PENDING | `Add Phase 0 spike checklist` |
 | 2026-12-03 | Step 0 setup | Read the docs, tested the git commit block, checked folders, added `spikes/.gitkeep` | `git commit` refused by permissions (PASS); no code, so no pytest | `Add project kit and Phase 0 spikes folder` |
 | 2026-12-03 | Rename | Project renamed to Leadlift in all searchable files; HubSpot marker is now `[leadlift:<id>]`; ADR 0001 added | Old-name search: only ADR 0001 and the CLAUDE.md Naming line match (PASS; `.env.example` not searched) | `Rename project to Leadlift and add ADR 0001` |
+
+### 2026-12-17: P0.4 LLM spike (7)
+- What I did: built a small "provider interface" (one function, three plug-ins: Gemini, Groq, Ollama), a Pydantic schema for one follow-up proposal, and 5 fake leads. Called Gemini's free model 20 times. Every answer that came back was valid, but 6 calls failed because Gemini was "busy" (HTTP 503), even after waiting 30 s and retrying. Gemini's API had changed (new "Interactions" endpoint), so I checked the docs and made one probe call first.
+- Why it matters: the AI layer can be trusted on format, but not on being available, and not on making CRM-safe choices (it suggested a backwards lifecycle move).
+- How to check it: `python -m pytest spikes -q` (offline); live: `python spikes/spike_07_llm/run.py`
+- Files changed: `spikes/spike_07_llm/schema.py`, `leads.py`, `providers.py`, `run.py`, `test_spike07_llm.py` (all new), `.gitignore`, `docs/decisions.md`, `spikes/README.md`, `docs/PROGRESS.md`
+- Lessons: Gemini does not enforce string lengths (Pydantic must); free tier can be "busy" for minutes, so LLM calls must be async with retries and a fallback; policy must check property values, not only names; free-tier prompts may be used by Google, so synthetic data only. Groq/Ollama not run live (no key; no disk space for a model).
+- What is next: Tisha decides on spike 7, then Phase 0 report
+- Suggested commit message: `Add LLM structured-output spike 7 with provider interface`
+
+### 2026-12-17: P0.3 Webhook spikes (4 and 5)
+- What I did: started the receiver and the ngrok tunnel; Tisha created a test contact and changed its job title and lifecycle stage in HubSpot. HubSpot sent 3 requests with 4 events to the laptop, all signed with v3, and our code verified every signature. I recorded the results, the v3 algorithm, what the docs say (and do not say) about duplicates and retries, and ngrok's free-plan limits. Test contact archived by Tisha.
+- Why it matters: Leadlift can now hear about new leads and changes in real time, and can reject fake requests.
+- How to check it: `python -m pytest spikes -q` (offline); live rerun steps are in `spikes/README.md` under Spike 4.
+- Files changed: `docs/decisions.md`, `spikes/README.md`, `docs/PROGRESS.md`
+- Lessons: `eventId` is not guaranteed unique (docs), so dedupe on several fields; one request can carry several events; HubSpot adds its own `lifecyclestage=lead` event on create; retry/order guarantees are UNVERIFIED (docs page behind login); ngrok free = 20k requests/month, fine for dev only.
+- What is next: P0.4 (spike 7, LLM JSON)
+- Suggested commit message: `Record HubSpot webhook spike 4 and 5 results`
 
 ### 2026-12-10: P0.2 CRM spikes
 - What I did: wrote a small helper (`spikes/_hubspot.py`) that reads the token from `.env` and blanks it out of everything printed, plus 4 scripts that talk to the HubSpot test account with fake contacts and clean up afterwards. Spike 1 (create/read/batch update) PASS. Spike 2 (history) PASS, but found that moving lifecyclestage backwards is silently ignored (fix: clear, then set). Spike 3 (task/note marker) PARTIAL: works with only contacts scopes, but search needs ~7 s to find new items. Spike 6 (objectWriteTraceId) PASS: it labels each result and error in a batch, but is not saved on the record.
@@ -81,11 +101,11 @@ To resume (steps left):
 - [x] HubSpot CLI 8.20.0 installed and logged in to the test account (name `leadlifttest`, type DEVELOPER_TEST, default) on 2026-12-08. Login is stored in `~/.hscli/config.yml`, outside the repo. Tip: in an editor terminal the hidden key prompt garbles pasted keys; use `$k = Get-Clipboard` then `hs account auth --personal-access-key $k`. Two personal access keys were exposed in chat during setup and were regenerated.
 - [x] HubSpot app project created in `hubspot-app/` (platform 2026.09, private, static auth, scopes: oauth + contacts read/write), validated, uploaded and deployed to `leadlifttest` on 2026-12-08 (build 1, deploy 1). Uploading straight to the DEVELOPER_TEST account worked.
 - [x] App installed in `leadlifttest`; access token in `.env` as `HUBSPOT_TOKEN` (2026-12-08). Token is on the app's **Distribution** tab after "Install now" (not an Auth tab). Check: GET /crm/v3/objects/contacts?limit=1 returned HTTP 200.
-- [ ] Client secret into `.env` as `HUBSPOT_APP_SECRET` (needed only for P0.3 webhooks; docs say Auth tab > Client credentials, UNVERIFIED for static apps)
-- [ ] Tunnel tool (needed only for P0.3)
+- [x] Client secret into `.env` as `HUBSPOT_APP_SECRET` (done; verified 2026-12-17 by valid v3 signatures). Still to note: which tab it was on.
+- [x] Tunnel tool: ngrok free, static domain `fragrance-unthawed-uplifted.ngrok-free.dev` (2026-12-10)
 - [x] Gemini API key in `.env` (2026-12-08; Claude confirmed `.env` exists and is git-ignored, did not read it)
 - [ ] ~~Legacy private app~~ NOT POSSIBLE since 2026-10-26 (see decisions.md). Instead: install HubSpot CLI and build a static-auth project app with Claude's help; needs an ADR because SPEC assumed a legacy private app
-- [ ] Install a tunnel (cloudflared or ngrok) and read its free-tier terms
+- [x] Install a tunnel and read its free-tier limits (ngrok; limits in decisions.md 2026-12-17; terms of service not read)
 - [x] Free Gemini or Groq key (Gemini)
 - [ ] Copy `.env.example` to `.env` and fill it in (never commit or paste it)
 
