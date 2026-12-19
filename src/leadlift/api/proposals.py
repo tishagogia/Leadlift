@@ -7,7 +7,7 @@ from pathlib import Path
 from typing import Any
 
 from fastapi import APIRouter, HTTPException, Request
-from fastapi.responses import HTMLResponse
+from fastapi.responses import HTMLResponse, RedirectResponse
 from pydantic import BaseModel, Field
 from sqlalchemy import select
 
@@ -107,6 +107,11 @@ def approve(request: Request, proposal_id: uuid.UUID, body: DecisionIn):
 @router.post("/proposals/{proposal_id}/reject")
 def reject(request: Request, proposal_id: uuid.UUID, body: DecisionIn):
     return _decide(request, proposal_id, body, approve=False)
+
+
+@router.get("/", include_in_schema=False)
+def home() -> RedirectResponse:
+    return RedirectResponse("/ui/approvals")
 
 
 @router.get("/ui/approvals", response_class=HTMLResponse)

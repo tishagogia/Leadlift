@@ -141,6 +141,11 @@ function card(p) {
   return node;
 }
 load();
+// New proposals appear by themselves. Skip a refresh while a reason is being typed.
+setInterval(() => {
+  const typing = [...document.querySelectorAll("textarea")].some(t => t.value || t === document.activeElement);
+  if (!typing) load();
+}, 5000);
 </script>
 </body>
 </html>

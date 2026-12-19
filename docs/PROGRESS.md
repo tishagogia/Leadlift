@@ -52,6 +52,14 @@ To resume (steps left):
 | 2026-12-03 | Step 0 setup | Read the docs, tested the git commit block, checked folders, added `spikes/.gitkeep` | `git commit` refused by permissions (PASS); no code, so no pytest | `Add project kit and Phase 0 spikes folder` |
 | 2026-12-03 | Rename | Project renamed to Leadlift in all searchable files; HubSpot marker is now `[leadlift:<id>]`; ADR 0001 added | Old-name search: only ADR 0001 and the CLAUDE.md Naming line match (PASS; `.env.example` not searched) | `Rename project to Leadlift and add ADR 0001` |
 
+### 2026-12-19: Live demo, first try + fixes
+- What happened: Tisha ran `scripts/live_demo.py`. It created test contact 627560295105 and proposal 8e9ff116, but the approval page had been opened before the proposal existed (it showed "nothing waiting"), and later visits went to `http://127.0.0.1:8000/` (404). No approve click reached the server, so the script stopped.
+- Fixes: `/` now redirects to the approval page; the page refreshes itself every 5 s (not while a reason is being typed); the script waits and re-asks instead of stopping; a new step 0 closes an unfinished earlier demo (rejects its open proposals, archives its fake contact), so 627560295105 is archived on the next run.
+- Tests: 149 pass (2 new: redirect + auto-refresh, demo tidy-up with SimCRM).
+- Note: Phase 2 commits landed as 3 commits (the approval/executor/rollback files are inside `404d1e7`), and they are pushed.
+- Files changed: `scripts/live_demo.py`, `src/leadlift/api/proposals.py`, `src/leadlift/api/static/approvals.html`, `tests/test_approvals.py`, `tests/test_live_demo_tidy.py`, `docs/PROGRESS.md`
+- Suggested commit message: `Make approval page refresh itself and live demo wait for approval`
+
 ### 2026-12-19: P2.3 to P2.8 (rest of Phase 2)
 - What I did: Tisha chose a plain-HTML approval page (ADR 0004). Built the approval API + page (diff-bound, 24 h expiry, reasons for R2 and rejections); the executor (outbox row before every CRM call, re-check HubSpot before writing, read back after, safe recovery after crashes or lost answers); rollback as a compensating proposal that never overwrites a human edit (plus dry run and bulk by run); the five fault-injection scenarios with a printable table; and reconciliation of our audit log against HubSpot history. P2.4 [LEARN] explanation + quiz are in the phase report.
 - Why it matters: this is the "approved, reversible" part of Leadlift's promise, proven by failure tests.

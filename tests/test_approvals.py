@@ -202,3 +202,9 @@ def test_page_is_served_and_never_uses_inner_html(client):
     r = client.get("/ui/approvals")
     assert r.status_code == 200 and "Leadlift approvals" in r.text
     assert ".innerHTML" not in r.text and "insertAdjacentHTML" not in r.text  # XSS guard
+
+
+def test_home_opens_the_approval_page(client):
+    r = client.get("/", follow_redirects=False)
+    assert r.status_code == 307 and r.headers["location"] == "/ui/approvals"
+    assert "setInterval" in client.get("/ui/approvals").text  # page refreshes itself

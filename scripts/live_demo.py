@@ -27,16 +27,18 @@ from sqlalchemy import select
 
 from leadlift.audit import verify_chain
 from leadlift.core.config import get_settings
+from leadlift.crm import NotFound
 from leadlift.crm.hubspot import HubSpotAdapter
 from leadlift.db.models import Lead, Proposal
 from leadlift.db.session import make_session_factory
 from leadlift.execution.executor import Executor
 from leadlift.execution.reconcile import reconcile
 from leadlift.execution.rollback import dry_run, request_rollback
-from leadlift.governance.proposals import create_proposal
+from leadlift.governance.proposals import create_proposal, decide
+from leadlift.governance.states import transition
 from leadlift.ingest.webhooks import email_hash
 
-PAGE = "http://127.0.0.1:8000/ui/approvals"
+PAGE = "http://127.0.0.1:8000/ui/approvals"  # http://127.0.0.1:8000 works too
 
 
 def say(text: str) -> None:
@@ -63,6 +65,64 @@ def propose(sf, crm, lead_id, cid, new_title, evidence):
         return p.id
 
 
+def wait_for_approval(sf, pid, text: str) -> bool:
+    """Keep asking until the proposal is approved; stop only if it was rejected or expired."""
+    print(f"\n>>> {text}\n    Page: {PAGE}  (it refreshes itself every 5 s)")
+    while True:
+        input("    (press Enter after clicking Approve) ")
+        st = status(sf, pid)
+        if st == "approved":
+            print("    approved, thank you.")
+            return True
+        if st != "proposed":
+            print(f"    the proposal is '{st}', so the demo stops here. Run the script again.")
+            return False
+        print(
+            "    not approved yet. Check the card is on the page, click Approve, then press Enter."
+        )
+
+
+def tidy_unfinished_runs(sf, crm) -> None:
+    """A demo that stopped half-way leaves a pending proposal and a fake contact. Close both."""
+    with sf.begin() as s:
+        rows = s.execute(
+            select(Proposal, Lead)
+            .join(Lead, Lead.id == Proposal.lead_id)
+            .where(Lead.source == "demo", Proposal.status.in_(("proposed", "approved")))
+        ).all()
+        contacts = set()
+        for p, lead in rows:
+            if p.status == "proposed":
+                decide(
+                    s,
+                    p.id,
+                    approve=False,
+                    actor="live_demo",
+                    diff_hash=p.diff_hash,
+                    reason="unfinished earlier demo run, closed automatically",
+                )
+            else:
+                transition(
+                    s,
+                    p,
+                    "expired",
+                    actor_type="system",
+                    actor_id="live_demo",
+                    reason="unfinished earlier demo run, closed automatically",
+                )
+            contacts.add(lead.hubspot_contact_id)
+    for cid in contacts - {None}:
+        try:
+            crm.archive_object("contacts", cid)
+        except NotFound:
+            pass
+    if rows:
+        print(
+            f"    tidied an earlier unfinished demo: closed {len(rows)} proposal(s), "
+            f"archived {len(contacts - {None})} fake contact(s)"
+        )
+
+
 def status(sf, pid):
     with sf() as s:
         return s.get(Proposal, pid).status
@@ -87,6 +147,9 @@ def main() -> int:
     crm = HubSpotAdapter(token)
     ex = Executor(sf, crm)
 
+    say("Step 0: check for an unfinished earlier demo")
+    tidy_unfinished_runs(sf, crm)
+
     say("Step 1: create a fake contact in the HubSpot TEST account")
     email = f"test+leadlift-demo-{uuid.uuid4().hex[:8]}@example.com"
     cid = crm.upsert_contact(
@@ -106,9 +169,12 @@ def main() -> int:
     p1 = propose(sf, crm, lead_id, cid, "CTO", ["Demo: LinkedIn says CTO (synthetic)"])
     print(f"    proposal {str(p1)[:8]}: job title 'Engineer' -> 'CTO' (R1, waits for a human)")
 
-    wait(f"Step 2: open {PAGE}, type your name at the top, and click APPROVE on the card")
-    if status(sf, p1) != "approved":
-        print(f"    proposal is '{status(sf, p1)}', not approved. Stopping here.")
+    if not wait_for_approval(
+        sf,
+        p1,
+        "Step 2: on the approval page, type your name at the top and "
+        "click APPROVE on the card (Job title: Engineer -> CTO)",
+    ):
         return 1
 
     say("Step 3: the executor writes to HubSpot and reads it back")
@@ -134,7 +200,8 @@ def main() -> int:
 
     say("Step 5: a second proposal: 'Engineer' -> 'Head of Sales'")
     p2 = propose(sf, crm, lead_id, cid, "Head of Sales", ["Demo: second suggestion"])
-    wait(f"Approve the new card on {PAGE}")
+    if not wait_for_approval(sf, p2, "Approve the new card (Engineer -> Head of Sales)"):
+        return 1
     wait(
         f"Now open contact {cid} in the HubSpot test account and change Job title to anything "
         "you like (for example 'Founder'). Save it"
