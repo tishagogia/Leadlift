@@ -19,7 +19,9 @@ class Settings(BaseSettings):
         env_file=REPO_ROOT / ".env", env_file_encoding="utf-8", extra="ignore"
     )
 
+    # Contains a password once set in .env, so never print these two.
     database_url: str = "postgresql+psycopg://leadlift@localhost:5432/leadlift"
+    test_database_url: str = ""
     hubspot_token: SecretStr = SecretStr("")
     hubspot_app_secret: SecretStr = SecretStr("")
     gemini_api_key: SecretStr = SecretStr("")

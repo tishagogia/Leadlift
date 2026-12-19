@@ -33,6 +33,7 @@ where = ["src"]
 testpaths = ["tests"]
 pythonpath = ["src"]
 addopts = "-q"
+markers = ["live: talks to the real HubSpot test account (needs LEADLIFT_LIVE_HUBSPOT=1)"]
 
 [tool.ruff]
 line-length = 100
@@ -44,3 +45,4 @@ select = ["E", "F", "I", "B", "UP"]
 
 [tool.ruff.lint.per-file-ignores]
 "spikes/**" = ["E501", "B", "UP", "I"]
+"migrations/versions/**" = ["E501"]
