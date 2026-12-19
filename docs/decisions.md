@@ -49,6 +49,14 @@ Code: `spikes/spike_07_llm/` (`schema.py`, `leads.py`, `providers.py`, `run.py`)
 - 2026-12-17 | LLM answers vs CRM rules | For lead-4 the model proposed `lifecyclestage` = `subscriber` (a **backwards move**, which Spike 2 showed HubSpot silently ignores), `lead` (no change) and `other`. The schema only restricts the property **name**, not the value. Consequence: the policy engine must check property values (allowed values, direction, "no-op" changes) and never trust the model; the LLM call must be async with retries and a fallback provider; and the AI is not on the critical path of ingest. | `spikes/llm_results/` | VERIFIED (observation)
 - 2026-12-17 | Groq / Ollama providers | Code paths written and tested offline only (fake network). Not run live: no Groq key; no Ollama model downloaded (Tisha: not enough disk space). Request shapes are from memory. | `spikes/spike_07_llm/providers.py` | UNVERIFIED
 
+## Phase 1 (P1.2-P1.5), 2026-12-19
+- 2026-12-19 | Local Postgres 18 | Service `postgresql-x64-18`, data dir `C:\Program Files\PostgreSQL\18\data`, server 18.4. Role `leadlift` (CREATEDB, password only in `.env`) owns databases `leadlift` and `leadlift_test`; created via a temporary `trust` line in `pg_hba.conf` (restored after). `postgres` password unknown and unchanged. | own setup | VERIFIED
+- 2026-12-19 | `uuidv7()` built in | Postgres 18 has `uuidv7()` as a built-in function; used as server default for UUID primary keys (time-ordered ids). Test `test_uuid_ids_are_generated_by_postgres` checks version 7. CI image `postgres:18` should match. | own test (local 18.4) | VERIFIED locally; CI UNVERIFIED until first green run
+- 2026-12-19 | CRM contract, live | Same 7 contract tests passed against SimCRM and against the `leadlifttest` account via `HubSpotAdapter`: upsert by email (`batch/upsert`, `new` flag), auto `lifecyclestage=lead`, history newest-first, backwards lifecycle = silent no-op, clear-then-set works, task/note with marker readable by id at once, archived = 404, unknown id = 404. Synthetic contacts archived after. | `LEADLIFT_LIVE_HUBSPOT=1 pytest tests/test_crm_contract.py` | VERIFIED (one run)
+- 2026-12-19 | HubSpot rate limit for our app | Throttle default 100 requests / 10 s comes from the Phase 1 playbook, not from docs checked for a static-auth app on a developer test account. Configurable. | playbook | UNVERIFIED
+- 2026-12-19 | 429 writes nothing | `HubSpotAdapter` retries creates after 429, assuming nothing was created (ADR 0003). | assumption | UNVERIFIED
+- 2026-12-19 | Email case | Adapter and SimCRM lower-case emails before upsert/hash. Whether HubSpot treats emails case-insensitively was not tested. | assumption | UNVERIFIED
+
 ## Items to verify in Phase 0
 - ~~Which webhook path works on my HubSpot account~~ static-auth project app, yes (2026-12-17)
 - ~~Webhook signature scheme (v1 vs v3) and replay window~~ v3, 5 minutes (2026-12-17)
