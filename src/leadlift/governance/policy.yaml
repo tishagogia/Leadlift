@@ -1,0 +1,35 @@
+# Leadlift policy rules (SPEC section 3, step 5). Data, not code: change a tier here, not in Python.
+#
+#   R0  low-risk and reversible (create a note or task)  -> auto-apply, still audited
+#   R1  property writes                                  -> human approval
+#   R2  owner or lifecycle changes                       -> approval + written reason
+#   R3  deletes, merges, customer-stage changes          -> blocked
+#
+# Deny by default: anything not listed here is R3. The highest tier of all matching rules wins.
+version: 1
+
+actions:
+  create_note: R0
+  create_task: R0
+  update_properties: R1      # then each property can raise the tier (below)
+  archive: R3
+  delete: R3
+  merge: R3
+
+# Properties the agent may write at all. Anything else -> R3 ("not on the allow list").
+properties:
+  R1: [jobtitle, company, phone, website, city, state, country, industry, hs_lead_status]
+  R2: [hubspot_owner_id, lifecyclestage]
+  R3: [email, firstname, lastname, hs_object_id]   # identity fields: never by the agent
+
+# Rules about VALUES (Phase 0 lessons: the LLM proposed a backwards lifecycle move).
+value_rules:
+  lifecyclestage:
+    order: [subscriber, lead, marketingqualifiedlead, salesqualifiedlead, opportunity, customer, evangelist, other]
+    backwards: R3            # HubSpot silently ignores it anyway (Spike 2)
+    customer_stage: [customer, evangelist]
+    customer_stage_change: R3   # moving to OR from a customer stage
+
+# A patch that changes nothing (new value == current value) is rejected, not tiered.
+reject_no_op: true
+max_properties_per_patch: 5
