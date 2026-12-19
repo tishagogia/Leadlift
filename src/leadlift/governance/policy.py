@@ -79,6 +79,11 @@ def evaluate(
     if tier is None:
         return Decision("R3", [f"action '{action_type}' is not in the policy (deny by default)"])
     d = Decision(tier, [f"action '{action_type}' is {tier}"])
+    if action_type == "rollback":
+        # Restores the before-image of one of OUR applied writes; value rules (e.g. "backwards")
+        # don't apply, because going back is the whole point. CAS in the executor protects humans.
+        d.reasons.append("restores our own earlier write; guarded by compare-and-swap")
+        return d
 
     if action_type != "update_properties":
         if patch and action_type not in ("create_note", "create_task"):

@@ -15,6 +15,9 @@ actions:
   archive: R3
   delete: R3
   merge: R3
+  # Undo of an applied proposal (P2.6). Needs a named human; the executor only writes if the
+  # CRM still holds exactly what we wrote (compare-and-swap), so a human edit is never undone.
+  rollback: R1
 
 # Properties the agent may write at all. Anything else -> R3 ("not on the allow list").
 properties:

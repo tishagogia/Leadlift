@@ -25,6 +25,7 @@ from typing import Any
 import httpx
 
 from leadlift.crm.base import (
+    BODY_PROPERTY,
     BadRequest,
     CreatedObject,
     CRMRecord,
@@ -230,6 +231,25 @@ class HubSpotAdapter:
             ]
             for name in properties
         }
+
+    def find_by_marker(self, object_type, marker):
+        # Spike 3: CONTAINS_TOKEN on hs_task_body / hs_note_body finds the full marker.
+        prop = BODY_PROPERTY[object_type]
+        body = {
+            "filterGroups": [
+                {"filters": [{"propertyName": prop, "operator": "CONTAINS_TOKEN", "value": marker}]}
+            ],
+            "properties": [prop],
+            "limit": 10,
+        }
+        resp = self._request(
+            "POST", f"/crm/v3/objects/{object_type}/search", idempotent=True, json=body
+        )
+        return [
+            str(r["id"])
+            for r in resp.json().get("results", [])
+            if marker in (r.get("properties", {}).get(prop) or "")
+        ]
 
 
 def _retry_after(resp: httpx.Response) -> float | None:

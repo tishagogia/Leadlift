@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leadlift approvals</title>
+<style>
+  :root { --ink:#1d2433; --muted:#5b6476; --line:#dfe3ea; --bg:#f6f7f9; --ok:#1f7a4d; --bad:#b42318; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:#fff; border-bottom:1px solid var(--line); padding:14px 24px; display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  header h1 { font-size:18px; margin:0 auto 0 0; }
+  header label { color:var(--muted); font-size:13px; }
+  input, textarea, button { font:inherit; }
+  input, textarea { border:1px solid var(--line); border-radius:6px; padding:6px 8px; background:#fff; }
+  main { max-width:860px; margin:24px auto; padding:0 16px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px 18px; margin-bottom:16px; }
+  .top { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  .tier { font-weight:700; font-size:12px; padding:2px 8px; border-radius:999px; background:#eef1f6; }
+  .tier.R2 { background:#fff4e5; color:#8a4b00; }
+  .meta { color:var(--muted); font-size:13px; }
+  table { width:100%; border-collapse:collapse; margin:12px 0; }
+  th, td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-size:12px; color:var(--muted); font-weight:600; }
+  .before { color:var(--bad); text-decoration:line-through; }
+  .after { color:var(--ok); font-weight:600; }
+  ul { margin:6px 0 0 18px; padding:0; }
+  .row { display:flex; gap:8px; margin-top:12px; align-items:flex-start; flex-wrap:wrap; }
+  textarea { flex:1 1 300px; min-height:38px; }
+  button { border:0; border-radius:6px; padding:8px 14px; cursor:pointer; font-weight:600; }
+  .approve { background:var(--ok); color:#fff; }
+  .reject { background:#fff; color:var(--bad); border:1px solid var(--bad); }
+  button:disabled { opacity:.5; cursor:default; }
+  .msg { margin-top:8px; font-size:13px; }
+  .msg.err { color:var(--bad); }
+  .empty { text-align:center; color:var(--muted); padding:48px 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Leadlift approvals</h1>
+  <label for="actor">Your name</label>
+  <input id="actor" placeholder="e.g. tisha" maxlength="100">
+  <button id="refresh" class="reject" type="button">Refresh</button>
+</header>
+<main id="list"><p class="empty">Loading…</p></main>
+
+<template id="card">
+  <section class="card">
+    <div class="top">
+      <span class="tier"></span>
+      <strong class="title"></strong>
+      <span class="meta expires"></span>
+    </div>
+    <table>
+      <thead><tr><th>Property</th><th>Now in HubSpot</th><th>After approval</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <div class="meta">Why this tier:</div><ul class="reasons"></ul>
+    <div class="meta evidence-head">Evidence from the agent:</div><ul class="evidence"></ul>
+    <div class="row">
+      <textarea class="reason" placeholder="Reason"></textarea>
+      <button class="approve" type="button">Approve</button>
+      <button class="reject" type="button">Reject</button>
+    </div>
+    <div class="msg"></div>
+  </section>
+</template>
+
+<script>
+// All server text goes in via textContent (never innerHTML), so nothing in a proposal can run as code.
+const list = document.getElementById("list");
+const actorInput = document.getElementById("actor");
+actorInput.value = localStorage.getItem("leadlift-actor") || "";
+actorInput.addEventListener("change", () => localStorage.setItem("leadlift-actor", actorInput.value.trim()));
+document.getElementById("refresh").addEventListener("click", load);
+
+function text(el, value) { el.textContent = value === null || value === undefined || value === "" ? "(empty)" : String(value); }
+
+function li(parent, items) {
+  parent.replaceChildren(...items.map(t => { const x = document.createElement("li"); x.textContent = t; return x; }));
+}
+
+async function load() {
+  let data;
+  try {
+    const r = await fetch("/proposals?status=proposed");
+    data = await r.json();
+  } catch (e) {
+    list.replaceChildren(Object.assign(document.createElement("p"), {className: "empty", textContent: "Could not reach the server."}));
+    return;
+  }
+  if (!data.length) {
+    list.replaceChildren(Object.assign(document.createElement("p"), {className: "empty", textContent: "Nothing waiting for approval."}));
+    return;
+  }
+  list.replaceChildren(...data.map(card));
+}
+
+function card(p) {
+  const node = document.getElementById("card").content.firstElementChild.cloneNode(true);
+  const tier = node.querySelector(".tier");
+  tier.textContent = p.risk_tier; tier.classList.add(p.risk_tier);
+  node.querySelector(".title").textContent = `${p.action_type} on ${p.target_object} ${p.target_id || ""}`;
+  node.querySelector(".expires").textContent = "expires " + new Date(p.expires_at).toLocaleString();
+  const tbody = node.querySelector("tbody");
+  for (const c of p.changes) {
+    const tr = document.createElement("tr");
+    const [a, b, d] = [document.createElement("td"), document.createElement("td"), document.createElement("td")];
+    a.textContent = c.property; text(b, c.before); text(d, c.after);
+    b.className = "before"; d.className = "after";
+    tr.append(a, b, d); tbody.append(tr);
+  }
+  li(node.querySelector(".reasons"), p.reasons);
+  li(node.querySelector(".evidence"), p.evidence);
+  if (!p.evidence.length) node.querySelector(".evidence-head").hidden = true;
+  const reason = node.querySelector(".reason");
+  reason.placeholder = p.needs_reason ? "Reason (required for R2 approvals and all rejections)" : "Reason (required to reject)";
+  const msg = node.querySelector(".msg");
+  const buttons = node.querySelectorAll("button");
+  async function send(kind) {
+    msg.className = "msg"; msg.textContent = "";
+    const actor = actorInput.value.trim();
+    if (!actor) { msg.className = "msg err"; msg.textContent = "Type your name at the top first."; return; }
+    buttons.forEach(b => b.disabled = true);
+    const r = await fetch(`/proposals/${p.id}/${kind}`, {
+      method: "POST", headers: {"Content-Type": "application/json"},
+      // diff_hash = the exact change shown on this card; the server refuses it if the change differs.
+      body: JSON.stringify({actor, diff_hash: p.diff_hash, reason: reason.value.trim() || null}),
+    });
+    const body = await r.json();
+    if (r.ok) { msg.textContent = kind === "approve" ? "Approved." : "Rejected."; setTimeout(load, 700); }
+    else {
+      msg.className = "msg err";
+      msg.textContent = (body.detail && body.detail.message) || "Refused (" + r.status + ")";
+      buttons.forEach(b => b.disabled = false);
+    }
+  }
+  node.querySelector(".approve").addEventListener("click", () => send("approve"));
+  node.querySelector(".reject").addEventListener("click", () => send("reject"));
+  return node;
+}
+load();
+</script>
+</body>
+</html>

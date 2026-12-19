@@ -10,6 +10,7 @@ Fault injection, for testing how the rest of Leadlift copes:
     sim.inject("429")              next call fails with RateLimited, nothing written
     sim.inject("500", times=2)     next 2 calls fail BEFORE writing
     sim.inject("500_after_apply")  next call WRITES, then fails (the "lost answer" case, ADR 0003)
+    sim.inject_on("update_properties", 2, "429")   only the 2nd update from now fails
     SimCRM(latency_s=0.2)          every call sleeps first
 A 5xx on a create raises UnknownOutcome (we cannot know if it was created), on anything else
 ServerError, exactly like HubSpotAdapter.
@@ -24,6 +25,7 @@ from datetime import UTC, datetime, timedelta
 from typing import Literal
 
 from leadlift.crm.base import (
+    BODY_PROPERTY,
     LIFECYCLE_ORDER,
     CreatedObject,
     CRMRecord,
@@ -46,10 +48,13 @@ class SimCRM:
     def __init__(
         self,
         latency_s: float = 0.0,
+        search_lag_s: float = 7.0,
         now: Callable[[], datetime] | None = None,
         sleep: Callable[[float], None] = time.sleep,
     ):
         self.latency_s = latency_s
+        self.search_lag_s = search_lag_s  # Spike 3: search finds new objects after ~7 s
+        self._created_at: dict[tuple[str, str], datetime] = {}
         self._now = now or (lambda: datetime.now(UTC))
         self._sleep = sleep
         self._ids = itertools.count(1001)
@@ -62,17 +67,25 @@ class SimCRM:
         self._history: dict[tuple[str, str], dict[str, list[HistoryEntry]]] = {}
         self._associations: dict[tuple[str, str], str] = {}
         self._faults: list[Fault] = []
+        self._faults_on: dict[tuple[str, int], Fault] = {}
         self.calls: list[str] = []  # every call, for tests
 
     # ---- fault injection -------------------------------------------------------------
     def inject(self, fault: Fault, times: int = 1) -> None:
         self._faults.extend([fault] * times)
 
+    def inject_on(self, op: str, nth: int, fault: Fault) -> None:
+        """Fail the nth call (1-based, counted from now) of operation `op`, e.g. the 2nd
+        update_properties of a batch."""
+        self._faults_on[(op, self.calls.count(op) + nth)] = fault
+
     def _enter(self, op: str, create: bool) -> Fault | None:
         self.calls.append(op)
         if self.latency_s:
             self._sleep(self.latency_s)
-        fault = self._faults.pop(0) if self._faults else None
+        fault = self._faults_on.pop((op, self.calls.count(op)), None)
+        if fault is None and self._faults:
+            fault = self._faults.pop(0)
         if fault == "429":
             raise RateLimited(retry_after=1.0)
         if fault == "500":
@@ -114,6 +127,7 @@ class SimCRM:
     def _new(self, object_type: ObjectType, props: dict[str, str]) -> str:
         record_id = str(next(self._ids))
         self._objects[object_type][record_id] = {}
+        self._created_at[(object_type, record_id)] = self._now()
         self._set(object_type, record_id, props)
         return record_id
 
@@ -186,6 +200,17 @@ class SimCRM:
         self._get(object_type, record_id)
         hist = self._history.get((object_type, record_id), {})
         return {name: list(hist.get(name, [])) for name in properties}
+
+    def find_by_marker(self, object_type, marker):
+        self._enter("find_by_marker", create=False)
+        prop = BODY_PROPERTY[object_type]
+        visible_before = self._now() - timedelta(seconds=self.search_lag_s)
+        return [
+            rid
+            for rid, obj in self._objects[object_type].items()
+            if marker in (obj.get(prop) or "")
+            and self._created_at[(object_type, rid)] <= visible_before
+        ]
 
     # ---- test helpers (not part of the protocol) -------------------------------------
     def edit_as_human(self, object_type: ObjectType, record_id: str, props: dict[str, str]):

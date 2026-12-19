@@ -8,6 +8,7 @@ If both pass, SimCRM is a faithful stand-in for HubSpot for the behaviour we rel
 from __future__ import annotations
 
 import os
+import time
 import uuid
 from datetime import UTC, datetime
 
@@ -44,7 +45,7 @@ class Tracker:
 @pytest.fixture(params=["sim", pytest.param("hubspot", marks=pytest.mark.live)])
 def crm(request):
     if request.param == "sim":
-        yield Tracker(SimCRM())
+        yield Tracker(SimCRM(search_lag_s=0))  # the lag itself is tested in test_executor
         return
     token = get_settings().hubspot_token.get_secret_value()
     if not (LIVE and token):
@@ -134,3 +135,29 @@ def test_archived_object_is_not_found(crm):
 def test_unknown_id_is_not_found(crm):
     with pytest.raises(NotFound):
         crm.get_record("contacts", "999999999999", ["email"])
+
+
+def test_marker_search_eventually_finds_task(crm):
+    """Search lags (~7 s on HubSpot, Spike 3), so poll for up to 60 s."""
+    _, contact = crm.contact()
+    marker = _marker()
+    task = crm.track(
+        crm.create_task(
+            TaskInput(
+                contact_id=contact.id,
+                subject="Find me",
+                body="Searchable",
+                marker=marker,
+                timestamp=datetime.now(UTC),
+            )
+        )
+    )
+    deadline = time.monotonic() + 60
+    found: list[str] = []
+    while time.monotonic() < deadline:
+        found = crm.find_by_marker("tasks", marker)
+        if found:
+            break
+        time.sleep(3)
+    assert found == [task.id]
+    assert crm.find_by_marker("tasks", _marker()) == []  # a different marker finds nothing

@@ -10,6 +10,7 @@ from fastapi.responses import JSONResponse
 from sqlalchemy.orm import Session, sessionmaker
 
 from leadlift import __version__
+from leadlift.api.proposals import router as proposals_router
 from leadlift.core.config import Settings, get_settings
 from leadlift.crm import CRMAdapter
 from leadlift.db.session import make_session_factory
@@ -38,6 +39,8 @@ def create_app(
     app.state.settings = settings
     app.state.sf = session_factory or make_session_factory(settings.database_url)
     app.state.crm = crm if crm is not None else _default_crm(settings)
+
+    app.include_router(proposals_router)
 
     @app.get("/health")
     def health() -> dict:

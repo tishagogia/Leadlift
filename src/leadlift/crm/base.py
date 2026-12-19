@@ -12,6 +12,7 @@ from typing import Literal, Protocol
 from pydantic import BaseModel, Field, model_validator
 
 ObjectType = Literal["contacts", "tasks", "notes"]
+BODY_PROPERTY = {"tasks": "hs_task_body", "notes": "hs_note_body"}
 
 # HubSpot lifecycle stages in order (default pipeline). Spike 2: moving BACKWARDS is a silent
 # no-op (HTTP 200, value unchanged); clearing to "" first, then setting, works.
@@ -125,3 +126,8 @@ class CRMAdapter(Protocol):
     def read_history(
         self, object_type: ObjectType, record_id: str, properties: list[str]
     ) -> dict[str, list[HistoryEntry]]: ...
+
+    def find_by_marker(self, object_type: ObjectType, marker: str) -> list[str]:
+        """Ids of tasks/notes whose body contains the marker. Uses CRM SEARCH, which lags:
+        new objects appear only after ~7 s (Spike 3). Never use it for a quick retry check."""
+        ...
