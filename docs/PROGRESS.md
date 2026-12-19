@@ -9,7 +9,11 @@
 - ADR 0003 (DB-first idempotency) **Accepted** by Tisha 2026-12-17.
 - **Phase 0 DONE 2026-12-17**; report: `docs/phase-reports/phase-0.md`.
 - Working mode changed 2026-12-17 (see CLAUDE.md "Update" line): build phase by phase, Claude writes [LEARN] code and explains after, local Postgres 18.
-- Phase 1 in progress: **P1.1 done 2026-12-17**. Next: P1.2 (database models + migration) — waiting for Tisha to create the local Postgres user/databases and add `DATABASE_URL` / `TEST_DATABASE_URL` to `.env`.
+- Phase 1 in progress: **P1.1 done 2026-12-17**. Next: P1.2 (database models + migration).
+- **BLOCKER (paused 2026-12-17): database not set up.** Local Postgres 18 service runs, but the `postgres` admin password is unknown (psql: "password authentication failed"; shared laptop, maybe installed by someone else). Note: psql hides typing, that is normal. Options given to Tisha: (a) get the `postgres` password and run the 3 `psql` commands (create role `leadlift` + databases `leadlift`, `leadlift_test`), then add `DATABASE_URL` and `TEST_DATABASE_URL` to `.env`; (b) **switch to Docker Postgres on port 5433** (Claude's recommendation if the password is unknown): Tisha opens Docker Desktop, Claude writes `docker-compose.yml` and env lines. Option (b) would undo the "local Postgres" choice: update CLAUDE.md line + memory.
+- Also pending: Tisha's 10 commits for Phase 0 end + P1.1 (commands given 2026-12-17), then check the GitHub Actions run is green.
+- Tomorrow: ask "a or b?", set up the DB, then build P1.2 to P1.5 in one go.
+- **2026-12-19: option (c) chosen, keep local Postgres 18.** Tisha's Windows user is an admin, so no password is needed: a one-off admin script backs up `pg_hba.conf`, adds a temporary `trust` line for `postgres` on localhost only, creates role `leadlift` (random password, CREATEDB) + databases `leadlift` and `leadlift_test`, restores `pg_hba.conf` (in a `finally` block), writes `DATABASE_URL` / `TEST_DATABASE_URL` into `.env` without printing them, then checks the login. The `postgres` password is unchanged. **DONE 2026-12-19**: Tisha ran it in an admin window; both login checks OK. Claude verified: app settings connect as `leadlift` to `leadlift` (server 18.4), and `pg_hba.conf` has no active `trust` line. **Blocker closed.** Backup copy left at `C:\Program Files\PostgreSQL\18\data\pg_hba.conf.leadlift-backup` (same as the original, harmless). Gotcha: a normal PowerShell is not admin; use `Start-Process powershell -Verb RunAs ...`.
 
 ## P0.3 history (paused 2026-12-10, finished 2026-12-17)
 Done:
