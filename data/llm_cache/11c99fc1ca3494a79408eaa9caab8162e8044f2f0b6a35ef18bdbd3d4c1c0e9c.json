@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "11c99fc1ca3494a79408eaa9caab8162e8044f2f0b6a35ef18bdbd3d4c1c0e9c",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"OPEN\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Lena from Atlasstack Labs attended a webinar and is currently researching options for now.\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"source\",\n    \"notes\"\n  ],\n  \"rationale\": \"Set the lead status to open and added a CRM note capturing Lena and Atlasstack Labs' webinar source and research status.\"\n}",
+ "recorded_at": "2026-12-19T11:36:40+00:00"
+}

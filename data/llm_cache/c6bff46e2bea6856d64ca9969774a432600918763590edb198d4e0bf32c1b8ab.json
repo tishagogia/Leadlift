@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "c6bff46e2bea6856d64ca9969774a432600918763590edb198d4e0bf32c1b8ab",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"OPEN\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Lead Ben from Northfern Logistics downloaded content.\"\n    },\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Follow up on content download\",\n      \"body\": \"Hi Ben, I saw you downloaded our content at Northfern Logistics. As a Sales Manager, I wanted to share some relevant retail insights for your 60-person team in NL.\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"company_size\",\n    \"industry\",\n    \"country\",\n    \"source\"\n  ],\n  \"rationale\": \"The lead is routed to nurture with a score of 23, so we set the status to open, add a CRM note, and create a follow-up task using all relevant facts.\"\n}",
+ "recorded_at": "2026-12-19T11:36:23+00:00"
+}

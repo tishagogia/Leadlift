@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "a586c627c6a383e41bf3d94e8b5c886f6b8c4455488fc759c69badf4374c2a1a",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Follow up with Chen at Silverfield Analytics\",\n      \"body\": \"Hi Chen, I saw you requested a demo for Silverfield Analytics. Since you are researching options for now, I wanted to reach out and see what specific features you are looking into. Let me know when you have a few minutes to chat.\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Inbound demo request from Chen, Sales Manager at Silverfield Analytics in SG. Notes indicate they are just researching options for now.\"\n    },\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"OPEN\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"notes\",\n    \"source\",\n    \"country\"\n  ],\n  \"rationale\": \"Since the lead requested a demo and is researching options as a sales manager, an SDR task and CRM note are created to initiate contact while respecting their exploratory stage.\"\n}",
+ "recorded_at": "2026-12-19T11:36:05+00:00"
+}

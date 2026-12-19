@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "d39bc7bd1cfe3cfce07ce7c6ac240d50f8f94e067e3f3efca82e296ac50c12f7",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"OPEN\"\n    },\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Follow up with Ivo regarding pricing_page inquiry\",\n      \"body\": \"Hi Ivo, I saw that you visited our pricing_page and asked about pricing for the team plan at Northwave Logistics. As VP Sales, you might want to know how our plans scale for your 25 team members in SG. Let's connect soon to discuss your retail industry needs.\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Lead Ivo from Northwave Logistics visited the pricing_page and asked about pricing for the team plan.\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"company_size\",\n    \"industry\",\n    \"country\",\n    \"source\",\n    \"notes\"\n  ],\n  \"rationale\": \"The lead is a VP Sales at a retail company who inquired about pricing from the pricing page, so an SDR task is created to follow up on the team plan.\"\n}",
+ "recorded_at": "2026-12-19T11:35:38+00:00"
+}

@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "4cf5a14f803f643f27015d1292942848f9330008ad951d5694f48d380f15b4f6",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Follow up with demo request from Dara\",\n      \"body\": \"Hi Dara, I saw your demo request for Irongrid Health. Since you are currently evaluating another vendor, I would love to schedule a brief call to discuss your requirements as CTO.\"\n    },\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"OPEN\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"source\",\n    \"notes\"\n  ],\n  \"rationale\": \"The lead requested a demo and is evaluating another vendor, requiring a prompt follow-up from the AE.\"\n}",
+ "recorded_at": "2026-12-19T11:34:27+00:00"
+}

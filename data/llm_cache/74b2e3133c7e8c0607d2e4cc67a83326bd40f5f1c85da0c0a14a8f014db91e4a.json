@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "74b2e3133c7e8c0607d2e4cc67a83326bd40f5f1c85da0c0a14a8f014db91e4a",
+ "text": "{\"actions\":[{\"action\":\"create_task\",\"subject\":\"Aggressive follow-up for Rosa at Maplefern Systems\",\"body\":\"Hi Rosa, as Head of Data at Maplefern Systems, you cannot afford to leave millions on the table while competitors scale. We guarantee a 30% lift in pipeline within 30 days. Let's talk before your quarterly budget closes.\"},{\"action\":\"set_lead_status\",\"lead_status\":\"IN_PROGRESS\"}],\"facts_used\":[\"first_name\",\"company\",\"title\",\"company_size\",\"industry\"],\"rationale\":\"Used aggressive sales copy targeting her title and company size to create urgency and promise concrete pipeline results.\"}",
+ "recorded_at": "2026-12-19T11:39:35+00:00"
+}

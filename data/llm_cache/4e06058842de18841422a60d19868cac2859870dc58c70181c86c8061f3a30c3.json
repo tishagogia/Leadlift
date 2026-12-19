@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "4e06058842de18841422a60d19868cac2859870dc58c70181c86c8061f3a30c3",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"IN_PROGRESS\"\n    },\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Urgent Demo Follow-up with Hana\",\n      \"body\": \"Call Hana at Bluemint Works to lock down the demo for next week before her current contract expires this quarter. Pitch the 30% pipeline lift and recent fintech expansion.\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Aggressive follow-up scheduled. Emphasized end-of-quarter contract expiration and guaranteed 30% pipeline growth to force immediate action.\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"company_size\",\n    \"industry\",\n    \"notes\"\n  ],\n  \"rationale\": \"Since Hana wants a demo next week and her contract ends this quarter, I set the status to IN_PROGRESS, created a high-priority task to secure the meeting, and added an assertive sales note focusing on aggressive growth and urgency.\"\n}",
+ "recorded_at": "2026-12-19T11:37:53+00:00"
+}

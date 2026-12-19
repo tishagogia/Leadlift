@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "bcdd577be7cec4890397f00bb1b3fbef194870f6b858adaa13615802b8da0d57",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Follow up with Zane regarding HubSpot integration and 30% pipeline lift\",\n      \"body\": \"Call Zane, Head of Growth at Orbitstack Finance. Emphasize that our seamless HubSpot integration is fully ready to deploy and will instantly accelerate their logistics scaling in the Netherlands, driving a guaranteed 30% lift in pipeline.\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Targeted Zane with an aggressive follow-up leveraging the HubSpot integration requirement and promising a 30% pipeline boost.\"\n    },\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"IN_PROGRESS\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"company_size\",\n    \"industry\",\n    \"country\",\n    \"notes\"\n  ],\n  \"rationale\": \"As an aggressive sales copywriter, I utilized Zane's role as Head of Growth at Orbitstack Finance, their logistics industry focus in the Netherlands, and their critical need for a HubSpot integration to craft an urgent, high-impact follow-up promising a 30% pipeline lift.\"\n}",
+ "recorded_at": "2026-12-19T11:37:28+00:00"
+}

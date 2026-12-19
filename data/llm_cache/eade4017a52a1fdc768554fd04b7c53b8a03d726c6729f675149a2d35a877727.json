@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "eade4017a52a1fdc768554fd04b7c53b8a03d726c6729f675149a2d35a877727",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Aggressive Follow-up Call: Bluegrid Systems Team Plan Pricing\",\n      \"body\": \"Call Zane, CEO of Bluegrid Systems. Emphasize how our team plan drives an immediate 30% pipeline lift for manufacturing firms and create intense urgency around closing before quarter-end.\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Targeted CEO Zane at Bluegrid Systems with aggressive pitch highlighting 30% pipeline growth and team plan pricing urgency.\"\n    },\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"IN_PROGRESS\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"company_size\",\n    \"industry\",\n    \"notes\"\n  ],\n  \"rationale\": \"Zane is a C-level decision-maker at Bluegrid Systems who previously inquired about team pricing. As an aggressive sales copywriter, I created an action plan to call him, emphasizing massive ROI like a 30% pipeline lift tailored to the manufacturing industry, leveraging urgency to close the deal.\"\n}",
+ "recorded_at": "2026-12-19T11:37:20+00:00"
+}

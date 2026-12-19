@@ -1,0 +1,3602 @@
+[
+ {
+  "id": "L0001",
+  "first_name": "Vik",
+  "last_name": "Dvorak",
+  "email": "vik.dvorak.0001@brightgridlogistics.example.com",
+  "company": "Brightgrid Logistics",
+  "domain": "brightgridlogistics.example.com",
+  "country": "AU",
+  "source": "paid_social",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-13T00:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "education",
+   "title": "Director of RevOps",
+   "observed_at": "2026-12-13T00:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0002",
+  "first_name": "Priya",
+  "last_name": "Cole",
+  "email": "priya.cole.0002@cedargridfinance.example.com",
+  "company": "Cedargrid Finance",
+  "domain": "cedargridfinance.example.com",
+  "country": "GB",
+  "source": "content_download",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-04T04:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "healthcare",
+   "title": "Marketing Manager",
+   "observed_at": "2026-12-04T04:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0003",
+  "first_name": "Lena",
+  "last_name": "Larsen",
+  "email": "lena.larsen.0003@bluewaveretail.example.com",
+  "company": "Bluewave Retail",
+  "domain": "bluewaveretail.example.com",
+  "country": "AU",
+  "source": "content_download",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-07T11:00:00+00:00",
+  "form": {
+   "company_size": 1200,
+   "industry": "media",
+   "title": "VP Marketing",
+   "observed_at": "2026-12-07T11:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0004",
+  "first_name": "Hana",
+  "last_name": "Ito",
+  "email": "hana.ito.0004@bluefernlogistics.example.com",
+  "company": "Bluefern Logistics",
+  "domain": "bluefernlogistics.example.com",
+  "country": "IN",
+  "source": "pricing_page",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-09T02:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "fintech",
+   "title": "Data Analyst",
+   "observed_at": "2026-12-09T02:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0005",
+  "first_name": "Vik",
+  "last_name": "Jensen",
+  "email": "vik.jensen.0005@brightgridfinance.example.com",
+  "company": "Brightgrid Finance",
+  "domain": "brightgridfinance.example.com",
+  "country": "AU",
+  "source": "content_download",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-11T04:00:00+00:00",
+  "form": {
+   "company_size": 4,
+   "industry": "media",
+   "title": "Head of Growth",
+   "observed_at": "2026-12-11T04:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0006",
+  "first_name": "Ivo",
+  "last_name": "Okafor",
+  "email": "ivo.okafor.0006@bluefieldsystems.example.com",
+  "company": "Bluefield Systems",
+  "domain": "bluefieldsystems.example.com",
+  "country": "SG",
+  "source": "content_download",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-13T10:00:00+00:00",
+  "form": {
+   "company_size": 5000,
+   "industry": "education",
+   "title": "Director of Sales",
+   "observed_at": "2026-12-13T10:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0007",
+  "first_name": "Ben",
+  "last_name": "Jensen",
+  "email": "ben.jensen.0007@northfernlogistics.example.com",
+  "company": "Northfern Logistics",
+  "domain": "northfernlogistics.example.com",
+  "country": "NL",
+  "source": "content_download",
+  "notes": "",
+  "created_at": "2026-12-05T05:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "retail",
+   "title": "Sales Manager",
+   "observed_at": "2026-12-05T05:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0008",
+  "first_name": "Priya",
+  "last_name": "Barros",
+  "email": "priya.barros.0008@novapathworks.example.com",
+  "company": "Novapath Works",
+  "domain": "novapathworks.example.com",
+  "country": "IN",
+  "source": "content_download",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-02T21:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "retail",
+   "title": "Head of Data",
+   "observed_at": "2026-12-02T21:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0009",
+  "first_name": "Yara",
+  "last_name": "Gupta",
+  "email": "yara.gupta.0009@brightgridsystems.example.com",
+  "company": "Brightgrid Systems",
+  "domain": "brightgridsystems.example.com",
+  "country": "DE",
+  "source": "demo_request",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-13T23:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "logistics",
+   "title": "Marketing Manager",
+   "observed_at": "2026-12-13T23:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0010",
+  "first_name": "Wen",
+  "last_name": "Petrov",
+  "email": "wen.petrov.0010@bluemintlogistics.example.com",
+  "company": "Bluemint Logistics",
+  "domain": "bluemintlogistics.example.com",
+  "country": "DE",
+  "source": "content_download",
+  "notes": "",
+  "created_at": "2026-12-07T14:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "manufacturing",
+   "title": "VP Marketing",
+   "observed_at": "2026-12-07T14:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0011",
+  "first_name": "Rosa",
+  "last_name": "Okafor",
+  "email": "rosa.okafor.0011@orbitmintworks.example.com",
+  "company": "Orbitmint Works",
+  "domain": "orbitmintworks.example.com",
+  "country": "IN",
+  "source": "demo_request",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-06T05:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "retail",
+   "title": "Data Analyst",
+   "observed_at": "2026-12-06T05:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0012",
+  "first_name": "Ben",
+  "last_name": "Sato",
+  "email": "ben.sato.0012@ironfieldanalytics.example.com",
+  "company": "Ironfield Analytics",
+  "domain": "ironfieldanalytics.example.com",
+  "country": "GB",
+  "source": "referral",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-02T19:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "fintech",
+   "title": "Head of Growth",
+   "observed_at": "2026-12-02T19:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0013",
+  "first_name": "Goran",
+  "last_name": "Fischer",
+  "email": "goran.fischer.0013@ironfernanalytics.example.com",
+  "company": "Ironfern Analytics",
+  "domain": "ironfernanalytics.example.com",
+  "country": "CA",
+  "source": "pricing_page",
+  "notes": "Working on a university project.",
+  "created_at": "2026-12-07T12:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "software",
+   "title": "Intern",
+   "observed_at": "2026-12-07T12:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0014",
+  "first_name": "Hana",
+  "last_name": "Dvorak",
+  "email": "hana.dvorak.0014@bluemintworks.example.com",
+  "company": "Bluemint Works",
+  "domain": "bluemintworks.example.com",
+  "country": "AU",
+  "source": "paid_social",
+  "notes": "Wants a demo next week; current contract ends this quarter.",
+  "created_at": "2026-12-12T07:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "fintech",
+   "title": "Data Analyst",
+   "observed_at": "2026-12-12T07:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0015",
+  "first_name": "Zane",
+  "last_name": "Khan",
+  "email": "zane.khan.0015@brightwaveretail.example.com",
+  "company": "Brightwave Retail",
+  "domain": "brightwaveretail.example.com",
+  "country": "SG",
+  "source": "pricing_page",
+  "notes": "Wants a demo next week; current contract ends this quarter.",
+  "created_at": "2026-12-14T22:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "logistics",
+   "title": "RevOps Manager",
+   "observed_at": "2026-12-14T22:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0016",
+  "first_name": "Sam",
+  "last_name": "Novak",
+  "email": "sam.novak.0016@atlasforgeanalytics.example.com",
+  "company": "Atlasforge Analytics",
+  "domain": "atlasforgeanalytics.example.com",
+  "country": "DE",
+  "source": "content_download",
+  "notes": "Wants a demo next week; current contract ends this quarter.",
+  "created_at": "2026-12-03T21:00:00+00:00",
+  "form": {
+   "company_size": 1200,
+   "industry": "media",
+   "title": "VP Operations",
+   "observed_at": "2026-12-03T21:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0017",
+  "first_name": "Lena",
+  "last_name": "Larsen",
+  "email": "lena.larsen.0017@atlasstacklabs.example.com",
+  "company": "Atlasstack Labs",
+  "domain": "atlasstacklabs.example.com",
+  "country": "NL",
+  "source": "webinar",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-08T06:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "media",
+   "title": "Marketing Manager",
+   "observed_at": "2026-12-08T06:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0018",
+  "first_name": "Ada",
+  "last_name": "Quist",
+  "email": "ada.quist.0018@vectorforgesystems.example.com",
+  "company": "Vectorforge Systems",
+  "domain": "vectorforgesystems.example.com",
+  "country": "CA",
+  "source": "webinar",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-10T12:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "healthcare",
+   "title": "RevOps Manager",
+   "observed_at": "2026-12-10T12:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0019",
+  "first_name": "Ivo",
+  "last_name": "Abbott",
+  "email": "ivo.abbott.0019@northwavelogistics.example.com",
+  "company": "Northwave Logistics",
+  "domain": "northwavelogistics.example.com",
+  "country": "SG",
+  "source": "pricing_page",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-01T02:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "retail",
+   "title": "VP Sales",
+   "observed_at": "2026-12-01T02:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0020",
+  "first_name": "Yara",
+  "last_name": "Ito",
+  "email": "yara.ito.0020@novafernworks.example.com",
+  "company": "Novafern Works",
+  "domain": "novafernworks.example.com",
+  "country": "DE",
+  "source": "pricing_page",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-10T00:00:00+00:00",
+  "form": {
+   "company_size": 4000,
+   "industry": "software",
+   "title": "Sales Manager",
+   "observed_at": "2026-12-10T00:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0021",
+  "first_name": "Tomas",
+  "last_name": "Okafor",
+  "email": "tomas.okafor.0021@northwavesystems.example.com",
+  "company": "Northwave Systems",
+  "domain": "northwavesystems.example.com",
+  "country": "DE",
+  "source": "webinar",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-13T14:00:00+00:00",
+  "form": {
+   "company_size": 1,
+   "industry": "media",
+   "title": "COO",
+   "observed_at": "2026-12-13T14:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0022",
+  "first_name": "Goran",
+  "last_name": "Tan",
+  "email": "goran.tan.0022@blueforgeretail.example.com",
+  "company": "Blueforge Retail",
+  "domain": "blueforgeretail.example.com",
+  "country": "SG",
+  "source": "webinar",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-12T06:00:00+00:00",
+  "form": {
+   "company_size": 30,
+   "industry": "healthcare",
+   "title": "Head of Data",
+   "observed_at": "2026-12-12T06:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0023",
+  "first_name": "Lena",
+  "last_name": "Gupta",
+  "email": "lena.gupta.0023@maplefernretail.example.com",
+  "company": "Maplefern Retail",
+  "domain": "maplefernretail.example.com",
+  "country": "NL",
+  "source": "webinar",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-02T00:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "software",
+   "title": "VP Engineering",
+   "observed_at": "2026-12-02T00:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0024",
+  "first_name": "Wen",
+  "last_name": "Dvorak",
+  "email": "wen.dvorak.0024@quietfernhealth.example.com",
+  "company": "Quietfern Health",
+  "domain": "quietfernhealth.example.com",
+  "country": "DE",
+  "source": "paid_social",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-12T18:00:00+00:00",
+  "form": {
+   "company_size": 8,
+   "industry": "software",
+   "title": "RevOps Manager",
+   "observed_at": "2026-12-12T18:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0025",
+  "first_name": "Eli",
+  "last_name": "Rossi",
+  "email": "eli.rossi.0025@ironminthealth.example.com",
+  "company": "Ironmint Health",
+  "domain": "ironminthealth.example.com",
+  "country": "CA",
+  "source": "content_download",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-12T20:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "retail",
+   "title": "Data Analyst",
+   "observed_at": "2026-12-12T20:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0026",
+  "first_name": "Wen",
+  "last_name": "Quist",
+  "email": "wen.quist.0026@quietstackretail.example.com",
+  "company": "Quietstack Retail",
+  "domain": "quietstackretail.example.com",
+  "country": "NL",
+  "source": "pricing_page",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-03T19:00:00+00:00",
+  "form": {
+   "company_size": 1500,
+   "industry": "healthcare",
+   "title": "SDR",
+   "observed_at": "2026-12-03T19:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0027",
+  "first_name": "Quinn",
+  "last_name": "Gupta",
+  "email": "quinn.gupta.0027@cedarfieldlogistics.example.com",
+  "company": "Cedarfield Logistics",
+  "domain": "cedarfieldlogistics.example.com",
+  "country": "DE",
+  "source": "referral",
+  "notes": "",
+  "created_at": "2026-12-11T21:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "manufacturing",
+   "title": "RevOps Manager",
+   "observed_at": "2026-12-11T21:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0028",
+  "first_name": "Fatima",
+  "last_name": "Gupta",
+  "email": "fatima.gupta.0028@northleaffinance.example.com",
+  "company": "Northleaf Finance",
+  "domain": "northleaffinance.example.com",
+  "country": "GB",
+  "source": "webinar",
+  "notes": "Wants a demo next week; current contract ends this quarter.",
+  "created_at": "2026-12-13T11:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "media",
+   "title": "Marketing Manager",
+   "observed_at": "2026-12-13T11:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0029",
+  "first_name": "Lena",
+  "last_name": "Gupta",
+  "email": "lena.gupta.0029@pixellooplogistics.example.com",
+  "company": "Pixelloop Logistics",
+  "domain": "pixellooplogistics.example.com",
+  "country": "AU",
+  "source": "webinar",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-13T16:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "retail",
+   "title": "Engineering Manager",
+   "observed_at": "2026-12-13T16:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0030",
+  "first_name": "Uma",
+  "last_name": "Okafor",
+  "email": "uma.okafor.0030@pixelmintlabs.example.com",
+  "company": "Pixelmint Labs",
+  "domain": "pixelmintlabs.example.com",
+  "country": "NL",
+  "source": "content_download",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-01T18:00:00+00:00",
+  "form": {
+   "company_size": 8,
+   "industry": "logistics",
+   "title": "Head of Growth",
+   "observed_at": "2026-12-01T18:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0031",
+  "first_name": "Dara",
+  "last_name": "Sato",
+  "email": "dara.sato.0031@irongridhealth.example.com",
+  "company": "Irongrid Health",
+  "domain": "irongridhealth.example.com",
+  "country": "NL",
+  "source": "demo_request",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-07T17:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "media",
+   "title": "CTO",
+   "observed_at": "2026-12-07T17:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0032",
+  "first_name": "Hana",
+  "last_name": "Larsen",
+  "email": "hana.larsen.0032@bluepathanalytics.example.com",
+  "company": "Bluepath Analytics",
+  "domain": "bluepathanalytics.example.com",
+  "country": "CA",
+  "source": "demo_request",
+  "notes": "",
+  "created_at": "2026-12-02T01:00:00+00:00",
+  "form": {
+   "company_size": 75,
+   "industry": "media",
+   "title": "Account Executive",
+   "observed_at": "2026-12-02T01:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0033",
+  "first_name": "Kai",
+  "last_name": "Ito",
+  "email": "kai.ito.0033@harborforgehealth.example.com",
+  "company": "Harborforge Health",
+  "domain": "harborforgehealth.example.com",
+  "country": "AU",
+  "source": "referral",
+  "notes": "Wants a demo next week; current contract ends this quarter.",
+  "created_at": "2026-12-03T17:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "logistics",
+   "title": "Account Executive",
+   "observed_at": "2026-12-03T17:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0034",
+  "first_name": "Ivo",
+  "last_name": "Novak",
+  "email": "ivo.novak.0034@bluefieldhealth.example.com",
+  "company": "Bluefield Health",
+  "domain": "bluefieldhealth.example.com",
+  "country": "GB",
+  "source": "demo_request",
+  "notes": "",
+  "created_at": "2026-12-07T12:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "retail",
+   "title": "Account Executive",
+   "observed_at": "2026-12-07T12:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0035",
+  "first_name": "Dara",
+  "last_name": "Eze",
+  "email": "dara.eze.0035@harborgridanalytics.example.com",
+  "company": "Harborgrid Analytics",
+  "domain": "harborgridanalytics.example.com",
+  "country": "AU",
+  "source": "paid_social",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-03T17:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "logistics",
+   "title": "Head of Data",
+   "observed_at": "2026-12-03T17:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0036",
+  "first_name": "Chen",
+  "last_name": "Eze",
+  "email": "chen.eze.0036@silverfieldanalytics.example.com",
+  "company": "Silverfield Analytics",
+  "domain": "silverfieldanalytics.example.com",
+  "country": "SG",
+  "source": "demo_request",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-09T23:00:00+00:00",
+  "form": {
+   "company_size": 80,
+   "industry": "software",
+   "title": "Sales Manager",
+   "observed_at": "2026-12-09T23:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0037",
+  "first_name": "Zane",
+  "last_name": "Quist",
+  "email": "zane.quist.0037@northpathsystems.example.com",
+  "company": "Northpath Systems",
+  "domain": "northpathsystems.example.com",
+  "country": "GB",
+  "source": "paid_social",
+  "notes": "Wants a demo next week; current contract ends this quarter.",
+  "created_at": "2026-12-09T03:00:00+00:00",
+  "form": {
+   "company_size": 8,
+   "industry": "healthcare",
+   "title": "Head of Growth",
+   "observed_at": "2026-12-09T03:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0038",
+  "first_name": "Omar",
+  "last_name": "Ito",
+  "email": "omar.ito.0038@bluepathlabs.example.com",
+  "company": "Bluepath Labs",
+  "domain": "bluepathlabs.example.com",
+  "country": "GB",
+  "source": "content_download",
+  "notes": "",
+  "created_at": "2026-12-10T18:00:00+00:00",
+  "form": {
+   "company_size": 5000,
+   "industry": "healthcare",
+   "title": "Marketing Manager",
+   "observed_at": "2026-12-10T18:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0039",
+  "first_name": "Rosa",
+  "last_name": "Moreau",
+  "email": "rosa.moreau.0039@maplefernsystems.example.com",
+  "company": "Maplefern Systems",
+  "domain": "maplefernsystems.example.com",
+  "country": "IN",
+  "source": "webinar",
+  "notes": "",
+  "created_at": "2026-12-14T16:00:00+00:00",
+  "form": {
+   "company_size": 1200,
+   "industry": "manufacturing",
+   "title": "Head of Data",
+   "observed_at": "2026-12-14T16:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0040",
+  "first_name": "Chen",
+  "last_name": "Dvorak",
+  "email": "chen.dvorak.0040@silverforgefinance.example.com",
+  "company": "Silverforge Finance",
+  "domain": "silverforgefinance.example.com",
+  "country": "NL",
+  "source": "paid_social",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-06T23:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "logistics",
+   "title": "Account Executive",
+   "observed_at": "2026-12-06T23:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0041",
+  "first_name": "Ivo",
+  "last_name": "Ito",
+  "email": "ivo.ito.0041@vectorfernworks.example.com",
+  "company": "Vectorfern Works",
+  "domain": "vectorfernworks.example.com",
+  "country": "US",
+  "source": "paid_social",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-09T10:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "logistics",
+   "title": "VP Sales",
+   "observed_at": "2026-12-09T10:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0042",
+  "first_name": "Omar",
+  "last_name": "Eze",
+  "email": "omar.eze.0042@cedarpathfinance.example.com",
+  "company": "Cedarpath Finance",
+  "domain": "cedarpathfinance.example.com",
+  "country": "CA",
+  "source": "content_download",
+  "notes": "",
+  "created_at": "2026-12-02T06:00:00+00:00",
+  "form": {
+   "company_size": 5000,
+   "industry": "education",
+   "title": "Marketing Manager",
+   "observed_at": "2026-12-02T06:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0043",
+  "first_name": "Hana",
+  "last_name": "Fischer",
+  "email": "hana.fischer.0043@cedargridanalytics.example.com",
+  "company": "Cedargrid Analytics",
+  "domain": "cedargridanalytics.example.com",
+  "country": "NL",
+  "source": "pricing_page",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-01T09:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "manufacturing",
+   "title": "VP Engineering",
+   "observed_at": "2026-12-01T09:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0044",
+  "first_name": "Goran",
+  "last_name": "Barros",
+  "email": "goran.barros.0044@lumenleafsystems.example.com",
+  "company": "Lumenleaf Systems",
+  "domain": "lumenleafsystems.example.com",
+  "country": "AU",
+  "source": "referral",
+  "notes": "Working on a university project.",
+  "created_at": "2026-12-03T00:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "fintech",
+   "title": "Student",
+   "observed_at": "2026-12-03T00:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0045",
+  "first_name": "Sam",
+  "last_name": "Quist",
+  "email": "sam.quist.0045@lumenfernfinance.example.com",
+  "company": "Lumenfern Finance",
+  "domain": "lumenfernfinance.example.com",
+  "country": "IN",
+  "source": "content_download",
+  "notes": "",
+  "created_at": "2026-12-09T09:00:00+00:00",
+  "form": {
+   "company_size": 75,
+   "industry": "media",
+   "title": "Marketing Manager",
+   "observed_at": "2026-12-09T09:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0046",
+  "first_name": "Priya",
+  "last_name": "Okafor",
+  "email": "priya.okafor.0046@atlasfieldlogistics.example.com",
+  "company": "Atlasfield Logistics",
+  "domain": "atlasfieldlogistics.example.com",
+  "country": "AU",
+  "source": "webinar",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-12T14:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "manufacturing",
+   "title": "CEO",
+   "observed_at": "2026-12-12T14:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0047",
+  "first_name": "Quinn",
+  "last_name": "Fischer",
+  "email": "quinn.fischer.0047@northforgeworks.example.com",
+  "company": "Northforge Works",
+  "domain": "northforgeworks.example.com",
+  "country": "SG",
+  "source": "content_download",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-09T08:00:00+00:00",
+  "form": {
+   "company_size": 5000,
+   "industry": "logistics",
+   "title": "Engineering Manager",
+   "observed_at": "2026-12-09T08:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0048",
+  "first_name": "Fatima",
+  "last_name": "Barros",
+  "email": "fatima.barros.0048@novaloopworks.example.com",
+  "company": "Novaloop Works",
+  "domain": "novaloopworks.example.com",
+  "country": "US",
+  "source": "paid_social",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-12T12:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "education",
+   "title": "Head of Data",
+   "observed_at": "2026-12-12T12:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0049",
+  "first_name": "Ada",
+  "last_name": "Tan",
+  "email": "ada.tan.0049@quietmintretail.example.com",
+  "company": "Quietmint Retail",
+  "domain": "quietmintretail.example.com",
+  "country": "DE",
+  "source": "paid_social",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-09T17:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "software",
+   "title": "Software Engineer",
+   "observed_at": "2026-12-09T17:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0050",
+  "first_name": "Zane",
+  "last_name": "Ito",
+  "email": "zane.ito.0050@atlasstacksystems.example.com",
+  "company": "Atlasstack Systems",
+  "domain": "atlasstacksystems.example.com",
+  "country": "CA",
+  "source": "demo_request",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-06T05:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "software",
+   "title": "Director of RevOps",
+   "observed_at": "2026-12-06T05:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0051",
+  "first_name": "Tomas",
+  "last_name": "Petrov",
+  "email": "tomas.petrov.0051@lumenmintanalytics.example.com",
+  "company": "Lumenmint Analytics",
+  "domain": "lumenmintanalytics.example.com",
+  "country": "US",
+  "source": "content_download",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-10T00:00:00+00:00",
+  "form": {
+   "company_size": 1200,
+   "industry": "software",
+   "title": "Marketing Manager",
+   "observed_at": "2026-12-10T00:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0052",
+  "first_name": "Nia",
+  "last_name": "Sato",
+  "email": "nia.sato.0052@harborloophealth.example.com",
+  "company": "Harborloop Health",
+  "domain": "harborloophealth.example.com",
+  "country": "CA",
+  "source": "pricing_page",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-05T04:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "logistics",
+   "title": "Chief Revenue Officer",
+   "observed_at": "2026-12-05T04:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0053",
+  "first_name": "Wen",
+  "last_name": "Jensen",
+  "email": "wen.jensen.0053@brightstacksystems.example.com",
+  "company": "Brightstack Systems",
+  "domain": "brightstacksystems.example.com",
+  "country": "IN",
+  "source": "paid_social",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-02T08:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "manufacturing",
+   "title": "Account Executive",
+   "observed_at": "2026-12-02T08:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0054",
+  "first_name": "Kai",
+  "last_name": "Okafor",
+  "email": "kai.okafor.0054@northgridlogistics.example.com",
+  "company": "Northgrid Logistics",
+  "domain": "northgridlogistics.example.com",
+  "country": "NL",
+  "source": "demo_request",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-10T16:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "healthcare",
+   "title": "RevOps Manager",
+   "observed_at": "2026-12-10T16:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0055",
+  "first_name": "Goran",
+  "last_name": "Gupta",
+  "email": "goran.gupta.0055@ironloopretail.example.com",
+  "company": "Ironloop Retail",
+  "domain": "ironloopretail.example.com",
+  "country": "GB",
+  "source": "demo_request",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-12T14:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "retail",
+   "title": "VP Engineering",
+   "observed_at": "2026-12-12T14:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0056",
+  "first_name": "Priya",
+  "last_name": "Barros",
+  "email": "priya.barros.0056@orbitfernfinance.example.com",
+  "company": "Orbitfern Finance",
+  "domain": "orbitfernfinance.example.com",
+  "country": "AU",
+  "source": "paid_social",
+  "notes": "",
+  "created_at": "2026-12-05T03:00:00+00:00",
+  "form": {
+   "company_size": 1200,
+   "industry": "healthcare",
+   "title": "SDR",
+   "observed_at": "2026-12-05T03:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0057",
+  "first_name": "Goran",
+  "last_name": "Khan",
+  "email": "goran.khan.0057@brightloopsystems.example.com",
+  "company": "Brightloop Systems",
+  "domain": "brightloopsystems.example.com",
+  "country": "NL",
+  "source": "webinar",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-07T19:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "manufacturing",
+   "title": "Account Executive",
+   "observed_at": "2026-12-07T19:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0058",
+  "first_name": "Yara",
+  "last_name": "Okafor",
+  "email": "yara.okafor.0058@ironmintworks.example.com",
+  "company": "Ironmint Works",
+  "domain": "ironmintworks.example.com",
+  "country": "AU",
+  "source": "paid_social",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-06T01:00:00+00:00",
+  "form": {
+   "company_size": 1200,
+   "industry": "fintech",
+   "title": "Head of Growth",
+   "observed_at": "2026-12-06T01:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0059",
+  "first_name": "Ivo",
+  "last_name": "Okafor",
+  "email": "ivo.okafor.0059@brightfieldsystems.example.com",
+  "company": "Brightfield Systems",
+  "domain": "brightfieldsystems.example.com",
+  "country": "AU",
+  "source": "content_download",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-12T22:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "fintech",
+   "title": "Head of Data",
+   "observed_at": "2026-12-12T22:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0060",
+  "first_name": "Vik",
+  "last_name": "Sato",
+  "email": "vik.sato.0060@orbitfieldlogistics.example.com",
+  "company": "Orbitfield Logistics",
+  "domain": "orbitfieldlogistics.example.com",
+  "country": "IN",
+  "source": "demo_request",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-01T01:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "media",
+   "title": "Account Executive",
+   "observed_at": "2026-12-01T01:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0061",
+  "first_name": "Quinn",
+  "last_name": "Dvorak",
+  "email": "quinn.dvorak.0061@pixelpathlogistics.example.com",
+  "company": "Pixelpath Logistics",
+  "domain": "pixelpathlogistics.example.com",
+  "country": "CA",
+  "source": "paid_social",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-06T14:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "retail",
+   "title": "Sales Manager",
+   "observed_at": "2026-12-06T14:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0062",
+  "first_name": "Vik",
+  "last_name": "Dvorak",
+  "email": "vik.dvorak.0062@brightleafretail.example.com",
+  "company": "Brightleaf Retail",
+  "domain": "brightleafretail.example.com",
+  "country": "US",
+  "source": "pricing_page",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-01T21:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "retail",
+   "title": "Engineering Manager",
+   "observed_at": "2026-12-01T21:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0063",
+  "first_name": "Lena",
+  "last_name": "Tan",
+  "email": "lena.tan.0063@ironwavefinance.example.com",
+  "company": "Ironwave Finance",
+  "domain": "ironwavefinance.example.com",
+  "country": "SG",
+  "source": "referral",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-11T17:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "education",
+   "title": "Director of RevOps",
+   "observed_at": "2026-12-11T17:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0064",
+  "first_name": "Omar",
+  "last_name": "Haas",
+  "email": "omar.haas.0064@northgridfinance.example.com",
+  "company": "Northgrid Finance",
+  "domain": "northgridfinance.example.com",
+  "country": "GB",
+  "source": "content_download",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-11T22:00:00+00:00",
+  "form": {
+   "company_size": 30,
+   "industry": "manufacturing",
+   "title": "VP Operations",
+   "observed_at": "2026-12-11T22:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0065",
+  "first_name": "Goran",
+  "last_name": "Jensen",
+  "email": "goran.jensen.0065@quietwavelabs.example.com",
+  "company": "Quietwave Labs",
+  "domain": "quietwavelabs.example.com",
+  "country": "GB",
+  "source": "pricing_page",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-12T09:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "education",
+   "title": "Software Engineer",
+   "observed_at": "2026-12-12T09:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0066",
+  "first_name": "Priya",
+  "last_name": "Ito",
+  "email": "priya.ito.0066@vectormintretail.example.com",
+  "company": "Vectormint Retail",
+  "domain": "vectormintretail.example.com",
+  "country": "DE",
+  "source": "referral",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-10T03:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "media",
+   "title": "SDR",
+   "observed_at": "2026-12-10T03:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0067",
+  "first_name": "Kai",
+  "last_name": "Barros",
+  "email": "kai.barros.0067@blueleafretail.example.com",
+  "company": "Blueleaf Retail",
+  "domain": "blueleafretail.example.com",
+  "country": "GB",
+  "source": "referral",
+  "notes": "Working on a university project.",
+  "created_at": "2026-12-08T22:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "manufacturing",
+   "title": "Student",
+   "observed_at": "2026-12-08T22:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0068",
+  "first_name": "Vik",
+  "last_name": "Novak",
+  "email": "vik.novak.0068@atlasfernlogistics.example.com",
+  "company": "Atlasfern Logistics",
+  "domain": "atlasfernlogistics.example.com",
+  "country": "US",
+  "source": "content_download",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-09T08:00:00+00:00",
+  "form": {
+   "company_size": 1200,
+   "industry": "media",
+   "title": "Marketing Manager",
+   "observed_at": "2026-12-09T08:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0069",
+  "first_name": "Hana",
+  "last_name": "Eze",
+  "email": "hana.eze.0069@atlasleafhealth.example.com",
+  "company": "Atlasleaf Health",
+  "domain": "atlasleafhealth.example.com",
+  "country": "CA",
+  "source": "webinar",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-03T08:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "media",
+   "title": "Account Executive",
+   "observed_at": "2026-12-03T08:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0070",
+  "first_name": "Ben",
+  "last_name": "Haas",
+  "email": "ben.haas.0070@atlasstackworks.example.com",
+  "company": "Atlasstack Works",
+  "domain": "atlasstackworks.example.com",
+  "country": "GB",
+  "source": "webinar",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-10T15:00:00+00:00",
+  "form": {
+   "company_size": 30,
+   "industry": "retail",
+   "title": "Head of Data",
+   "observed_at": "2026-12-10T15:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0071",
+  "first_name": "Chen",
+  "last_name": "Petrov",
+  "email": "chen.petrov.0071@maplewaveworks.example.com",
+  "company": "Maplewave Works",
+  "domain": "maplewaveworks.example.com",
+  "country": "CA",
+  "source": "content_download",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-10T20:00:00+00:00",
+  "form": {
+   "company_size": 5000,
+   "industry": "logistics",
+   "title": "CEO",
+   "observed_at": "2026-12-10T20:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0072",
+  "first_name": "Nia",
+  "last_name": "Moreau",
+  "email": "nia.moreau.0072@ironforgeworks.example.com",
+  "company": "Ironforge Works",
+  "domain": "ironforgeworks.example.com",
+  "country": "CA",
+  "source": "content_download",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-13T15:00:00+00:00",
+  "form": {
+   "company_size": 30,
+   "industry": "healthcare",
+   "title": "Head of Data",
+   "observed_at": "2026-12-13T15:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0073",
+  "first_name": "Yara",
+  "last_name": "Eze",
+  "email": "yara.eze.0073@pixelforgelogistics.example.com",
+  "company": "Pixelforge Logistics",
+  "domain": "pixelforgelogistics.example.com",
+  "country": "SG",
+  "source": "content_download",
+  "notes": "",
+  "created_at": "2026-12-02T23:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "education",
+   "title": "SDR",
+   "observed_at": "2026-12-02T23:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0074",
+  "first_name": "Dara",
+  "last_name": "Larsen",
+  "email": "dara.larsen.0074@cedarpathanalytics.example.com",
+  "company": "Cedarpath Analytics",
+  "domain": "cedarpathanalytics.example.com",
+  "country": "AU",
+  "source": "demo_request",
+  "notes": "Working on a university project.",
+  "created_at": "2026-12-10T05:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "software",
+   "title": "Student",
+   "observed_at": "2026-12-10T05:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0075",
+  "first_name": "Jun",
+  "last_name": "Haas",
+  "email": "jun.haas.0075@pixelgridanalytics.example.com",
+  "company": "Pixelgrid Analytics",
+  "domain": "pixelgridanalytics.example.com",
+  "country": "GB",
+  "source": "pricing_page",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-12T19:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "fintech",
+   "title": "SDR",
+   "observed_at": "2026-12-12T19:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0076",
+  "first_name": "Zane",
+  "last_name": "Haas",
+  "email": "zane.haas.0076@bluegridsystems.example.com",
+  "company": "Bluegrid Systems",
+  "domain": "bluegridsystems.example.com",
+  "country": "CA",
+  "source": "demo_request",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-12T07:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "manufacturing",
+   "title": "CEO",
+   "observed_at": "2026-12-12T07:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0077",
+  "first_name": "Sam",
+  "last_name": "Petrov",
+  "email": "sam.petrov.0077@quietmintlogistics.example.com",
+  "company": "Quietmint Logistics",
+  "domain": "quietmintlogistics.example.com",
+  "country": "SG",
+  "source": "paid_social",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-11T03:00:00+00:00",
+  "form": {
+   "company_size": 8,
+   "industry": "education",
+   "title": "Marketing Manager",
+   "observed_at": "2026-12-11T03:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0078",
+  "first_name": "Ivo",
+  "last_name": "Khan",
+  "email": "ivo.khan.0078@harbormintlabs.example.com",
+  "company": "Harbormint Labs",
+  "domain": "harbormintlabs.example.com",
+  "country": "GB",
+  "source": "referral",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-10T18:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "education",
+   "title": "RevOps Manager",
+   "observed_at": "2026-12-10T18:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0079",
+  "first_name": "Vik",
+  "last_name": "Dvorak",
+  "email": "vik.dvorak.0079@quietmintfinance.example.com",
+  "company": "Quietmint Finance",
+  "domain": "quietmintfinance.example.com",
+  "country": "GB",
+  "source": "pricing_page",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-01T03:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "retail",
+   "title": "Head of Data",
+   "observed_at": "2026-12-01T03:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0080",
+  "first_name": "Ben",
+  "last_name": "Okafor",
+  "email": "ben.okafor.0080@ironforgelogistics.example.com",
+  "company": "Ironforge Logistics",
+  "domain": "ironforgelogistics.example.com",
+  "country": "DE",
+  "source": "webinar",
+  "notes": "Wants a demo next week; current contract ends this quarter.",
+  "created_at": "2026-12-06T03:00:00+00:00",
+  "form": {
+   "company_size": 1200,
+   "industry": "education",
+   "title": "VP Sales",
+   "observed_at": "2026-12-06T03:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0081",
+  "first_name": "Quinn",
+  "last_name": "Barros",
+  "email": "quinn.barros.0081@cedarforgeanalytics.example.com",
+  "company": "Cedarforge Analytics",
+  "domain": "cedarforgeanalytics.example.com",
+  "country": "AU",
+  "source": "content_download",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-04T14:00:00+00:00",
+  "form": {
+   "company_size": 1200,
+   "industry": "media",
+   "title": "Head of Data",
+   "observed_at": "2026-12-04T14:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0082",
+  "first_name": "Vik",
+  "last_name": "Tan",
+  "email": "vik.tan.0082@harborwaveretail.example.com",
+  "company": "Harborwave Retail",
+  "domain": "harborwaveretail.example.com",
+  "country": "US",
+  "source": "content_download",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-08T01:00:00+00:00",
+  "form": {
+   "company_size": 600,
+   "industry": "fintech",
+   "title": "Director of Sales",
+   "observed_at": "2026-12-08T01:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0083",
+  "first_name": "Chen",
+  "last_name": "Larsen",
+  "email": "chen.larsen.0083@maplegridretail.example.com",
+  "company": "Maplegrid Retail",
+  "domain": "maplegridretail.example.com",
+  "country": "AU",
+  "source": "referral",
+  "notes": "",
+  "created_at": "2026-12-08T20:00:00+00:00",
+  "form": {
+   "company_size": 600,
+   "industry": "education",
+   "title": "RevOps Manager",
+   "observed_at": "2026-12-08T20:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0084",
+  "first_name": "Hana",
+  "last_name": "Jensen",
+  "email": "hana.jensen.0084@mapleloopworks.example.com",
+  "company": "Mapleloop Works",
+  "domain": "mapleloopworks.example.com",
+  "country": "US",
+  "source": "webinar",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-07T11:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "manufacturing",
+   "title": "VP Operations",
+   "observed_at": "2026-12-07T11:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0085",
+  "first_name": "Uma",
+  "last_name": "Novak",
+  "email": "uma.novak.0085@harborfernfinance.example.com",
+  "company": "Harborfern Finance",
+  "domain": "harborfernfinance.example.com",
+  "country": "IN",
+  "source": "webinar",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-02T23:00:00+00:00",
+  "form": {
+   "company_size": 1,
+   "industry": "manufacturing",
+   "title": "Sales Manager",
+   "observed_at": "2026-12-02T23:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0086",
+  "first_name": "Omar",
+  "last_name": "Barros",
+  "email": "omar.barros.0086@cedarforgeretail.example.com",
+  "company": "Cedarforge Retail",
+  "domain": "cedarforgeretail.example.com",
+  "country": "DE",
+  "source": "referral",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-03T22:00:00+00:00",
+  "form": {
+   "company_size": 450,
+   "industry": "logistics",
+   "title": "Software Engineer",
+   "observed_at": "2026-12-03T22:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0087",
+  "first_name": "Ada",
+  "last_name": "Moreau",
+  "email": "ada.moreau.0087@bluefieldfinance.example.com",
+  "company": "Bluefield Finance",
+  "domain": "bluefieldfinance.example.com",
+  "country": "GB",
+  "source": "webinar",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-12T08:00:00+00:00",
+  "form": {
+   "company_size": 450,
+   "industry": "logistics",
+   "title": "SDR",
+   "observed_at": "2026-12-12T08:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0088",
+  "first_name": "Lena",
+  "last_name": "Cole",
+  "email": "lena.cole.0088@lumenloophealth.example.com",
+  "company": "Lumenloop Health",
+  "domain": "lumenloophealth.example.com",
+  "country": "US",
+  "source": "demo_request",
+  "notes": "Working on a university project.",
+  "created_at": "2026-12-10T13:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "manufacturing",
+   "title": "Intern",
+   "observed_at": "2026-12-10T13:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0089",
+  "first_name": "Ivo",
+  "last_name": "Larsen",
+  "email": "ivo.larsen.0089@maplefernlogistics.example.com",
+  "company": "Maplefern Logistics",
+  "domain": "maplefernlogistics.example.com",
+  "country": "DE",
+  "source": "paid_social",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-13T08:00:00+00:00",
+  "form": {
+   "company_size": 8,
+   "industry": "manufacturing",
+   "title": "Director of Sales",
+   "observed_at": "2026-12-13T08:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0090",
+  "first_name": "Mateo",
+  "last_name": "Haas",
+  "email": "mateo.haas.0090@harborstacklabs.example.com",
+  "company": "Harborstack Labs",
+  "domain": "harborstacklabs.example.com",
+  "country": "CA",
+  "source": "pricing_page",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-14T05:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "software",
+   "title": "SDR",
+   "observed_at": "2026-12-14T05:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0091",
+  "first_name": "Dara",
+  "last_name": "Larsen",
+  "email": "dara.larsen.0091@cedarpathlabs.example.com",
+  "company": "Cedarpath Labs",
+  "domain": "cedarpathlabs.example.com",
+  "country": "SG",
+  "source": "paid_social",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-01T06:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "healthcare",
+   "title": "SDR",
+   "observed_at": "2026-12-01T06:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0092",
+  "first_name": "Eli",
+  "last_name": "Jensen",
+  "email": "eli.jensen.0092@pixelfieldlabs.example.com",
+  "company": "Pixelfield Labs",
+  "domain": "pixelfieldlabs.example.com",
+  "country": "SG",
+  "source": "content_download",
+  "notes": "",
+  "created_at": "2026-12-08T07:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "retail",
+   "title": "SDR",
+   "observed_at": "2026-12-08T07:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0093",
+  "first_name": "Yara",
+  "last_name": "Quist",
+  "email": "yara.quist.0093@northwavelabs.example.com",
+  "company": "Northwave Labs",
+  "domain": "northwavelabs.example.com",
+  "country": "US",
+  "source": "demo_request",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-05T23:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "software",
+   "title": "Head of Data",
+   "observed_at": "2026-12-05T23:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0094",
+  "first_name": "Ben",
+  "last_name": "Cole",
+  "email": "ben.cole.0094@orbitfernretail.example.com",
+  "company": "Orbitfern Retail",
+  "domain": "orbitfernretail.example.com",
+  "country": "IN",
+  "source": "content_download",
+  "notes": "Wants a demo next week; current contract ends this quarter.",
+  "created_at": "2026-12-07T20:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "logistics",
+   "title": "SDR",
+   "observed_at": "2026-12-07T20:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0095",
+  "first_name": "Ivo",
+  "last_name": "Eze",
+  "email": "ivo.eze.0095@lumengridsystems.example.com",
+  "company": "Lumengrid Systems",
+  "domain": "lumengridsystems.example.com",
+  "country": "CA",
+  "source": "paid_social",
+  "notes": "",
+  "created_at": "2026-12-09T02:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "media",
+   "title": "Head of Growth",
+   "observed_at": "2026-12-09T02:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0096",
+  "first_name": "Yara",
+  "last_name": "Dvorak",
+  "email": "yara.dvorak.0096@northgridworks.example.com",
+  "company": "Northgrid Works",
+  "domain": "northgridworks.example.com",
+  "country": "GB",
+  "source": "webinar",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-09T16:00:00+00:00",
+  "form": {
+   "company_size": 5000,
+   "industry": "education",
+   "title": "Director of Sales",
+   "observed_at": "2026-12-09T16:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0097",
+  "first_name": "Hana",
+  "last_name": "Gupta",
+  "email": "hana.gupta.0097@pixelleaffinance.example.com",
+  "company": "Pixelleaf Finance",
+  "domain": "pixelleaffinance.example.com",
+  "country": "NL",
+  "source": "pricing_page",
+  "notes": "",
+  "created_at": "2026-12-10T02:00:00+00:00",
+  "form": {
+   "company_size": 1200,
+   "industry": "software",
+   "title": "Account Executive",
+   "observed_at": "2026-12-10T02:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0098",
+  "first_name": "Yara",
+  "last_name": "Okafor",
+  "email": "yara.okafor.0098@silverwavesystems.example.com",
+  "company": "Silverwave Systems",
+  "domain": "silverwavesystems.example.com",
+  "country": "AU",
+  "source": "pricing_page",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-04T14:00:00+00:00",
+  "form": {
+   "company_size": 8,
+   "industry": "retail",
+   "title": "RevOps Manager",
+   "observed_at": "2026-12-04T14:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0099",
+  "first_name": "Nia",
+  "last_name": "Cole",
+  "email": "nia.cole.0099@novaloopfinance.example.com",
+  "company": "Novaloop Finance",
+  "domain": "novaloopfinance.example.com",
+  "country": "IN",
+  "source": "pricing_page",
+  "notes": "Wants a demo next week; current contract ends this quarter.",
+  "created_at": "2026-12-13T15:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "fintech",
+   "title": "VP Marketing",
+   "observed_at": "2026-12-13T15:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0100",
+  "first_name": "Tomas",
+  "last_name": "Gupta",
+  "email": "tomas.gupta.0100@novafernanalytics.example.com",
+  "company": "Novafern Analytics",
+  "domain": "novafernanalytics.example.com",
+  "country": "US",
+  "source": "demo_request",
+  "notes": "",
+  "created_at": "2026-12-03T12:00:00+00:00",
+  "form": {
+   "company_size": 1200,
+   "industry": "manufacturing",
+   "title": "Account Executive",
+   "observed_at": "2026-12-03T12:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0101",
+  "first_name": "Ivo",
+  "last_name": "Gupta",
+  "email": "ivo.gupta.0101@ironmintanalytics.example.com",
+  "company": "Ironmint Analytics",
+  "domain": "ironmintanalytics.example.com",
+  "country": "US",
+  "source": "webinar",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-06T05:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "logistics",
+   "title": "Software Engineer",
+   "observed_at": "2026-12-06T05:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0102",
+  "first_name": "Goran",
+  "last_name": "Moreau",
+  "email": "goran.moreau.0102@maplestackretail.example.com",
+  "company": "Maplestack Retail",
+  "domain": "maplestackretail.example.com",
+  "country": "US",
+  "source": "paid_social",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-04T22:00:00+00:00",
+  "form": {
+   "company_size": 8,
+   "industry": "manufacturing",
+   "title": "VP Engineering",
+   "observed_at": "2026-12-04T22:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0103",
+  "first_name": "Fatima",
+  "last_name": "Quist",
+  "email": "fatima.quist.0103@northleafhealth.example.com",
+  "company": "Northleaf Health",
+  "domain": "northleafhealth.example.com",
+  "country": "GB",
+  "source": "webinar",
+  "notes": "Wants a demo next week; current contract ends this quarter.",
+  "created_at": "2026-12-07T13:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "healthcare",
+   "title": "Chief Revenue Officer",
+   "observed_at": "2026-12-07T13:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0104",
+  "first_name": "Ada",
+  "last_name": "Jensen",
+  "email": "ada.jensen.0104@bluefieldworks.example.com",
+  "company": "Bluefield Works",
+  "domain": "bluefieldworks.example.com",
+  "country": "IN",
+  "source": "content_download",
+  "notes": "",
+  "created_at": "2026-12-02T17:00:00+00:00",
+  "form": {
+   "company_size": 8,
+   "industry": "healthcare",
+   "title": "Chief Revenue Officer",
+   "observed_at": "2026-12-02T17:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0105",
+  "first_name": "Vik",
+  "last_name": "Gupta",
+  "email": "vik.gupta.0105@brightfernworks.example.com",
+  "company": "Brightfern Works",
+  "domain": "brightfernworks.example.com",
+  "country": "US",
+  "source": "content_download",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-02T15:00:00+00:00",
+  "form": {
+   "company_size": 8,
+   "industry": "fintech",
+   "title": "RevOps Manager",
+   "observed_at": "2026-12-02T15:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0106",
+  "first_name": "Chen",
+  "last_name": "Abbott",
+  "email": "chen.abbott.0106@pixelforgeretail.example.com",
+  "company": "Pixelforge Retail",
+  "domain": "pixelforgeretail.example.com",
+  "country": "GB",
+  "source": "webinar",
+  "notes": "Working on a university project.",
+  "created_at": "2026-12-10T03:00:00+00:00",
+  "form": {
+   "company_size": 1200,
+   "industry": "logistics",
+   "title": "Intern",
+   "observed_at": "2026-12-10T03:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0107",
+  "first_name": "Yara",
+  "last_name": "Eze",
+  "email": "yara.eze.0107@vectorwavehealth.example.com",
+  "company": "Vectorwave Health",
+  "domain": "vectorwavehealth.example.com",
+  "country": "SG",
+  "source": "webinar",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-11T03:00:00+00:00",
+  "form": {
+   "company_size": 4,
+   "industry": "retail",
+   "title": "COO",
+   "observed_at": "2026-12-11T03:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0108",
+  "first_name": "Jun",
+  "last_name": "Haas",
+  "email": "jun.haas.0108@orbitloophealth.example.com",
+  "company": "Orbitloop Health",
+  "domain": "orbitloophealth.example.com",
+  "country": "SG",
+  "source": "paid_social",
+  "notes": "",
+  "created_at": "2026-12-04T21:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "software",
+   "title": "Sales Manager",
+   "observed_at": "2026-12-04T21:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0109",
+  "first_name": "Quinn",
+  "last_name": "Eze",
+  "email": "quinn.eze.0109@silverfernsystems.example.com",
+  "company": "Silverfern Systems",
+  "domain": "silverfernsystems.example.com",
+  "country": "AU",
+  "source": "content_download",
+  "notes": "",
+  "created_at": "2026-12-14T06:00:00+00:00",
+  "form": {
+   "company_size": 600,
+   "industry": "logistics",
+   "title": "Engineering Manager",
+   "observed_at": "2026-12-14T06:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0110",
+  "first_name": "Jun",
+  "last_name": "Abbott",
+  "email": "jun.abbott.0110@silverpathsystems.example.com",
+  "company": "Silverpath Systems",
+  "domain": "silverpathsystems.example.com",
+  "country": "IN",
+  "source": "referral",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-01T22:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "education",
+   "title": "Marketing Manager",
+   "observed_at": "2026-12-01T22:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0111",
+  "first_name": "Vik",
+  "last_name": "Cole",
+  "email": "vik.cole.0111@silverpathlabs.example.com",
+  "company": "Silverpath Labs",
+  "domain": "silverpathlabs.example.com",
+  "country": "SG",
+  "source": "demo_request",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-05T13:00:00+00:00",
+  "form": {
+   "company_size": 8,
+   "industry": "healthcare",
+   "title": "Director of Sales",
+   "observed_at": "2026-12-05T13:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0112",
+  "first_name": "Uma",
+  "last_name": "Novak",
+  "email": "uma.novak.0112@maplemintlabs.example.com",
+  "company": "Maplemint Labs",
+  "domain": "maplemintlabs.example.com",
+  "country": "CA",
+  "source": "pricing_page",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-13T10:00:00+00:00",
+  "form": {
+   "company_size": 1200,
+   "industry": "software",
+   "title": "Head of Data",
+   "observed_at": "2026-12-13T10:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0113",
+  "first_name": "Ada",
+  "last_name": "Okafor",
+  "email": "ada.okafor.0113@ironpathlabs.example.com",
+  "company": "Ironpath Labs",
+  "domain": "ironpathlabs.example.com",
+  "country": "IN",
+  "source": "paid_social",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-12T14:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "fintech",
+   "title": "Data Analyst",
+   "observed_at": "2026-12-12T14:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0114",
+  "first_name": "Jun",
+  "last_name": "Jensen",
+  "email": "jun.jensen.0114@maplefernlabs.example.com",
+  "company": "Maplefern Labs",
+  "domain": "maplefernlabs.example.com",
+  "country": "GB",
+  "source": "demo_request",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-12T05:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "manufacturing",
+   "title": "Director of Sales",
+   "observed_at": "2026-12-12T05:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0115",
+  "first_name": "Rosa",
+  "last_name": "Larsen",
+  "email": "rosa.larsen.0115@brightleaffinance.example.com",
+  "company": "Brightleaf Finance",
+  "domain": "brightleaffinance.example.com",
+  "country": "CA",
+  "source": "webinar",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-11T01:00:00+00:00",
+  "form": {
+   "company_size": 30,
+   "industry": "fintech",
+   "title": "SDR",
+   "observed_at": "2026-12-11T01:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0116",
+  "first_name": "Priya",
+  "last_name": "Sato",
+  "email": "priya.sato.0116@maplepathworks.example.com",
+  "company": "Maplepath Works",
+  "domain": "maplepathworks.example.com",
+  "country": "CA",
+  "source": "paid_social",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-05T10:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "manufacturing",
+   "title": "VP Engineering",
+   "observed_at": "2026-12-05T10:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0117",
+  "first_name": "Quinn",
+  "last_name": "Okafor",
+  "email": "quinn.okafor.0117@pixelstacklogistics.example.com",
+  "company": "Pixelstack Logistics",
+  "domain": "pixelstacklogistics.example.com",
+  "country": "US",
+  "source": "pricing_page",
+  "notes": "",
+  "created_at": "2026-12-08T22:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "fintech",
+   "title": "Marketing Manager",
+   "observed_at": "2026-12-08T22:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0118",
+  "first_name": "Ben",
+  "last_name": "Jensen",
+  "email": "ben.jensen.0118@orbitwaveretail.example.com",
+  "company": "Orbitwave Retail",
+  "domain": "orbitwaveretail.example.com",
+  "country": "NL",
+  "source": "pricing_page",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-10T11:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "media",
+   "title": "Head of Growth",
+   "observed_at": "2026-12-10T11:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0119",
+  "first_name": "Quinn",
+  "last_name": "Tan",
+  "email": "quinn.tan.0119@quietgridsystems.example.com",
+  "company": "Quietgrid Systems",
+  "domain": "quietgridsystems.example.com",
+  "country": "SG",
+  "source": "webinar",
+  "notes": "Wants a demo next week; current contract ends this quarter.",
+  "created_at": "2026-12-05T07:00:00+00:00",
+  "form": {
+   "company_size": 5000,
+   "industry": "software",
+   "title": "Sales Manager",
+   "observed_at": "2026-12-05T07:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0120",
+  "first_name": "Tomas",
+  "last_name": "Moreau",
+  "email": "tomas.moreau.0120@silverpathfinance.example.com",
+  "company": "Silverpath Finance",
+  "domain": "silverpathfinance.example.com",
+  "country": "IN",
+  "source": "demo_request",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-01T17:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "fintech",
+   "title": "Engineering Manager",
+   "observed_at": "2026-12-01T17:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0121",
+  "first_name": "Wen",
+  "last_name": "Novak",
+  "email": "wen.novak.0121@novaleafsystems.example.com",
+  "company": "Novaleaf Systems",
+  "domain": "novaleafsystems.example.com",
+  "country": "SG",
+  "source": "webinar",
+  "notes": "Wants a demo next week; current contract ends this quarter.",
+  "created_at": "2026-12-04T18:00:00+00:00",
+  "form": {
+   "company_size": 8,
+   "industry": "healthcare",
+   "title": "Director of Sales",
+   "observed_at": "2026-12-04T18:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0122",
+  "first_name": "Priya",
+  "last_name": "Jensen",
+  "email": "priya.jensen.0122@novalooplogistics.example.com",
+  "company": "Novaloop Logistics",
+  "domain": "novalooplogistics.example.com",
+  "country": "NL",
+  "source": "paid_social",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-13T15:00:00+00:00",
+  "form": {
+   "company_size": 8,
+   "industry": "logistics",
+   "title": "Marketing Manager",
+   "observed_at": "2026-12-13T15:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0123",
+  "first_name": "Eli",
+  "last_name": "Rossi",
+  "email": "eli.rossi.0123@vectorpathhealth.example.com",
+  "company": "Vectorpath Health",
+  "domain": "vectorpathhealth.example.com",
+  "country": "US",
+  "source": "referral",
+  "notes": "Working on a university project.",
+  "created_at": "2026-12-08T12:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "healthcare",
+   "title": "Student",
+   "observed_at": "2026-12-08T12:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0124",
+  "first_name": "Zane",
+  "last_name": "Dvorak",
+  "email": "zane.dvorak.0124@orbitstackfinance.example.com",
+  "company": "Orbitstack Finance",
+  "domain": "orbitstackfinance.example.com",
+  "country": "NL",
+  "source": "demo_request",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-01T12:00:00+00:00",
+  "form": {
+   "company_size": 1200,
+   "industry": "healthcare",
+   "title": "Head of Growth",
+   "observed_at": "2026-12-01T12:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0125",
+  "first_name": "Chen",
+  "last_name": "Moreau",
+  "email": "chen.moreau.0125@harborloopsystems.example.com",
+  "company": "Harborloop Systems",
+  "domain": "harborloopsystems.example.com",
+  "country": "IN",
+  "source": "content_download",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-07T09:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "software",
+   "title": "Software Engineer",
+   "observed_at": "2026-12-07T09:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0126",
+  "first_name": "Fatima",
+  "last_name": "Ito",
+  "email": "fatima.ito.0126@cedarpathsystems.example.com",
+  "company": "Cedarpath Systems",
+  "domain": "cedarpathsystems.example.com",
+  "country": "NL",
+  "source": "demo_request",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-06T13:00:00+00:00",
+  "form": {
+   "company_size": 450,
+   "industry": "logistics",
+   "title": "CTO",
+   "observed_at": "2026-12-06T13:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0127",
+  "first_name": "Kai",
+  "last_name": "Moreau",
+  "email": "kai.moreau.0127@silverfieldretail.example.com",
+  "company": "Silverfield Retail",
+  "domain": "silverfieldretail.example.com",
+  "country": "SG",
+  "source": "referral",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-06T06:00:00+00:00",
+  "form": {
+   "company_size": 600,
+   "industry": "software",
+   "title": "VP Marketing",
+   "observed_at": "2026-12-06T06:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0128",
+  "first_name": "Jun",
+  "last_name": "Barros",
+  "email": "jun.barros.0128@orbitfernworks.example.com",
+  "company": "Orbitfern Works",
+  "domain": "orbitfernworks.example.com",
+  "country": "IN",
+  "source": "webinar",
+  "notes": "",
+  "created_at": "2026-12-06T20:00:00+00:00",
+  "form": {
+   "company_size": 1200,
+   "industry": "fintech",
+   "title": "Head of Data",
+   "observed_at": "2026-12-06T20:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0129",
+  "first_name": "Wen",
+  "last_name": "Moreau",
+  "email": "wen.moreau.0129@northforgelogistics.example.com",
+  "company": "Northforge Logistics",
+  "domain": "northforgelogistics.example.com",
+  "country": "NL",
+  "source": "paid_social",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-03T14:00:00+00:00",
+  "form": {
+   "company_size": 8,
+   "industry": "software",
+   "title": "Software Engineer",
+   "observed_at": "2026-12-03T14:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0130",
+  "first_name": "Fatima",
+  "last_name": "Petrov",
+  "email": "fatima.petrov.0130@orbitleafsystems.example.com",
+  "company": "Orbitleaf Systems",
+  "domain": "orbitleafsystems.example.com",
+  "country": "US",
+  "source": "pricing_page",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-07T17:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "fintech",
+   "title": "Director of Sales",
+   "observed_at": "2026-12-07T17:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0131",
+  "first_name": "Mateo",
+  "last_name": "Moreau",
+  "email": "mateo.moreau.0131@pixelwavesystems.example.com",
+  "company": "Pixelwave Systems",
+  "domain": "pixelwavesystems.example.com",
+  "country": "AU",
+  "source": "paid_social",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-13T11:00:00+00:00",
+  "form": {
+   "company_size": 5000,
+   "industry": "healthcare",
+   "title": "Data Analyst",
+   "observed_at": "2026-12-13T11:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0132",
+  "first_name": "Zane",
+  "last_name": "Abbott",
+  "email": "zane.abbott.0132@vectorwavefinance.example.com",
+  "company": "Vectorwave Finance",
+  "domain": "vectorwavefinance.example.com",
+  "country": "SG",
+  "source": "content_download",
+  "notes": "",
+  "created_at": "2026-12-06T14:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "healthcare",
+   "title": "Head of Growth",
+   "observed_at": "2026-12-06T14:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0133",
+  "first_name": "Zane",
+  "last_name": "Gupta",
+  "email": "zane.gupta.0133@lumenstackretail.example.com",
+  "company": "Lumenstack Retail",
+  "domain": "lumenstackretail.example.com",
+  "country": "CA",
+  "source": "content_download",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-01T07:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "logistics",
+   "title": "Director of RevOps",
+   "observed_at": "2026-12-01T07:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0134",
+  "first_name": "Sam",
+  "last_name": "Jensen",
+  "email": "sam.jensen.0134@quietfernlabs.example.com",
+  "company": "Quietfern Labs",
+  "domain": "quietfernlabs.example.com",
+  "country": "GB",
+  "source": "webinar",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-09T06:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "logistics",
+   "title": "Marketing Manager",
+   "observed_at": "2026-12-09T06:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0135",
+  "first_name": "Uma",
+  "last_name": "Cole",
+  "email": "uma.cole.0135@brightloopretail.example.com",
+  "company": "Brightloop Retail",
+  "domain": "brightloopretail.example.com",
+  "country": "IN",
+  "source": "webinar",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-09T00:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "education",
+   "title": "Marketing Manager",
+   "observed_at": "2026-12-09T00:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0136",
+  "first_name": "Goran",
+  "last_name": "Fischer",
+  "email": "goran.fischer.0136@cedarfernanalytics.example.com",
+  "company": "Cedarfern Analytics",
+  "domain": "cedarfernanalytics.example.com",
+  "country": "AU",
+  "source": "webinar",
+  "notes": "Working on a university project.",
+  "created_at": "2026-12-07T20:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "education",
+   "title": "Intern",
+   "observed_at": "2026-12-07T20:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0137",
+  "first_name": "Uma",
+  "last_name": "Jensen",
+  "email": "uma.jensen.0137@silverleafworks.example.com",
+  "company": "Silverleaf Works",
+  "domain": "silverleafworks.example.com",
+  "country": "IN",
+  "source": "content_download",
+  "notes": "Wants a demo next week; current contract ends this quarter.",
+  "created_at": "2026-12-01T02:00:00+00:00",
+  "form": {
+   "company_size": 180,
+   "industry": "manufacturing",
+   "title": "RevOps Manager",
+   "observed_at": "2026-12-01T02:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0138",
+  "first_name": "Ben",
+  "last_name": "Rossi",
+  "email": "ben.rossi.0138@harborleaflabs.example.com",
+  "company": "Harborleaf Labs",
+  "domain": "harborleaflabs.example.com",
+  "country": "AU",
+  "source": "pricing_page",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-13T00:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "logistics",
+   "title": "Software Engineer",
+   "observed_at": "2026-12-13T00:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0139",
+  "first_name": "Quinn",
+  "last_name": "Cole",
+  "email": "quinn.cole.0139@novagridhealth.example.com",
+  "company": "Novagrid Health",
+  "domain": "novagridhealth.example.com",
+  "country": "IN",
+  "source": "demo_request",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-04T18:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "retail",
+   "title": "Head of Growth",
+   "observed_at": "2026-12-04T18:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0140",
+  "first_name": "Wen",
+  "last_name": "Haas",
+  "email": "wen.haas.0140@brightmintlogistics.example.com",
+  "company": "Brightmint Logistics",
+  "domain": "brightmintlogistics.example.com",
+  "country": "IN",
+  "source": "pricing_page",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-02T04:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "education",
+   "title": "RevOps Manager",
+   "observed_at": "2026-12-02T04:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0141",
+  "first_name": "Jun",
+  "last_name": "Quist",
+  "email": "jun.quist.0141@brightfieldhealth.example.com",
+  "company": "Brightfield Health",
+  "domain": "brightfieldhealth.example.com",
+  "country": "AU",
+  "source": "content_download",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-05T16:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "healthcare",
+   "title": "Director of RevOps",
+   "observed_at": "2026-12-05T16:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0142",
+  "first_name": "Rosa",
+  "last_name": "Jensen",
+  "email": "rosa.jensen.0142@quietfieldfinance.example.com",
+  "company": "Quietfield Finance",
+  "domain": "quietfieldfinance.example.com",
+  "country": "AU",
+  "source": "content_download",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-12T21:00:00+00:00",
+  "form": {
+   "company_size": 1200,
+   "industry": "fintech",
+   "title": "Marketing Manager",
+   "observed_at": "2026-12-12T21:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0143",
+  "first_name": "Fatima",
+  "last_name": "Tan",
+  "email": "fatima.tan.0143@northleaflogistics.example.com",
+  "company": "Northleaf Logistics",
+  "domain": "northleaflogistics.example.com",
+  "country": "AU",
+  "source": "demo_request",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-05T05:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "retail",
+   "title": "VP Operations",
+   "observed_at": "2026-12-05T05:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0144",
+  "first_name": "Yara",
+  "last_name": "Haas",
+  "email": "yara.haas.0144@orbitforgefinance.example.com",
+  "company": "Orbitforge Finance",
+  "domain": "orbitforgefinance.example.com",
+  "country": "US",
+  "source": "webinar",
+  "notes": "",
+  "created_at": "2026-12-04T01:00:00+00:00",
+  "form": {
+   "company_size": 5000,
+   "industry": "fintech",
+   "title": "Account Executive",
+   "observed_at": "2026-12-04T01:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0145",
+  "first_name": "Fatima",
+  "last_name": "Barros",
+  "email": "fatima.barros.0145@bluegridfinance.example.com",
+  "company": "Bluegrid Finance",
+  "domain": "bluegridfinance.example.com",
+  "country": "DE",
+  "source": "referral",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-12T18:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "manufacturing",
+   "title": "Sales Manager",
+   "observed_at": "2026-12-12T18:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0146",
+  "first_name": "Zane",
+  "last_name": "Eze",
+  "email": "zane.eze.0146@orbitleafworks.example.com",
+  "company": "Orbitleaf Works",
+  "domain": "orbitleafworks.example.com",
+  "country": "CA",
+  "source": "referral",
+  "notes": "Wants a demo next week; current contract ends this quarter.",
+  "created_at": "2026-12-07T19:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "logistics",
+   "title": "Software Engineer",
+   "observed_at": "2026-12-07T19:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0147",
+  "first_name": "Fatima",
+  "last_name": "Fischer",
+  "email": "fatima.fischer.0147@lumenpathhealth.example.com",
+  "company": "Lumenpath Health",
+  "domain": "lumenpathhealth.example.com",
+  "country": "DE",
+  "source": "referral",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-03T03:00:00+00:00",
+  "form": {
+   "company_size": 3600,
+   "industry": "fintech",
+   "title": "Software Engineer",
+   "observed_at": "2026-12-03T03:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0148",
+  "first_name": "Sam",
+  "last_name": "Okafor",
+  "email": "sam.okafor.0148@maplefieldsystems.example.com",
+  "company": "Maplefield Systems",
+  "domain": "maplefieldsystems.example.com",
+  "country": "DE",
+  "source": "webinar",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-07T08:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "logistics",
+   "title": "Software Engineer",
+   "observed_at": "2026-12-07T08:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0149",
+  "first_name": "Nia",
+  "last_name": "Abbott",
+  "email": "nia.abbott.0149@cedarwaveretail.example.com",
+  "company": "Cedarwave Retail",
+  "domain": "cedarwaveretail.example.com",
+  "country": "GB",
+  "source": "content_download",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-02T15:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "education",
+   "title": "Engineering Manager",
+   "observed_at": "2026-12-02T15:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0150",
+  "first_name": "Hana",
+  "last_name": "Tan",
+  "email": "hana.tan.0150@ironpathretail.example.com",
+  "company": "Ironpath Retail",
+  "domain": "ironpathretail.example.com",
+  "country": "AU",
+  "source": "pricing_page",
+  "notes": "",
+  "created_at": "2026-12-10T11:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "logistics",
+   "title": "Account Executive",
+   "observed_at": "2026-12-10T11:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0151",
+  "first_name": "Dara",
+  "last_name": "Dvorak",
+  "email": "dara.dvorak.0151@maplepathsystems.example.com",
+  "company": "Maplepath Systems",
+  "domain": "maplepathsystems.example.com",
+  "country": "DE",
+  "source": "webinar",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-06T11:00:00+00:00",
+  "form": {
+   "company_size": 12000,
+   "industry": "retail",
+   "title": "RevOps Manager",
+   "observed_at": "2026-12-06T11:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0152",
+  "first_name": "Nia",
+  "last_name": "Moreau",
+  "email": "nia.moreau.0152@quietforgesystems.example.com",
+  "company": "Quietforge Systems",
+  "domain": "quietforgesystems.example.com",
+  "country": "NL",
+  "source": "demo_request",
+  "notes": "",
+  "created_at": "2026-12-08T02:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "retail",
+   "title": "Account Executive",
+   "observed_at": "2026-12-08T02:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0153",
+  "first_name": "Tomas",
+  "last_name": "Khan",
+  "email": "tomas.khan.0153@ironfernlabs.example.com",
+  "company": "Ironfern Labs",
+  "domain": "ironfernlabs.example.com",
+  "country": "CA",
+  "source": "webinar",
+  "notes": "",
+  "created_at": "2026-12-02T18:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "manufacturing",
+   "title": "Head of Data",
+   "observed_at": "2026-12-02T18:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0154",
+  "first_name": "Chen",
+  "last_name": "Rossi",
+  "email": "chen.rossi.0154@blueleafanalytics.example.com",
+  "company": "Blueleaf Analytics",
+  "domain": "blueleafanalytics.example.com",
+  "country": "GB",
+  "source": "webinar",
+  "notes": "",
+  "created_at": "2026-12-05T00:00:00+00:00",
+  "form": {
+   "company_size": 5000,
+   "industry": "retail",
+   "title": "Director of RevOps",
+   "observed_at": "2026-12-05T00:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0155",
+  "first_name": "Eli",
+  "last_name": "Novak",
+  "email": "eli.novak.0155@orbitgridretail.example.com",
+  "company": "Orbitgrid Retail",
+  "domain": "orbitgridretail.example.com",
+  "country": "NL",
+  "source": "demo_request",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-11T01:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "fintech",
+   "title": "Data Analyst",
+   "observed_at": "2026-12-11T01:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0156",
+  "first_name": "Quinn",
+  "last_name": "Sato",
+  "email": "quinn.sato.0156@maplestackanalytics.example.com",
+  "company": "Maplestack Analytics",
+  "domain": "maplestackanalytics.example.com",
+  "country": "US",
+  "source": "demo_request",
+  "notes": "Working on a university project.",
+  "created_at": "2026-12-08T23:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "education",
+   "title": "Student",
+   "observed_at": "2026-12-08T23:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0157",
+  "first_name": "Eli",
+  "last_name": "Sato",
+  "email": "eli.sato.0157@orbitfieldanalytics.example.com",
+  "company": "Orbitfield Analytics",
+  "domain": "orbitfieldanalytics.example.com",
+  "country": "NL",
+  "source": "demo_request",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-10T23:00:00+00:00",
+  "form": {
+   "company_size": 250,
+   "industry": "logistics",
+   "title": "Engineering Manager",
+   "observed_at": "2026-12-10T23:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0158",
+  "first_name": "Fatima",
+  "last_name": "Eze",
+  "email": "fatima.eze.0158@bluepathworks.example.com",
+  "company": "Bluepath Works",
+  "domain": "bluepathworks.example.com",
+  "country": "SG",
+  "source": "webinar",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-05T19:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "logistics",
+   "title": "Marketing Manager",
+   "observed_at": "2026-12-05T19:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0159",
+  "first_name": "Hana",
+  "last_name": "Abbott",
+  "email": "hana.abbott.0159@pixelwaveworks.example.com",
+  "company": "Pixelwave Works",
+  "domain": "pixelwaveworks.example.com",
+  "country": "IN",
+  "source": "paid_social",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-14T06:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "manufacturing",
+   "title": "Director of RevOps",
+   "observed_at": "2026-12-14T06:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0160",
+  "first_name": "Vik",
+  "last_name": "Okafor",
+  "email": "vik.okafor.0160@brightmintsystems.example.com",
+  "company": "Brightmint Systems",
+  "domain": "brightmintsystems.example.com",
+  "country": "CA",
+  "source": "content_download",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-06T18:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "software",
+   "title": "Director of Sales",
+   "observed_at": "2026-12-06T18:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0161",
+  "first_name": "Sam",
+  "last_name": "Cole",
+  "email": "sam.cole.0161@orbitstacklabs.example.com",
+  "company": "Orbitstack Labs",
+  "domain": "orbitstacklabs.example.com",
+  "country": "IN",
+  "source": "pricing_page",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-01T14:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "fintech",
+   "title": "Account Executive",
+   "observed_at": "2026-12-01T14:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0162",
+  "first_name": "Yara",
+  "last_name": "Eze",
+  "email": "yara.eze.0162@lumenforgelogistics.example.com",
+  "company": "Lumenforge Logistics",
+  "domain": "lumenforgelogistics.example.com",
+  "country": "US",
+  "source": "paid_social",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-04T09:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "retail",
+   "title": "Director of Sales",
+   "observed_at": "2026-12-04T09:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0163",
+  "first_name": "Yara",
+  "last_name": "Gupta",
+  "email": "yara.gupta.0163@orbitfernlogistics.example.com",
+  "company": "Orbitfern Logistics",
+  "domain": "orbitfernlogistics.example.com",
+  "country": "SG",
+  "source": "content_download",
+  "notes": "Working on a university project.",
+  "created_at": "2026-12-09T05:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "media",
+   "title": "Intern",
+   "observed_at": "2026-12-09T05:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0164",
+  "first_name": "Priya",
+  "last_name": "Jensen",
+  "email": "priya.jensen.0164@vectorstacklogistics.example.com",
+  "company": "Vectorstack Logistics",
+  "domain": "vectorstacklogistics.example.com",
+  "country": "DE",
+  "source": "demo_request",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-11T13:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "fintech",
+   "title": "VP Marketing",
+   "observed_at": "2026-12-11T13:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0165",
+  "first_name": "Kai",
+  "last_name": "Tan",
+  "email": "kai.tan.0165@ironleafsystems.example.com",
+  "company": "Ironleaf Systems",
+  "domain": "ironleafsystems.example.com",
+  "country": "NL",
+  "source": "demo_request",
+  "notes": "",
+  "created_at": "2026-12-01T21:00:00+00:00",
+  "form": {
+   "company_size": 5000,
+   "industry": "retail",
+   "title": "SDR",
+   "observed_at": "2026-12-01T21:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0166",
+  "first_name": "Yara",
+  "last_name": "Abbott",
+  "email": "yara.abbott.0166@ironwavelogistics.example.com",
+  "company": "Ironwave Logistics",
+  "domain": "ironwavelogistics.example.com",
+  "country": "AU",
+  "source": "content_download",
+  "notes": "Wants a demo next week; current contract ends this quarter.",
+  "created_at": "2026-12-01T16:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "software",
+   "title": "Engineering Manager",
+   "observed_at": "2026-12-01T16:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0167",
+  "first_name": "Quinn",
+  "last_name": "Haas",
+  "email": "quinn.haas.0167@ironpathlogistics.example.com",
+  "company": "Ironpath Logistics",
+  "domain": "ironpathlogistics.example.com",
+  "country": "DE",
+  "source": "pricing_page",
+  "notes": "",
+  "created_at": "2026-12-01T01:00:00+00:00",
+  "form": {
+   "company_size": 1200,
+   "industry": "manufacturing",
+   "title": "Account Executive",
+   "observed_at": "2026-12-01T01:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0168",
+  "first_name": "Vik",
+  "last_name": "Eze",
+  "email": "vik.eze.0168@silverloophealth.example.com",
+  "company": "Silverloop Health",
+  "domain": "silverloophealth.example.com",
+  "country": "NL",
+  "source": "content_download",
+  "notes": "",
+  "created_at": "2026-12-10T08:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "retail",
+   "title": "Data Analyst",
+   "observed_at": "2026-12-10T08:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0169",
+  "first_name": "Yara",
+  "last_name": "Barros",
+  "email": "yara.barros.0169@maplestackhealth.example.com",
+  "company": "Maplestack Health",
+  "domain": "maplestackhealth.example.com",
+  "country": "US",
+  "source": "paid_social",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-03T07:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "retail",
+   "title": "Sales Manager",
+   "observed_at": "2026-12-03T07:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0170",
+  "first_name": "Wen",
+  "last_name": "Ito",
+  "email": "wen.ito.0170@pixelfieldsystems.example.com",
+  "company": "Pixelfield Systems",
+  "domain": "pixelfieldsystems.example.com",
+  "country": "GB",
+  "source": "content_download",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-01T20:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "logistics",
+   "title": "CEO",
+   "observed_at": "2026-12-01T20:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0171",
+  "first_name": "Wen",
+  "last_name": "Cole",
+  "email": "wen.cole.0171@silverloopanalytics.example.com",
+  "company": "Silverloop Analytics",
+  "domain": "silverloopanalytics.example.com",
+  "country": "CA",
+  "source": "paid_social",
+  "notes": "",
+  "created_at": "2026-12-07T14:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "media",
+   "title": "Sales Manager",
+   "observed_at": "2026-12-07T14:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0172",
+  "first_name": "Priya",
+  "last_name": "Sato",
+  "email": "priya.sato.0172@lumenstackhealth.example.com",
+  "company": "Lumenstack Health",
+  "domain": "lumenstackhealth.example.com",
+  "country": "CA",
+  "source": "webinar",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-01T05:00:00+00:00",
+  "form": {
+   "company_size": 8,
+   "industry": "retail",
+   "title": "VP Operations",
+   "observed_at": "2026-12-01T05:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0173",
+  "first_name": "Hana",
+  "last_name": "Novak",
+  "email": "hana.novak.0173@atlasminthealth.example.com",
+  "company": "Atlasmint Health",
+  "domain": "atlasminthealth.example.com",
+  "country": "IN",
+  "source": "referral",
+  "notes": "Wants a demo next week; current contract ends this quarter.",
+  "created_at": "2026-12-09T08:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "media",
+   "title": "Software Engineer",
+   "observed_at": "2026-12-09T08:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0174",
+  "first_name": "Wen",
+  "last_name": "Quist",
+  "email": "wen.quist.0174@northforgefinance.example.com",
+  "company": "Northforge Finance",
+  "domain": "northforgefinance.example.com",
+  "country": "GB",
+  "source": "pricing_page",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-10T14:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "media",
+   "title": "Head of Data",
+   "observed_at": "2026-12-10T14:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0175",
+  "first_name": "Fatima",
+  "last_name": "Moreau",
+  "email": "fatima.moreau.0175@atlaspathretail.example.com",
+  "company": "Atlaspath Retail",
+  "domain": "atlaspathretail.example.com",
+  "country": "SG",
+  "source": "webinar",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-06T09:00:00+00:00",
+  "form": {
+   "company_size": 5000,
+   "industry": "education",
+   "title": "Director of Sales",
+   "observed_at": "2026-12-06T09:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0176",
+  "first_name": "Nia",
+  "last_name": "Ito",
+  "email": "nia.ito.0176@novagridlabs.example.com",
+  "company": "Novagrid Labs",
+  "domain": "novagridlabs.example.com",
+  "country": "IN",
+  "source": "referral",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-01T09:00:00+00:00",
+  "form": {
+   "company_size": 8,
+   "industry": "healthcare",
+   "title": "Marketing Manager",
+   "observed_at": "2026-12-01T09:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0177",
+  "first_name": "Quinn",
+  "last_name": "Dvorak",
+  "email": "quinn.dvorak.0177@quietstackfinance.example.com",
+  "company": "Quietstack Finance",
+  "domain": "quietstackfinance.example.com",
+  "country": "SG",
+  "source": "webinar",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-08T08:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "logistics",
+   "title": "Software Engineer",
+   "observed_at": "2026-12-08T08:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0178",
+  "first_name": "Mateo",
+  "last_name": "Barros",
+  "email": "mateo.barros.0178@lumenfernretail.example.com",
+  "company": "Lumenfern Retail",
+  "domain": "lumenfernretail.example.com",
+  "country": "NL",
+  "source": "content_download",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-11T17:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "healthcare",
+   "title": "VP Operations",
+   "observed_at": "2026-12-11T17:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0179",
+  "first_name": "Goran",
+  "last_name": "Haas",
+  "email": "goran.haas.0179@quietgridretail.example.com",
+  "company": "Quietgrid Retail",
+  "domain": "quietgridretail.example.com",
+  "country": "NL",
+  "source": "webinar",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-04T20:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "retail",
+   "title": "CEO",
+   "observed_at": "2026-12-04T20:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0180",
+  "first_name": "Tomas",
+  "last_name": "Haas",
+  "email": "tomas.haas.0180@northmintlabs.example.com",
+  "company": "Northmint Labs",
+  "domain": "northmintlabs.example.com",
+  "country": "NL",
+  "source": "referral",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-12T16:00:00+00:00",
+  "form": {
+   "company_size": 180,
+   "industry": "retail",
+   "title": "SDR",
+   "observed_at": "2026-12-12T16:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0181",
+  "first_name": "Lena",
+  "last_name": "Cole",
+  "email": "lena.cole.0181@atlasfernlabs.example.com",
+  "company": "Atlasfern Labs",
+  "domain": "atlasfernlabs.example.com",
+  "country": "GB",
+  "source": "webinar",
+  "notes": "",
+  "created_at": "2026-12-06T13:00:00+00:00",
+  "form": {
+   "company_size": 5000,
+   "industry": "retail",
+   "title": "VP Sales",
+   "observed_at": "2026-12-06T13:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0182",
+  "first_name": "Lena",
+  "last_name": "Quist",
+  "email": "lena.quist.0182@bluestacklabs.example.com",
+  "company": "Bluestack Labs",
+  "domain": "bluestacklabs.example.com",
+  "country": "AU",
+  "source": "content_download",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-08T21:00:00+00:00",
+  "form": {
+   "company_size": 30,
+   "industry": "fintech",
+   "title": "VP Operations",
+   "observed_at": "2026-12-08T21:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0183",
+  "first_name": "Dara",
+  "last_name": "Cole",
+  "email": "dara.cole.0183@lumenwavehealth.example.com",
+  "company": "Lumenwave Health",
+  "domain": "lumenwavehealth.example.com",
+  "country": "CA",
+  "source": "demo_request",
+  "notes": "Working on a university project.",
+  "created_at": "2026-12-05T23:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "manufacturing",
+   "title": "Student",
+   "observed_at": "2026-12-05T23:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0184",
+  "first_name": "Kai",
+  "last_name": "Eze",
+  "email": "kai.eze.0184@northlooplogistics.example.com",
+  "company": "Northloop Logistics",
+  "domain": "northlooplogistics.example.com",
+  "country": "GB",
+  "source": "webinar",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-10T00:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "fintech",
+   "title": "VP Marketing",
+   "observed_at": "2026-12-10T00:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0185",
+  "first_name": "Omar",
+  "last_name": "Petrov",
+  "email": "omar.petrov.0185@brightpathhealth.example.com",
+  "company": "Brightpath Health",
+  "domain": "brightpathhealth.example.com",
+  "country": "CA",
+  "source": "demo_request",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-14T01:00:00+00:00",
+  "form": {
+   "company_size": 450,
+   "industry": "logistics",
+   "title": "Software Engineer",
+   "observed_at": "2026-12-14T01:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0186",
+  "first_name": "Ada",
+  "last_name": "Okafor",
+  "email": "ada.okafor.0186@brightfieldworks.example.com",
+  "company": "Brightfield Works",
+  "domain": "brightfieldworks.example.com",
+  "country": "DE",
+  "source": "content_download",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-04T17:00:00+00:00",
+  "form": {
+   "company_size": 400,
+   "industry": "retail",
+   "title": "Software Engineer",
+   "observed_at": "2026-12-04T17:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0187",
+  "first_name": "Kai",
+  "last_name": "Sato",
+  "email": "kai.sato.0187@brightleaflabs.example.com",
+  "company": "Brightleaf Labs",
+  "domain": "brightleaflabs.example.com",
+  "country": "NL",
+  "source": "pricing_page",
+  "notes": "Wants a demo next week; current contract ends this quarter.",
+  "created_at": "2026-12-01T17:00:00+00:00",
+  "form": {
+   "company_size": 24,
+   "industry": "manufacturing",
+   "title": "VP Engineering",
+   "observed_at": "2026-12-01T17:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0188",
+  "first_name": "Omar",
+  "last_name": "Gupta",
+  "email": "omar.gupta.0188@lumenstacklogistics.example.com",
+  "company": "Lumenstack Logistics",
+  "domain": "lumenstacklogistics.example.com",
+  "country": "NL",
+  "source": "demo_request",
+  "notes": "Wants a demo next week; current contract ends this quarter.",
+  "created_at": "2026-12-03T17:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "media",
+   "title": "VP Marketing",
+   "observed_at": "2026-12-03T17:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0189",
+  "first_name": "Zane",
+  "last_name": "Khan",
+  "email": "zane.khan.0189@orbitstacklogistics.example.com",
+  "company": "Orbitstack Logistics",
+  "domain": "orbitstacklogistics.example.com",
+  "country": "IN",
+  "source": "paid_social",
+  "notes": "Needs a HubSpot integration before buying.",
+  "created_at": "2026-12-13T08:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "logistics",
+   "title": "Director of Sales",
+   "observed_at": "2026-12-13T08:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0190",
+  "first_name": "Lena",
+  "last_name": "Eze",
+  "email": "lena.eze.0190@quietstackworks.example.com",
+  "company": "Quietstack Works",
+  "domain": "quietstackworks.example.com",
+  "country": "AU",
+  "source": "content_download",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-06T14:00:00+00:00",
+  "form": {
+   "company_size": 8,
+   "industry": "software",
+   "title": "CEO",
+   "observed_at": "2026-12-06T14:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0191",
+  "first_name": "Lena",
+  "last_name": "Fischer",
+  "email": "lena.fischer.0191@blueleafhealth.example.com",
+  "company": "Blueleaf Health",
+  "domain": "blueleafhealth.example.com",
+  "country": "NL",
+  "source": "paid_social",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-10T00:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "fintech",
+   "title": "Head of Data",
+   "observed_at": "2026-12-10T00:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0192",
+  "first_name": "Goran",
+  "last_name": "Jensen",
+  "email": "goran.jensen.0192@orbitforgelabs.example.com",
+  "company": "Orbitforge Labs",
+  "domain": "orbitforgelabs.example.com",
+  "country": "GB",
+  "source": "webinar",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-12T13:00:00+00:00",
+  "form": {
+   "company_size": 60,
+   "industry": "healthcare",
+   "title": "Sales Manager",
+   "observed_at": "2026-12-12T13:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0193",
+  "first_name": "Mateo",
+  "last_name": "Eze",
+  "email": "mateo.eze.0193@pixelwavehealth.example.com",
+  "company": "Pixelwave Health",
+  "domain": "pixelwavehealth.example.com",
+  "country": "NL",
+  "source": "webinar",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-09T21:00:00+00:00",
+  "form": {
+   "company_size": 30,
+   "industry": "media",
+   "title": "Marketing Manager",
+   "observed_at": "2026-12-09T21:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0194",
+  "first_name": "Yara",
+  "last_name": "Sato",
+  "email": "yara.sato.0194@silverpathlogistics.example.com",
+  "company": "Silverpath Logistics",
+  "domain": "silverpathlogistics.example.com",
+  "country": "DE",
+  "source": "paid_social",
+  "notes": "Just researching options for now.",
+  "created_at": "2026-12-05T11:00:00+00:00",
+  "form": {
+   "company_size": 30,
+   "industry": "retail",
+   "title": "RevOps Manager",
+   "observed_at": "2026-12-05T11:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0195",
+  "first_name": "Wen",
+  "last_name": "Fischer",
+  "email": "wen.fischer.0195@pixelleafworks.example.com",
+  "company": "Pixelleaf Works",
+  "domain": "pixelleafworks.example.com",
+  "country": "US",
+  "source": "webinar",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-08T17:00:00+00:00",
+  "form": {
+   "company_size": 25,
+   "industry": "retail",
+   "title": "Engineering Manager",
+   "observed_at": "2026-12-08T17:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0196",
+  "first_name": "Priya",
+  "last_name": "Novak",
+  "email": "priya.novak.0196@northmintworks.example.com",
+  "company": "Northmint Works",
+  "domain": "northmintworks.example.com",
+  "country": "SG",
+  "source": "webinar",
+  "notes": "",
+  "created_at": "2026-12-02T15:00:00+00:00",
+  "form": {
+   "company_size": 150,
+   "industry": "software",
+   "title": "VP Engineering",
+   "observed_at": "2026-12-02T15:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0197",
+  "first_name": "Nia",
+  "last_name": "Tan",
+  "email": "nia.tan.0197@northloophealth.example.com",
+  "company": "Northloop Health",
+  "domain": "northloophealth.example.com",
+  "country": "US",
+  "source": "demo_request",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-11T04:00:00+00:00",
+  "form": {
+   "company_size": 5000,
+   "industry": "education",
+   "title": "SDR",
+   "observed_at": "2026-12-11T04:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0198",
+  "first_name": "Nia",
+  "last_name": "Moreau",
+  "email": "nia.moreau.0198@novafieldlogistics.example.com",
+  "company": "Novafield Logistics",
+  "domain": "novafieldlogistics.example.com",
+  "country": "GB",
+  "source": "paid_social",
+  "notes": "Asked about pricing for the team plan.",
+  "created_at": "2026-12-08T19:00:00+00:00",
+  "form": {
+   "company_size": 250,
+   "industry": "education",
+   "title": "Director of Sales",
+   "observed_at": "2026-12-08T19:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0199",
+  "first_name": "Nia",
+  "last_name": "Gupta",
+  "email": "nia.gupta.0199@maplepathretail.example.com",
+  "company": "Maplepath Retail",
+  "domain": "maplepathretail.example.com",
+  "country": "CA",
+  "source": "content_download",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-10T18:00:00+00:00",
+  "form": {
+   "company_size": 5,
+   "industry": "logistics",
+   "title": "Head of Growth",
+   "observed_at": "2026-12-10T18:00:00+00:00"
+  }
+ },
+ {
+  "id": "L0200",
+  "first_name": "Chen",
+  "last_name": "Jensen",
+  "email": "chen.jensen.0200@bluestackhealth.example.com",
+  "company": "Bluestack Health",
+  "domain": "bluestackhealth.example.com",
+  "country": "US",
+  "source": "paid_social",
+  "notes": "Currently evaluating another vendor.",
+  "created_at": "2026-12-13T03:00:00+00:00",
+  "form": {
+   "company_size": 12,
+   "industry": "fintech",
+   "title": "VP Operations",
+   "observed_at": "2026-12-13T03:00:00+00:00"
+  }
+ }
+]

@@ -61,6 +61,13 @@ Code: `spikes/spike_07_llm/` (`schema.py`, `leads.py`, `providers.py`, `run.py`)
 - 2026-12-19 | Approval UI | Plain HTML served by FastAPI instead of React + Vite (ADR 0004, accepted by Tisha) to save disk space. | ADR 0004 | DECIDED
 - 2026-12-19 | Library sizes | PyYAML 6.0.5 (wheel 0.15 MB) + Hypothesis 6.177.1 (wheel 1 MB) grew `.venv` from 128 MB to 134 MB. | own measurement | VERIFIED
 
+- 2026-12-19 | Live approved write (Phase 2 demo) | Tisha approved proposal c04dc1d9 on the approval page; the executor set contact 627395566273 `jobtitle` Engineer -> CTO on `leadlifttest`, read it back, recorded `applied`. HubSpot history shows both values with `sourceType: INTEGRATION`, `sourceId: 65796773`. Rollback dry run: OK. Real rollback + live conflict steps not run yet (demo stopped after the dry run). | `scripts/live_demo.py` + DB/API check by Claude | VERIFIED (write); rollback/conflict live PENDING
+- 2026-12-19 | Our app's sourceId | `65796773` again (same as Spike 2, 2026-12-10), so reconciliation can use it to recognise our writes. | HubSpot history read 2026-12-19 | VERIFIED
+
+- 2026-12-19 | Gemini call shape still valid | One probe call (gemini-3.5-flash-lite, Interactions API, `Api-Revision: 2026-05-20`, JSON schema in `response_format`) returned valid JSON matching the draft schema, same shape as spike 7. | `src/leadlift/agent/llm.py`, answer cached in `data/llm_cache/` | VERIFIED
+- 2026-12-19 | HubSpot `hs_lead_status` values | Agent may only propose OPEN, IN_PROGRESS, UNQUALIFIED, BAD_TIMING. These are HubSpot's usual default options from memory, not checked against docs or the test account; a wrong value would fail at the executor (BadRequest). | assumption | UNVERIFIED
+- 2026-12-19 | Library sizes (Phase 3) | numpy 2.5.5 (56 MB installed) + langgraph 1.3.5 with langchain-core/langsmith (~33 MB) grew `.venv` from 136 MB to 225 MB. XGBoost + SHAP would have been a 115 MB download (not installed, ADR 0005). | own measurement | VERIFIED
+
 ## Items to verify in Phase 0
 - ~~Which webhook path works on my HubSpot account~~ static-auth project app, yes (2026-12-17)
 - ~~Webhook signature scheme (v1 vs v3) and replay window~~ v3, 5 minutes (2026-12-17)

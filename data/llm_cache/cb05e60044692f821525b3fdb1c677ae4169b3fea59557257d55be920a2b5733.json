@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "cb05e60044692f821525b3fdb1c677ae4169b3fea59557257d55be920a2b5733",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"OPEN\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Priya from Novapath Works is currently researching options.\"\n    },\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Follow up on content download\",\n      \"body\": \"Hi Priya, I saw you downloaded our content while researching options for Novapath Works. As Head of Data, would you like to discuss your retail data needs?\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"industry\",\n    \"notes\"\n  ],\n  \"rationale\": \"Since Priya is just researching options, we will set the lead status to open, add a CRM note, and create a soft follow-up task.\"\n}",
+ "recorded_at": "2026-12-19T11:36:27+00:00"
+}

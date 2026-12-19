@@ -1,0 +1,25 @@
+# Routing rules (P3.2). Data, not code. First matching rule wins.
+# Conditions: field: {eq|in|gte|lt: value}. Fields: score, company_size, seniority, source.
+# sla_hours = how fast the owner must make first contact.
+version: routing_v1
+rules:
+  - name: students go to nurture
+    when: {seniority: {eq: student}}
+    route: nurture
+    sla_hours: 168
+  - name: hot and big -> account executive
+    when: {score: {gte: 70}, company_size: {gte: 200}}
+    route: ae
+    sla_hours: 4
+  - name: hot -> SDR fast
+    when: {score: {gte: 70}}
+    route: sdr
+    sla_hours: 4
+  - name: warm -> SDR
+    when: {score: {gte: 40}}
+    route: sdr
+    sla_hours: 24
+  - name: everyone else -> nurture
+    when: {}
+    route: nurture
+    sla_hours: 72

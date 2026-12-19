@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "1d1acad937d626ff51e5f3c09d424d4c2744af22b8b41164f2ebf8e985025209",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Follow up with Sam for demo\",\n      \"body\": \"Hi Sam, I saw you downloaded our content and want a demo next week. As VP Operations at Atlasforge Analytics in DE, you mentioned your current contract ends this quarter. Let us schedule a time to connect.\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Lead is Sam, VP Operations at Atlasforge Analytics in DE. Company size is 1200 in the media industry. Wants a demo next week and current contract ends this quarter.\"\n    },\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"IN_PROGRESS\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"company_size\",\n    \"industry\",\n    \"country\",\n    \"notes\"\n  ],\n  \"rationale\": \"The lead requested a demo and has high intent with a contract ending this quarter, so we created a task for outreach, added a CRM note, and set the status to in progress.\"\n}",
+ "recorded_at": "2026-12-19T11:35:35+00:00"
+}

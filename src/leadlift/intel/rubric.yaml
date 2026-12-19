@@ -1,0 +1,34 @@
+# Scoring v1: a transparent points rubric (published in docs/rubric.md). Score = sum, clipped 0..100.
+version: rubric_v1
+source:
+  demo_request: 30
+  pricing_page: 25
+  referral: 20
+  webinar: 10
+  content_download: 5
+  paid_social: 5
+seniority:
+  c_level: 20
+  vp: 18
+  director: 15
+  manager: 8
+  individual: 3
+  student: -30
+company_size:            # lower bound of each band -> points
+  1: 0
+  10: 5
+  50: 10
+  200: 15
+  1000: 20
+industry:
+  software: 10
+  fintech: 10
+  healthcare: 5
+  logistics: 5
+notes:                   # phrase found in the lead's notes -> points
+  pricing: 10
+  demo next week: 15
+  just researching: -5
+  another vendor: 5
+  integration: 5
+  university: -20

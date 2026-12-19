@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "cebf0c9fa8a84e73b44014e1e8150d2b0ad3f7ad00d3fc7b188aecbeb34ff219",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Aggressive follow-up for Hana at Bluefern Logistics\",\n      \"body\": \"Call Hana to close the loop on the HubSpot integration and pitch the 30% pipeline lift.\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Noted that Hana needs HubSpot integration. Emphasized aggressive growth and concrete results in the upcoming pitch.\"\n    },\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"IN_PROGRESS\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"seniority\",\n    \"company_size\",\n    \"industry\",\n    \"country\",\n    \"source\",\n    \"notes\"\n  ],\n  \"rationale\": \"Since the lead has visited the pricing page and requested a HubSpot integration, setting the status to IN_PROGRESS and creating a task to follow up with an aggressive, results-driven pitch maximizes conversion potential.\"\n}",
+ "recorded_at": "2026-12-19T11:37:39+00:00"
+}

@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "b4599b9bfa1f8b131f8505045e40843a80985246c3ac996df41a1179c2195466",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"OPEN\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Priya from Cedargrid Finance is a Marketing Manager researching options for now based on a content download.\"\n    },\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Send nurture follow-up to Priya\",\n      \"body\": \"Hi Priya, thanks for downloading our content. Since you are researching options for now as Marketing Manager at Cedargrid Finance, I wanted to share some relevant healthcare insights for teams of 25 in GB. Let me know if you have any questions.\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"company_size\",\n    \"industry\",\n    \"country\",\n    \"source\",\n    \"notes\"\n  ],\n  \"rationale\": \"The lead is routed to nurture with OPEN status because Priya is currently just researching options.\"\n}",
+ "recorded_at": "2026-12-19T11:36:11+00:00"
+}

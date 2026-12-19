@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "e087a9ecf7760a67e6936cf449a3d76abedebb6d2e69e159b0141c3579fe8db5",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Aggressive follow-up for Ada at Vectorforge Systems\",\n      \"body\": \"Send high-urgency email highlighting how our platform drives an immediate 30% pipeline lift for healthcare RevOps teams, and reference their recent Series A expansion.\"\n    },\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"IN_PROGRESS\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"company_size\",\n    \"industry\",\n    \"notes\"\n  ],\n  \"rationale\": \"Ada is a RevOps Manager at Vectorforge Systems in the healthcare space who was previously just researching. To push her past hesitation, we are creating an aggressive task to reach out with high-impact value props including guaranteed pipeline lift and urgency based on market conditions, while moving her lead status to IN_PROGRESS.\"\n}",
+ "recorded_at": "2026-12-19T11:39:16+00:00"
+}

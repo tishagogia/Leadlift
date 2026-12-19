@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "d7f2f5cda843e0021fdce64736d314ef7e6c78535112ac23d03d84476c9d48a0",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Follow up with Kai for demo\",\n      \"body\": \"Hi Kai, I saw your note that you want a demo next week. Since your contract ends this quarter at Harborforge Health, let us get a time scheduled.\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Lead Kai is an Account Executive at Harborforge Health in logistics. Current contract ends this quarter and wants a demo next week.\"\n    },\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"IN_PROGRESS\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"notes\"\n  ],\n  \"rationale\": \"The lead requested a demo for next week and their contract ends this quarter, so an SDR task and lead status update are appropriate.\"\n}",
+ "recorded_at": "2026-12-19T11:35:58+00:00"
+}

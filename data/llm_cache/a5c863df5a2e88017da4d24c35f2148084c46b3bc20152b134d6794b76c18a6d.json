@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "a5c863df5a2e88017da4d24c35f2148084c46b3bc20152b134d6794b76c18a6d",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Contact Lena at Maplefern Retail\",\n      \"body\": \"Hi Lena, I saw you attended our webinar from Maplefern Retail. Since you are researching options for now, I wanted to reach out and see how we can assist your team in the software industry.\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Lead Lena is VP Engineering at Maplefern Retail in NL, source webinar, researching options for now.\"\n    },\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"OPEN\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"industry\",\n    \"country\",\n    \"source\",\n    \"notes\"\n  ],\n  \"rationale\": \"Since the route is sdr, a task is created to contact Lena, an internal note is added with lead details, and the lead status is set to OPEN.\"\n}",
+ "recorded_at": "2026-12-19T11:35:48+00:00"
+}

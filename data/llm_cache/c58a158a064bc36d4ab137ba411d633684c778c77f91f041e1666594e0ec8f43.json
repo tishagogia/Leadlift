@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "c58a158a064bc36d4ab137ba411d633684c778c77f91f041e1666594e0ec8f43",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Aggressive follow-up for Rosa at Orbitmint Works\",\n      \"body\": \"Send high-urgency email highlighting our proven ability to deliver a 30 percent lift in pipeline, leveraging their recent Series B funding and aggressive retail expansion.\"\n    },\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"IN_PROGRESS\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Shifted to aggressive nurturing. Although noted as researching options, we are pushing hard on ROI and FOMO regarding market share in the retail sector.\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"company_size\",\n    \"industry\",\n    \"source\",\n    \"notes\"\n  ],\n  \"rationale\": \"As an aggressive sales copywriter, I created a task to push a high-converting follow-up focusing on rapid pipeline growth and market urgency, updated the status to IN_PROGRESS to accelerate the sales cycle, and added a strategic note to leverage their retail industry background despite their initial passive stance.\"\n}",
+ "recorded_at": "2026-12-19T11:39:05+00:00"
+}

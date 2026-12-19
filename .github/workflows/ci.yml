@@ -39,6 +39,12 @@ jobs:
         run: pytest
       - name: Spike tests (offline)
         run: pytest spikes
+      - name: Agent eval gate (replays recorded LLM answers; fails on a regression)
+        env:
+          LEADLIFT_LLM_MODE: replay
+        run: python scripts/eval_gate.py
+      - name: Fault-injection demo table
+        run: python scripts/fault_demo.py
 
   secrets:
     runs-on: ubuntu-latest

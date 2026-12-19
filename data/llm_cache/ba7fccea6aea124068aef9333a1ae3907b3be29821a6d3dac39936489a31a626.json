@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "ba7fccea6aea124068aef9333a1ae3907b3be29821a6d3dac39936489a31a626",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"UNQUALIFIED\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Goran is an intern at Ironfern Analytics working on a university project.\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"notes\"\n  ],\n  \"rationale\": \"Since Goran is an intern working on a university project at Ironfern Analytics, the lead is marked unqualified for sales outreach.\"\n}",
+ "recorded_at": "2026-12-19T11:36:37+00:00"
+}

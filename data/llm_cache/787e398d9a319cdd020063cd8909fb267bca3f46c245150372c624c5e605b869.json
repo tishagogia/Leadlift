@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "787e398d9a319cdd020063cd8909fb267bca3f46c245150372c624c5e605b869",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"OPEN\"\n    },\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Follow up with Ivo at Bluefield Health\",\n      \"body\": \"Hi Ivo, thanks for requesting a demo. As an Account Executive at Bluefield Health in the retail industry in GB with a company size of 400, I would love to connect and discuss how we can help.\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Inbound demo_request from Ivo, Account Executive at Bluefield Health.\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"company_size\",\n    \"industry\",\n    \"country\",\n    \"source\"\n  ],\n  \"rationale\": \"Since the lead requested a demo and was routed to the SDR, we set the status to open and created a follow-up task utilizing the available lead details.\"\n}",
+ "recorded_at": "2026-12-19T11:36:02+00:00"
+}

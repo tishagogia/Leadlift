@@ -1,0 +1,1402 @@
+{
+ "brightgridlogistics.example.com": {
+  "company": "Brightgrid Logistics",
+  "company_size": 60,
+  "industry": "education",
+  "country": "AU",
+  "observed_at": "2026-08-01T00:00:00+00:00"
+ },
+ "cedargridfinance.example.com": {
+  "company": "Cedargrid Finance",
+  "company_size": 25,
+  "industry": "healthcare",
+  "country": "GB",
+  "observed_at": "2026-06-20T04:00:00+00:00"
+ },
+ "bluewaveretail.example.com": {
+  "company": "Bluewave Retail",
+  "company_size": 1200,
+  "industry": "media",
+  "country": "AU",
+  "observed_at": "2026-06-01T11:00:00+00:00"
+ },
+ "bluefernlogistics.example.com": {
+  "company": "Bluefern Logistics",
+  "company_size": 60,
+  "industry": "fintech",
+  "country": "IN",
+  "observed_at": "2026-09-05T02:00:00+00:00"
+ },
+ "brightgridfinance.example.com": {
+  "company": "Brightgrid Finance",
+  "company_size": 8,
+  "industry": "software",
+  "country": "AU",
+  "observed_at": "2026-10-29T04:00:00+00:00"
+ },
+ "bluefieldsystems.example.com": {
+  "company": "Bluefield Systems",
+  "company_size": 5000,
+  "industry": "education",
+  "country": "SG",
+  "observed_at": "2026-10-13T10:00:00+00:00"
+ },
+ "northfernlogistics.example.com": {
+  "company": "Northfern Logistics",
+  "company_size": 60,
+  "industry": "retail",
+  "country": "NL",
+  "observed_at": "2026-06-04T05:00:00+00:00"
+ },
+ "novapathworks.example.com": {
+  "company": "Novapath Works",
+  "company_size": 400,
+  "industry": "retail",
+  "country": "IN",
+  "observed_at": "2026-09-20T21:00:00+00:00"
+ },
+ "brightgridsystems.example.com": {
+  "company": "Brightgrid Systems",
+  "company_size": 25,
+  "industry": "logistics",
+  "country": "DE",
+  "observed_at": "2026-08-20T23:00:00+00:00"
+ },
+ "bluemintlogistics.example.com": {
+  "company": "Bluemint Logistics",
+  "company_size": 400,
+  "industry": "manufacturing",
+  "country": "DE",
+  "observed_at": "2026-08-19T14:00:00+00:00"
+ },
+ "orbitmintworks.example.com": {
+  "company": "Orbitmint Works",
+  "company_size": 37,
+  "industry": "retail",
+  "country": "IN",
+  "observed_at": "2024-06-25T05:00:00+00:00"
+ },
+ "ironfieldanalytics.example.com": {
+  "company": "Ironfield Analytics",
+  "company_size": 150,
+  "industry": "fintech",
+  "country": "GB",
+  "observed_at": "2026-10-19T19:00:00+00:00"
+ },
+ "ironfernanalytics.example.com": {
+  "company": "Ironfern Analytics",
+  "company_size": 25,
+  "industry": "software",
+  "country": "CA",
+  "observed_at": "2026-09-03T12:00:00+00:00"
+ },
+ "bluemintworks.example.com": {
+  "company": "Bluemint Works",
+  "company_size": 100,
+  "industry": "fintech",
+  "country": "AU",
+  "observed_at": "2025-03-15T07:00:00+00:00"
+ },
+ "brightwaveretail.example.com": {
+  "company": "Brightwave Retail",
+  "company_size": 60,
+  "industry": "logistics",
+  "country": "SG",
+  "observed_at": "2026-09-28T22:00:00+00:00"
+ },
+ "atlasforgeanalytics.example.com": {
+  "company": "Atlasforge Analytics",
+  "company_size": 1200,
+  "industry": "media",
+  "country": "DE",
+  "observed_at": "2026-07-14T21:00:00+00:00"
+ },
+ "atlasstacklabs.example.com": {
+  "company": "Atlasstack Labs",
+  "company_size": 150,
+  "industry": "media",
+  "country": "NL",
+  "observed_at": "2026-08-11T06:00:00+00:00"
+ },
+ "vectorforgesystems.example.com": {
+  "company": "Vectorforge Systems",
+  "company_size": 25,
+  "industry": "healthcare",
+  "country": "CA",
+  "observed_at": "2026-11-29T12:00:00+00:00"
+ },
+ "northwavelogistics.example.com": {
+  "company": "Northwave Logistics",
+  "company_size": 25,
+  "industry": "retail",
+  "country": "SG",
+  "observed_at": "2026-05-31T02:00:00+00:00"
+ },
+ "novafernworks.example.com": {
+  "company": "Novafern Works",
+  "company_size": 400,
+  "industry": "logistics",
+  "country": "DE",
+  "observed_at": "2026-06-17T00:00:00+00:00"
+ },
+ "northwavesystems.example.com": {
+  "company": "Northwave Systems",
+  "company_size": 8,
+  "industry": "media",
+  "country": "DE",
+  "observed_at": "2026-07-23T14:00:00+00:00"
+ },
+ "blueforgeretail.example.com": {
+  "company": "Blueforge Retail",
+  "company_size": 60,
+  "industry": "healthcare",
+  "country": "SG",
+  "observed_at": "2026-10-15T06:00:00+00:00"
+ },
+ "maplefernretail.example.com": {
+  "company": "Maplefern Retail",
+  "company_size": 60,
+  "industry": "software",
+  "country": "NL",
+  "observed_at": "2026-11-13T00:00:00+00:00"
+ },
+ "quietfernhealth.example.com": {
+  "company": "Quietfern Health",
+  "company_size": 8,
+  "industry": "software",
+  "country": "DE",
+  "observed_at": "2026-07-25T18:00:00+00:00"
+ },
+ "ironminthealth.example.com": {
+  "company": "Ironmint Health",
+  "company_size": 60,
+  "industry": "retail",
+  "country": "CA",
+  "observed_at": "2026-06-28T20:00:00+00:00"
+ },
+ "quietstackretail.example.com": {
+  "company": "Quietstack Retail",
+  "company_size": 37,
+  "industry": "retail",
+  "country": "NL",
+  "observed_at": "2024-06-26T19:00:00+00:00"
+ },
+ "cedarfieldlogistics.example.com": {
+  "company": "Cedarfield Logistics",
+  "company_size": 6,
+  "industry": "manufacturing",
+  "country": "DE",
+  "observed_at": "2024-02-22T21:00:00+00:00"
+ },
+ "northleaffinance.example.com": {
+  "company": "Northleaf Finance",
+  "company_size": 25,
+  "industry": "media",
+  "country": "GB",
+  "observed_at": "2026-10-29T11:00:00+00:00"
+ },
+ "pixellooplogistics.example.com": {
+  "company": "Pixelloop Logistics",
+  "company_size": 25,
+  "industry": "retail",
+  "country": "AU",
+  "observed_at": "2026-09-22T16:00:00+00:00"
+ },
+ "pixelmintlabs.example.com": {
+  "company": "Pixelmint Labs",
+  "company_size": 8,
+  "industry": "logistics",
+  "country": "NL",
+  "observed_at": "2026-07-22T18:00:00+00:00"
+ },
+ "irongridhealth.example.com": {
+  "company": "Irongrid Health",
+  "company_size": 400,
+  "industry": "media",
+  "country": "NL",
+  "observed_at": "2026-11-26T17:00:00+00:00"
+ },
+ "bluepathanalytics.example.com": {
+  "company": "Bluepath Analytics",
+  "company_size": 150,
+  "industry": "media",
+  "country": "CA",
+  "observed_at": "2026-10-26T01:00:00+00:00"
+ },
+ "harborforgehealth.example.com": {
+  "company": "Harborforge Health",
+  "company_size": 25,
+  "industry": "logistics",
+  "country": "AU",
+  "observed_at": "2026-11-17T17:00:00+00:00"
+ },
+ "bluefieldhealth.example.com": {
+  "company": "Bluefield Health",
+  "company_size": 400,
+  "industry": "retail",
+  "country": "GB",
+  "observed_at": "2026-08-11T12:00:00+00:00"
+ },
+ "harborgridanalytics.example.com": {
+  "company": "Harborgrid Analytics",
+  "company_size": 150,
+  "industry": "logistics",
+  "country": "AU",
+  "observed_at": "2026-10-25T17:00:00+00:00"
+ },
+ "silverfieldanalytics.example.com": {
+  "company": "Silverfield Analytics",
+  "company_size": 8,
+  "industry": "software",
+  "country": "SG",
+  "observed_at": "2026-11-25T23:00:00+00:00"
+ },
+ "northpathsystems.example.com": {
+  "company": "Northpath Systems",
+  "company_size": 3,
+  "industry": "healthcare",
+  "country": "GB",
+  "observed_at": "2024-04-24T03:00:00+00:00"
+ },
+ "bluepathlabs.example.com": {
+  "company": "Bluepath Labs",
+  "company_size": 5000,
+  "industry": "healthcare",
+  "country": "GB",
+  "observed_at": "2026-08-28T18:00:00+00:00"
+ },
+ "maplefernsystems.example.com": {
+  "company": "Maplefern Systems",
+  "company_size": 1200,
+  "industry": "manufacturing",
+  "country": "IN",
+  "observed_at": "2026-09-17T16:00:00+00:00"
+ },
+ "silverforgefinance.example.com": {
+  "company": "Silverforge Finance",
+  "company_size": 150,
+  "industry": "logistics",
+  "country": "NL",
+  "observed_at": "2026-11-09T23:00:00+00:00"
+ },
+ "vectorfernworks.example.com": {
+  "company": "Vectorfern Works",
+  "company_size": 400,
+  "industry": "logistics",
+  "country": "US",
+  "observed_at": "2026-06-15T10:00:00+00:00"
+ },
+ "cedarpathfinance.example.com": {
+  "company": "Cedarpath Finance",
+  "company_size": 5000,
+  "industry": "education",
+  "country": "CA",
+  "observed_at": "2026-07-09T06:00:00+00:00"
+ },
+ "cedargridanalytics.example.com": {
+  "company": "Cedargrid Analytics",
+  "company_size": 37,
+  "industry": "manufacturing",
+  "country": "NL",
+  "observed_at": "2024-07-31T09:00:00+00:00"
+ },
+ "lumenleafsystems.example.com": {
+  "company": "Lumenleaf Systems",
+  "company_size": 6,
+  "industry": "fintech",
+  "country": "AU",
+  "observed_at": "2024-01-12T00:00:00+00:00"
+ },
+ "lumenfernfinance.example.com": {
+  "company": "Lumenfern Finance",
+  "company_size": 25,
+  "industry": "media",
+  "country": "IN",
+  "observed_at": "2026-06-29T09:00:00+00:00"
+ },
+ "atlasfieldlogistics.example.com": {
+  "company": "Atlasfield Logistics",
+  "company_size": 400,
+  "industry": "manufacturing",
+  "country": "AU",
+  "observed_at": "2026-10-29T14:00:00+00:00"
+ },
+ "northforgeworks.example.com": {
+  "company": "Northforge Works",
+  "company_size": 5000,
+  "industry": "logistics",
+  "country": "SG",
+  "observed_at": "2026-10-27T08:00:00+00:00"
+ },
+ "novaloopworks.example.com": {
+  "company": "Novaloop Works",
+  "company_size": 25,
+  "industry": "education",
+  "country": "US",
+  "observed_at": "2026-08-26T12:00:00+00:00"
+ },
+ "quietmintretail.example.com": {
+  "company": "Quietmint Retail",
+  "company_size": 150,
+  "industry": "software",
+  "country": "DE",
+  "observed_at": "2026-10-13T17:00:00+00:00"
+ },
+ "atlasstacksystems.example.com": {
+  "company": "Atlasstack Systems",
+  "company_size": 60,
+  "industry": "software",
+  "country": "CA",
+  "observed_at": "2026-06-28T05:00:00+00:00"
+ },
+ "lumenmintanalytics.example.com": {
+  "company": "Lumenmint Analytics",
+  "company_size": 1200,
+  "industry": "software",
+  "country": "US",
+  "observed_at": "2026-09-10T00:00:00+00:00"
+ },
+ "harborloophealth.example.com": {
+  "company": "Harborloop Health",
+  "company_size": 60,
+  "industry": "media",
+  "country": "CA",
+  "observed_at": "2026-05-22T04:00:00+00:00"
+ },
+ "brightstacksystems.example.com": {
+  "company": "Brightstack Systems",
+  "company_size": 400,
+  "industry": "manufacturing",
+  "country": "IN",
+  "observed_at": "2026-09-16T08:00:00+00:00"
+ },
+ "northgridlogistics.example.com": {
+  "company": "Northgrid Logistics",
+  "company_size": 150,
+  "industry": "healthcare",
+  "country": "NL",
+  "observed_at": "2026-09-12T16:00:00+00:00"
+ },
+ "ironloopretail.example.com": {
+  "company": "Ironloop Retail",
+  "company_size": 150,
+  "industry": "retail",
+  "country": "GB",
+  "observed_at": "2026-06-02T14:00:00+00:00"
+ },
+ "orbitfernfinance.example.com": {
+  "company": "Orbitfern Finance",
+  "company_size": 1200,
+  "industry": "healthcare",
+  "country": "AU",
+  "observed_at": "2026-08-15T03:00:00+00:00"
+ },
+ "brightloopsystems.example.com": {
+  "company": "Brightloop Systems",
+  "company_size": 150,
+  "industry": "manufacturing",
+  "country": "NL",
+  "observed_at": "2026-05-25T19:00:00+00:00"
+ },
+ "ironmintworks.example.com": {
+  "company": "Ironmint Works",
+  "company_size": 400,
+  "industry": "fintech",
+  "country": "AU",
+  "observed_at": "2026-07-24T01:00:00+00:00"
+ },
+ "brightfieldsystems.example.com": {
+  "company": "Brightfield Systems",
+  "company_size": 25,
+  "industry": "fintech",
+  "country": "AU",
+  "observed_at": "2026-09-20T22:00:00+00:00"
+ },
+ "orbitfieldlogistics.example.com": {
+  "company": "Orbitfield Logistics",
+  "company_size": 25,
+  "industry": "media",
+  "country": "IN",
+  "observed_at": "2026-10-21T01:00:00+00:00"
+ },
+ "pixelpathlogistics.example.com": {
+  "company": "Pixelpath Logistics",
+  "company_size": 60,
+  "industry": "retail",
+  "country": "CA",
+  "observed_at": "2026-05-30T14:00:00+00:00"
+ },
+ "brightleafretail.example.com": {
+  "company": "Brightleaf Retail",
+  "company_size": 60,
+  "industry": "retail",
+  "country": "US",
+  "observed_at": "2026-09-23T21:00:00+00:00"
+ },
+ "ironwavefinance.example.com": {
+  "company": "Ironwave Finance",
+  "company_size": 150,
+  "industry": "education",
+  "country": "SG",
+  "observed_at": "2026-09-20T17:00:00+00:00"
+ },
+ "northgridfinance.example.com": {
+  "company": "Northgrid Finance",
+  "company_size": 150,
+  "industry": "software",
+  "country": "GB",
+  "observed_at": "2026-08-13T22:00:00+00:00"
+ },
+ "quietwavelabs.example.com": {
+  "company": "Quietwave Labs",
+  "company_size": 400,
+  "industry": "education",
+  "country": "GB",
+  "observed_at": "2026-09-24T09:00:00+00:00"
+ },
+ "vectormintretail.example.com": {
+  "company": "Vectormint Retail",
+  "company_size": 150,
+  "industry": "media",
+  "country": "DE",
+  "observed_at": "2026-05-26T03:00:00+00:00"
+ },
+ "blueleafretail.example.com": {
+  "company": "Blueleaf Retail",
+  "company_size": 25,
+  "industry": "manufacturing",
+  "country": "GB",
+  "observed_at": "2026-09-16T22:00:00+00:00"
+ },
+ "atlasfernlogistics.example.com": {
+  "company": "Atlasfern Logistics",
+  "company_size": 1200,
+  "industry": "media",
+  "country": "US",
+  "observed_at": "2026-06-06T08:00:00+00:00"
+ },
+ "atlasleafhealth.example.com": {
+  "company": "Atlasleaf Health",
+  "company_size": 60,
+  "industry": "fintech",
+  "country": "CA",
+  "observed_at": "2026-07-24T08:00:00+00:00"
+ },
+ "atlasstackworks.example.com": {
+  "company": "Atlasstack Works",
+  "company_size": 60,
+  "industry": "retail",
+  "country": "GB",
+  "observed_at": "2026-07-31T15:00:00+00:00"
+ },
+ "maplewaveworks.example.com": {
+  "company": "Maplewave Works",
+  "company_size": 5000,
+  "industry": "logistics",
+  "country": "CA",
+  "observed_at": "2026-06-11T20:00:00+00:00"
+ },
+ "ironforgeworks.example.com": {
+  "company": "Ironforge Works",
+  "company_size": 150,
+  "industry": "healthcare",
+  "country": "CA",
+  "observed_at": "2026-10-16T15:00:00+00:00"
+ },
+ "pixelforgelogistics.example.com": {
+  "company": "Pixelforge Logistics",
+  "company_size": 400,
+  "industry": "education",
+  "country": "SG",
+  "observed_at": "2026-07-17T23:00:00+00:00"
+ },
+ "cedarpathanalytics.example.com": {
+  "company": "Cedarpath Analytics",
+  "company_size": 25,
+  "industry": "software",
+  "country": "AU",
+  "observed_at": "2026-07-17T05:00:00+00:00"
+ },
+ "pixelgridanalytics.example.com": {
+  "company": "Pixelgrid Analytics",
+  "company_size": 60,
+  "industry": "media",
+  "country": "GB",
+  "observed_at": "2026-10-17T19:00:00+00:00"
+ },
+ "bluegridsystems.example.com": {
+  "company": "Bluegrid Systems",
+  "company_size": 400,
+  "industry": "manufacturing",
+  "country": "CA",
+  "observed_at": "2026-09-28T07:00:00+00:00"
+ },
+ "quietmintlogistics.example.com": {
+  "company": "Quietmint Logistics",
+  "company_size": 8,
+  "industry": "education",
+  "country": "SG",
+  "observed_at": "2026-09-26T03:00:00+00:00"
+ },
+ "harbormintlabs.example.com": {
+  "company": "Harbormint Labs",
+  "company_size": 100,
+  "industry": "education",
+  "country": "GB",
+  "observed_at": "2024-12-27T18:00:00+00:00"
+ },
+ "quietmintfinance.example.com": {
+  "company": "Quietmint Finance",
+  "company_size": 60,
+  "industry": "software",
+  "country": "GB",
+  "observed_at": "2026-08-02T03:00:00+00:00"
+ },
+ "ironforgelogistics.example.com": {
+  "company": "Ironforge Logistics",
+  "company_size": 1200,
+  "industry": "education",
+  "country": "DE",
+  "observed_at": "2026-08-31T03:00:00+00:00"
+ },
+ "cedarforgeanalytics.example.com": {
+  "company": "Cedarforge Analytics",
+  "company_size": 1200,
+  "industry": "media",
+  "country": "AU",
+  "observed_at": "2026-10-30T14:00:00+00:00"
+ },
+ "harborwaveretail.example.com": {
+  "company": "Harborwave Retail",
+  "company_size": 60,
+  "industry": "fintech",
+  "country": "US",
+  "observed_at": "2026-06-06T01:00:00+00:00"
+ },
+ "maplegridretail.example.com": {
+  "company": "Maplegrid Retail",
+  "company_size": 1200,
+  "industry": "education",
+  "country": "AU",
+  "observed_at": "2026-08-09T20:00:00+00:00"
+ },
+ "mapleloopworks.example.com": {
+  "company": "Mapleloop Works",
+  "company_size": 150,
+  "industry": "manufacturing",
+  "country": "US",
+  "observed_at": "2026-06-30T11:00:00+00:00"
+ },
+ "harborfernfinance.example.com": {
+  "company": "Harborfern Finance",
+  "company_size": 8,
+  "industry": "manufacturing",
+  "country": "IN",
+  "observed_at": "2026-09-18T23:00:00+00:00"
+ },
+ "cedarforgeretail.example.com": {
+  "company": "Cedarforge Retail",
+  "company_size": 37,
+  "industry": "logistics",
+  "country": "DE",
+  "observed_at": "2024-07-28T22:00:00+00:00"
+ },
+ "bluefieldfinance.example.com": {
+  "company": "Bluefield Finance",
+  "company_size": 150,
+  "industry": "logistics",
+  "country": "GB",
+  "observed_at": "2026-08-06T08:00:00+00:00"
+ },
+ "lumenloophealth.example.com": {
+  "company": "Lumenloop Health",
+  "company_size": 25,
+  "industry": "manufacturing",
+  "country": "US",
+  "observed_at": "2026-07-12T13:00:00+00:00"
+ },
+ "maplefernlogistics.example.com": {
+  "company": "Maplefern Logistics",
+  "company_size": 8,
+  "industry": "manufacturing",
+  "country": "DE",
+  "observed_at": "2026-10-02T08:00:00+00:00"
+ },
+ "harborstacklabs.example.com": {
+  "company": "Harborstack Labs",
+  "company_size": 150,
+  "industry": "software",
+  "country": "CA",
+  "observed_at": "2026-08-20T05:00:00+00:00"
+ },
+ "cedarpathlabs.example.com": {
+  "company": "Cedarpath Labs",
+  "company_size": 60,
+  "industry": "healthcare",
+  "country": "SG",
+  "observed_at": "2026-11-01T06:00:00+00:00"
+ },
+ "pixelfieldlabs.example.com": {
+  "company": "Pixelfield Labs",
+  "company_size": 60,
+  "industry": "retail",
+  "country": "SG",
+  "observed_at": "2026-09-09T07:00:00+00:00"
+ },
+ "northwavelabs.example.com": {
+  "company": "Northwave Labs",
+  "company_size": 150,
+  "industry": "software",
+  "country": "US",
+  "observed_at": "2026-06-04T23:00:00+00:00"
+ },
+ "orbitfernretail.example.com": {
+  "company": "Orbitfern Retail",
+  "company_size": 400,
+  "industry": "logistics",
+  "country": "IN",
+  "observed_at": "2026-09-18T20:00:00+00:00"
+ },
+ "lumengridsystems.example.com": {
+  "company": "Lumengrid Systems",
+  "company_size": 400,
+  "industry": "media",
+  "country": "CA",
+  "observed_at": "2026-06-03T02:00:00+00:00"
+ },
+ "northgridworks.example.com": {
+  "company": "Northgrid Works",
+  "company_size": 5000,
+  "industry": "education",
+  "country": "GB",
+  "observed_at": "2026-09-10T16:00:00+00:00"
+ },
+ "pixelleaffinance.example.com": {
+  "company": "Pixelleaf Finance",
+  "company_size": 1200,
+  "industry": "software",
+  "country": "NL",
+  "observed_at": "2026-08-11T02:00:00+00:00"
+ },
+ "silverwavesystems.example.com": {
+  "company": "Silverwave Systems",
+  "company_size": 8,
+  "industry": "retail",
+  "country": "AU",
+  "observed_at": "2026-08-02T14:00:00+00:00"
+ },
+ "novaloopfinance.example.com": {
+  "company": "Novaloop Finance",
+  "company_size": 25,
+  "industry": "fintech",
+  "country": "IN",
+  "observed_at": "2026-07-08T15:00:00+00:00"
+ },
+ "novafernanalytics.example.com": {
+  "company": "Novafern Analytics",
+  "company_size": 1200,
+  "industry": "manufacturing",
+  "country": "US",
+  "observed_at": "2026-06-10T12:00:00+00:00"
+ },
+ "ironmintanalytics.example.com": {
+  "company": "Ironmint Analytics",
+  "company_size": 25,
+  "industry": "logistics",
+  "country": "US",
+  "observed_at": "2026-06-06T05:00:00+00:00"
+ },
+ "maplestackretail.example.com": {
+  "company": "Maplestack Retail",
+  "company_size": 8,
+  "industry": "manufacturing",
+  "country": "US",
+  "observed_at": "2026-08-11T22:00:00+00:00"
+ },
+ "northleafhealth.example.com": {
+  "company": "Northleaf Health",
+  "company_size": 25,
+  "industry": "healthcare",
+  "country": "GB",
+  "observed_at": "2026-08-22T13:00:00+00:00"
+ },
+ "bluefieldworks.example.com": {
+  "company": "Bluefield Works",
+  "company_size": 8,
+  "industry": "healthcare",
+  "country": "IN",
+  "observed_at": "2026-08-18T17:00:00+00:00"
+ },
+ "brightfernworks.example.com": {
+  "company": "Brightfern Works",
+  "company_size": 3,
+  "industry": "fintech",
+  "country": "US",
+  "observed_at": "2025-04-14T15:00:00+00:00"
+ },
+ "pixelforgeretail.example.com": {
+  "company": "Pixelforge Retail",
+  "company_size": 1200,
+  "industry": "retail",
+  "country": "GB",
+  "observed_at": "2026-06-25T03:00:00+00:00"
+ },
+ "vectorwavehealth.example.com": {
+  "company": "Vectorwave Health",
+  "company_size": 3,
+  "industry": "retail",
+  "country": "SG",
+  "observed_at": "2024-04-30T03:00:00+00:00"
+ },
+ "orbitloophealth.example.com": {
+  "company": "Orbitloop Health",
+  "company_size": 15,
+  "industry": "software",
+  "country": "SG",
+  "observed_at": "2024-01-22T21:00:00+00:00"
+ },
+ "silverfernsystems.example.com": {
+  "company": "Silverfern Systems",
+  "company_size": 15,
+  "industry": "logistics",
+  "country": "AU",
+  "observed_at": "2024-10-12T06:00:00+00:00"
+ },
+ "silverpathsystems.example.com": {
+  "company": "Silverpath Systems",
+  "company_size": 100,
+  "industry": "education",
+  "country": "IN",
+  "observed_at": "2025-06-10T22:00:00+00:00"
+ },
+ "silverpathlabs.example.com": {
+  "company": "Silverpath Labs",
+  "company_size": 8,
+  "industry": "healthcare",
+  "country": "SG",
+  "observed_at": "2026-11-02T13:00:00+00:00"
+ },
+ "maplemintlabs.example.com": {
+  "company": "Maplemint Labs",
+  "company_size": 1200,
+  "industry": "software",
+  "country": "CA",
+  "observed_at": "2026-10-11T10:00:00+00:00"
+ },
+ "ironpathlabs.example.com": {
+  "company": "Ironpath Labs",
+  "company_size": 150,
+  "industry": "fintech",
+  "country": "IN",
+  "observed_at": "2026-09-03T14:00:00+00:00"
+ },
+ "maplefernlabs.example.com": {
+  "company": "Maplefern Labs",
+  "company_size": 400,
+  "industry": "manufacturing",
+  "country": "GB",
+  "observed_at": "2026-11-16T05:00:00+00:00"
+ },
+ "brightleaffinance.example.com": {
+  "company": "Brightleaf Finance",
+  "company_size": 60,
+  "industry": "fintech",
+  "country": "CA",
+  "observed_at": "2026-10-01T01:00:00+00:00"
+ },
+ "maplepathworks.example.com": {
+  "company": "Maplepath Works",
+  "company_size": 60,
+  "industry": "manufacturing",
+  "country": "CA",
+  "observed_at": "2026-07-23T10:00:00+00:00"
+ },
+ "pixelstacklogistics.example.com": {
+  "company": "Pixelstack Logistics",
+  "company_size": 400,
+  "industry": "fintech",
+  "country": "US",
+  "observed_at": "2026-11-01T22:00:00+00:00"
+ },
+ "orbitwaveretail.example.com": {
+  "company": "Orbitwave Retail",
+  "company_size": 400,
+  "industry": "media",
+  "country": "NL",
+  "observed_at": "2026-08-14T11:00:00+00:00"
+ },
+ "quietgridsystems.example.com": {
+  "company": "Quietgrid Systems",
+  "company_size": 5000,
+  "industry": "software",
+  "country": "SG",
+  "observed_at": "2026-10-05T07:00:00+00:00"
+ },
+ "silverpathfinance.example.com": {
+  "company": "Silverpath Finance",
+  "company_size": 150,
+  "industry": "fintech",
+  "country": "IN",
+  "observed_at": "2026-07-19T17:00:00+00:00"
+ },
+ "novaleafsystems.example.com": {
+  "company": "Novaleaf Systems",
+  "company_size": 8,
+  "industry": "software",
+  "country": "SG",
+  "observed_at": "2026-08-13T18:00:00+00:00"
+ },
+ "novalooplogistics.example.com": {
+  "company": "Novaloop Logistics",
+  "company_size": 8,
+  "industry": "logistics",
+  "country": "NL",
+  "observed_at": "2026-07-06T15:00:00+00:00"
+ },
+ "vectorpathhealth.example.com": {
+  "company": "Vectorpath Health",
+  "company_size": 25,
+  "industry": "healthcare",
+  "country": "US",
+  "observed_at": "2026-09-29T12:00:00+00:00"
+ },
+ "orbitstackfinance.example.com": {
+  "company": "Orbitstack Finance",
+  "company_size": 1200,
+  "industry": "logistics",
+  "country": "NL",
+  "observed_at": "2026-10-18T12:00:00+00:00"
+ },
+ "harborloopsystems.example.com": {
+  "company": "Harborloop Systems",
+  "company_size": 25,
+  "industry": "software",
+  "country": "IN",
+  "observed_at": "2026-08-06T09:00:00+00:00"
+ },
+ "cedarpathsystems.example.com": {
+  "company": "Cedarpath Systems",
+  "company_size": 150,
+  "industry": "logistics",
+  "country": "NL",
+  "observed_at": "2026-08-22T13:00:00+00:00"
+ },
+ "silverfieldretail.example.com": {
+  "company": "Silverfield Retail",
+  "company_size": 60,
+  "industry": "software",
+  "country": "SG",
+  "observed_at": "2026-05-31T06:00:00+00:00"
+ },
+ "orbitfernworks.example.com": {
+  "company": "Orbitfern Works",
+  "company_size": 1200,
+  "industry": "fintech",
+  "country": "IN",
+  "observed_at": "2026-08-30T20:00:00+00:00"
+ },
+ "northforgelogistics.example.com": {
+  "company": "Northforge Logistics",
+  "company_size": 3,
+  "industry": "software",
+  "country": "NL",
+  "observed_at": "2025-03-15T14:00:00+00:00"
+ },
+ "orbitleafsystems.example.com": {
+  "company": "Orbitleaf Systems",
+  "company_size": 25,
+  "industry": "fintech",
+  "country": "US",
+  "observed_at": "2026-08-04T17:00:00+00:00"
+ },
+ "pixelwavesystems.example.com": {
+  "company": "Pixelwave Systems",
+  "company_size": 5000,
+  "industry": "healthcare",
+  "country": "AU",
+  "observed_at": "2026-10-17T11:00:00+00:00"
+ },
+ "vectorwavefinance.example.com": {
+  "company": "Vectorwave Finance",
+  "company_size": 25,
+  "industry": "healthcare",
+  "country": "SG",
+  "observed_at": "2026-07-17T14:00:00+00:00"
+ },
+ "lumenstackretail.example.com": {
+  "company": "Lumenstack Retail",
+  "company_size": 15,
+  "industry": "logistics",
+  "country": "CA",
+  "observed_at": "2024-12-09T07:00:00+00:00"
+ },
+ "quietfernlabs.example.com": {
+  "company": "Quietfern Labs",
+  "company_size": 15,
+  "industry": "logistics",
+  "country": "GB",
+  "observed_at": "2024-07-19T06:00:00+00:00"
+ },
+ "brightloopretail.example.com": {
+  "company": "Brightloop Retail",
+  "company_size": 25,
+  "industry": "education",
+  "country": "IN",
+  "observed_at": "2026-10-15T00:00:00+00:00"
+ },
+ "cedarfernanalytics.example.com": {
+  "company": "Cedarfern Analytics",
+  "company_size": 400,
+  "industry": "education",
+  "country": "AU",
+  "observed_at": "2026-08-21T20:00:00+00:00"
+ },
+ "silverleafworks.example.com": {
+  "company": "Silverleaf Works",
+  "company_size": 60,
+  "industry": "manufacturing",
+  "country": "IN",
+  "observed_at": "2026-07-14T02:00:00+00:00"
+ },
+ "harborleaflabs.example.com": {
+  "company": "Harborleaf Labs",
+  "company_size": 400,
+  "industry": "logistics",
+  "country": "AU",
+  "observed_at": "2026-09-10T00:00:00+00:00"
+ },
+ "novagridhealth.example.com": {
+  "company": "Novagrid Health",
+  "company_size": 150,
+  "industry": "retail",
+  "country": "IN",
+  "observed_at": "2026-11-24T18:00:00+00:00"
+ },
+ "brightmintlogistics.example.com": {
+  "company": "Brightmint Logistics",
+  "company_size": 37,
+  "industry": "education",
+  "country": "IN",
+  "observed_at": "2024-07-21T04:00:00+00:00"
+ },
+ "brightfieldhealth.example.com": {
+  "company": "Brightfield Health",
+  "company_size": 60,
+  "industry": "healthcare",
+  "country": "AU",
+  "observed_at": "2026-10-22T16:00:00+00:00"
+ },
+ "quietfieldfinance.example.com": {
+  "company": "Quietfield Finance",
+  "company_size": 1200,
+  "industry": "fintech",
+  "country": "AU",
+  "observed_at": "2026-05-28T21:00:00+00:00"
+ },
+ "northleaflogistics.example.com": {
+  "company": "Northleaf Logistics",
+  "company_size": 6,
+  "industry": "retail",
+  "country": "AU",
+  "observed_at": "2024-08-22T05:00:00+00:00"
+ },
+ "orbitforgefinance.example.com": {
+  "company": "Orbitforge Finance",
+  "company_size": 5000,
+  "industry": "fintech",
+  "country": "US",
+  "observed_at": "2026-08-31T01:00:00+00:00"
+ },
+ "bluegridfinance.example.com": {
+  "company": "Bluegrid Finance",
+  "company_size": 60,
+  "industry": "manufacturing",
+  "country": "DE",
+  "observed_at": "2026-09-26T18:00:00+00:00"
+ },
+ "orbitleafworks.example.com": {
+  "company": "Orbitleaf Works",
+  "company_size": 400,
+  "industry": "logistics",
+  "country": "CA",
+  "observed_at": "2026-07-27T19:00:00+00:00"
+ },
+ "lumenpathhealth.example.com": {
+  "company": "Lumenpath Health",
+  "company_size": 1200,
+  "industry": "fintech",
+  "country": "DE",
+  "observed_at": "2026-09-18T03:00:00+00:00"
+ },
+ "maplefieldsystems.example.com": {
+  "company": "Maplefield Systems",
+  "company_size": 25,
+  "industry": "logistics",
+  "country": "DE",
+  "observed_at": "2026-10-17T08:00:00+00:00"
+ },
+ "cedarwaveretail.example.com": {
+  "company": "Cedarwave Retail",
+  "company_size": 400,
+  "industry": "education",
+  "country": "GB",
+  "observed_at": "2026-11-17T15:00:00+00:00"
+ },
+ "ironpathretail.example.com": {
+  "company": "Ironpath Retail",
+  "company_size": 150,
+  "industry": "logistics",
+  "country": "AU",
+  "observed_at": "2026-07-25T11:00:00+00:00"
+ },
+ "maplepathsystems.example.com": {
+  "company": "Maplepath Systems",
+  "company_size": 1200,
+  "industry": "retail",
+  "country": "DE",
+  "observed_at": "2026-11-22T11:00:00+00:00"
+ },
+ "quietforgesystems.example.com": {
+  "company": "Quietforge Systems",
+  "company_size": 400,
+  "industry": "retail",
+  "country": "NL",
+  "observed_at": "2026-08-02T02:00:00+00:00"
+ },
+ "ironfernlabs.example.com": {
+  "company": "Ironfern Labs",
+  "company_size": 150,
+  "industry": "manufacturing",
+  "country": "CA",
+  "observed_at": "2026-06-27T18:00:00+00:00"
+ },
+ "blueleafanalytics.example.com": {
+  "company": "Blueleaf Analytics",
+  "company_size": 5000,
+  "industry": "healthcare",
+  "country": "GB",
+  "observed_at": "2026-06-05T00:00:00+00:00"
+ },
+ "orbitgridretail.example.com": {
+  "company": "Orbitgrid Retail",
+  "company_size": 60,
+  "industry": "fintech",
+  "country": "NL",
+  "observed_at": "2026-11-06T01:00:00+00:00"
+ },
+ "maplestackanalytics.example.com": {
+  "company": "Maplestack Analytics",
+  "company_size": 60,
+  "industry": "education",
+  "country": "US",
+  "observed_at": "2026-11-08T23:00:00+00:00"
+ },
+ "orbitfieldanalytics.example.com": {
+  "company": "Orbitfield Analytics",
+  "company_size": 25,
+  "industry": "logistics",
+  "country": "NL",
+  "observed_at": "2026-09-13T23:00:00+00:00"
+ },
+ "bluepathworks.example.com": {
+  "company": "Bluepath Works",
+  "company_size": 400,
+  "industry": "logistics",
+  "country": "SG",
+  "observed_at": "2026-07-23T19:00:00+00:00"
+ },
+ "pixelwaveworks.example.com": {
+  "company": "Pixelwave Works",
+  "company_size": 37,
+  "industry": "manufacturing",
+  "country": "IN",
+  "observed_at": "2024-03-16T06:00:00+00:00"
+ },
+ "brightmintsystems.example.com": {
+  "company": "Brightmint Systems",
+  "company_size": 400,
+  "industry": "software",
+  "country": "CA",
+  "observed_at": "2026-06-02T18:00:00+00:00"
+ },
+ "orbitstacklabs.example.com": {
+  "company": "Orbitstack Labs",
+  "company_size": 400,
+  "industry": "fintech",
+  "country": "IN",
+  "observed_at": "2026-11-07T14:00:00+00:00"
+ },
+ "lumenforgelogistics.example.com": {
+  "company": "Lumenforge Logistics",
+  "company_size": 6,
+  "industry": "retail",
+  "country": "US",
+  "observed_at": "2025-06-06T09:00:00+00:00"
+ },
+ "orbitfernlogistics.example.com": {
+  "company": "Orbitfern Logistics",
+  "company_size": 60,
+  "industry": "media",
+  "country": "SG",
+  "observed_at": "2026-08-15T05:00:00+00:00"
+ },
+ "vectorstacklogistics.example.com": {
+  "company": "Vectorstack Logistics",
+  "company_size": 60,
+  "industry": "fintech",
+  "country": "DE",
+  "observed_at": "2026-11-12T13:00:00+00:00"
+ },
+ "ironleafsystems.example.com": {
+  "company": "Ironleaf Systems",
+  "company_size": 5000,
+  "industry": "retail",
+  "country": "NL",
+  "observed_at": "2026-07-31T21:00:00+00:00"
+ },
+ "ironwavelogistics.example.com": {
+  "company": "Ironwave Logistics",
+  "company_size": 150,
+  "industry": "software",
+  "country": "AU",
+  "observed_at": "2026-07-08T16:00:00+00:00"
+ },
+ "ironpathlogistics.example.com": {
+  "company": "Ironpath Logistics",
+  "company_size": 1200,
+  "industry": "manufacturing",
+  "country": "DE",
+  "observed_at": "2026-09-09T01:00:00+00:00"
+ },
+ "silverloophealth.example.com": {
+  "company": "Silverloop Health",
+  "company_size": 150,
+  "industry": "software",
+  "country": "NL",
+  "observed_at": "2026-05-25T08:00:00+00:00"
+ },
+ "maplestackhealth.example.com": {
+  "company": "Maplestack Health",
+  "company_size": 150,
+  "industry": "retail",
+  "country": "US",
+  "observed_at": "2026-10-25T07:00:00+00:00"
+ },
+ "pixelfieldsystems.example.com": {
+  "company": "Pixelfield Systems",
+  "company_size": 25,
+  "industry": "logistics",
+  "country": "GB",
+  "observed_at": "2026-05-21T20:00:00+00:00"
+ },
+ "silverloopanalytics.example.com": {
+  "company": "Silverloop Analytics",
+  "company_size": 400,
+  "industry": "healthcare",
+  "country": "CA",
+  "observed_at": "2026-07-16T14:00:00+00:00"
+ },
+ "lumenstackhealth.example.com": {
+  "company": "Lumenstack Health",
+  "company_size": 8,
+  "industry": "retail",
+  "country": "CA",
+  "observed_at": "2026-09-11T05:00:00+00:00"
+ },
+ "atlasminthealth.example.com": {
+  "company": "Atlasmint Health",
+  "company_size": 400,
+  "industry": "media",
+  "country": "IN",
+  "observed_at": "2026-07-19T08:00:00+00:00"
+ },
+ "northforgefinance.example.com": {
+  "company": "Northforge Finance",
+  "company_size": 400,
+  "industry": "media",
+  "country": "GB",
+  "observed_at": "2026-06-12T14:00:00+00:00"
+ },
+ "atlaspathretail.example.com": {
+  "company": "Atlaspath Retail",
+  "company_size": 5000,
+  "industry": "education",
+  "country": "SG",
+  "observed_at": "2026-06-18T09:00:00+00:00"
+ },
+ "novagridlabs.example.com": {
+  "company": "Novagrid Labs",
+  "company_size": 8,
+  "industry": "retail",
+  "country": "IN",
+  "observed_at": "2026-07-11T09:00:00+00:00"
+ },
+ "quietstackfinance.example.com": {
+  "company": "Quietstack Finance",
+  "company_size": 150,
+  "industry": "logistics",
+  "country": "SG",
+  "observed_at": "2026-10-04T08:00:00+00:00"
+ },
+ "lumenfernretail.example.com": {
+  "company": "Lumenfern Retail",
+  "company_size": 25,
+  "industry": "retail",
+  "country": "NL",
+  "observed_at": "2026-09-23T17:00:00+00:00"
+ },
+ "quietgridretail.example.com": {
+  "company": "Quietgrid Retail",
+  "company_size": 400,
+  "industry": "retail",
+  "country": "NL",
+  "observed_at": "2026-06-20T20:00:00+00:00"
+ },
+ "northmintlabs.example.com": {
+  "company": "Northmint Labs",
+  "company_size": 60,
+  "industry": "retail",
+  "country": "NL",
+  "observed_at": "2026-09-08T16:00:00+00:00"
+ },
+ "atlasfernlabs.example.com": {
+  "company": "Atlasfern Labs",
+  "company_size": 5000,
+  "industry": "retail",
+  "country": "GB",
+  "observed_at": "2026-09-11T13:00:00+00:00"
+ },
+ "bluestacklabs.example.com": {
+  "company": "Bluestack Labs",
+  "company_size": 37,
+  "industry": "fintech",
+  "country": "AU",
+  "observed_at": "2025-03-12T21:00:00+00:00"
+ },
+ "lumenwavehealth.example.com": {
+  "company": "Lumenwave Health",
+  "company_size": 60,
+  "industry": "manufacturing",
+  "country": "CA",
+  "observed_at": "2026-09-05T23:00:00+00:00"
+ },
+ "northlooplogistics.example.com": {
+  "company": "Northloop Logistics",
+  "company_size": 25,
+  "industry": "fintech",
+  "country": "GB",
+  "observed_at": "2026-11-07T00:00:00+00:00"
+ },
+ "brightpathhealth.example.com": {
+  "company": "Brightpath Health",
+  "company_size": 150,
+  "industry": "logistics",
+  "country": "CA",
+  "observed_at": "2026-11-10T01:00:00+00:00"
+ },
+ "brightfieldworks.example.com": {
+  "company": "Brightfield Works",
+  "company_size": 400,
+  "industry": "retail",
+  "country": "DE",
+  "observed_at": "2026-11-13T17:00:00+00:00"
+ },
+ "brightleaflabs.example.com": {
+  "company": "Brightleaf Labs",
+  "company_size": 8,
+  "industry": "retail",
+  "country": "NL",
+  "observed_at": "2026-10-03T17:00:00+00:00"
+ },
+ "lumenstacklogistics.example.com": {
+  "company": "Lumenstack Logistics",
+  "company_size": 60,
+  "industry": "media",
+  "country": "NL",
+  "observed_at": "2026-08-09T17:00:00+00:00"
+ },
+ "orbitstacklogistics.example.com": {
+  "company": "Orbitstack Logistics",
+  "company_size": 150,
+  "industry": "logistics",
+  "country": "IN",
+  "observed_at": "2026-08-18T08:00:00+00:00"
+ },
+ "quietstackworks.example.com": {
+  "company": "Quietstack Works",
+  "company_size": 3,
+  "industry": "software",
+  "country": "AU",
+  "observed_at": "2024-12-20T14:00:00+00:00"
+ },
+ "blueleafhealth.example.com": {
+  "company": "Blueleaf Health",
+  "company_size": 60,
+  "industry": "fintech",
+  "country": "NL",
+  "observed_at": "2026-09-08T00:00:00+00:00"
+ },
+ "orbitforgelabs.example.com": {
+  "company": "Orbitforge Labs",
+  "company_size": 60,
+  "industry": "healthcare",
+  "country": "GB",
+  "observed_at": "2026-07-19T13:00:00+00:00"
+ },
+ "pixelwavehealth.example.com": {
+  "company": "Pixelwave Health",
+  "company_size": 150,
+  "industry": "media",
+  "country": "NL",
+  "observed_at": "2026-08-05T21:00:00+00:00"
+ },
+ "silverpathlogistics.example.com": {
+  "company": "Silverpath Logistics",
+  "company_size": 150,
+  "industry": "retail",
+  "country": "DE",
+  "observed_at": "2026-08-04T11:00:00+00:00"
+ },
+ "pixelleafworks.example.com": {
+  "company": "Pixelleaf Works",
+  "company_size": 25,
+  "industry": "retail",
+  "country": "US",
+  "observed_at": "2026-06-20T17:00:00+00:00"
+ },
+ "northmintworks.example.com": {
+  "company": "Northmint Works",
+  "company_size": 150,
+  "industry": "software",
+  "country": "SG",
+  "observed_at": "2026-05-24T15:00:00+00:00"
+ },
+ "northloophealth.example.com": {
+  "company": "Northloop Health",
+  "company_size": 5000,
+  "industry": "fintech",
+  "country": "US",
+  "observed_at": "2026-08-10T04:00:00+00:00"
+ },
+ "novafieldlogistics.example.com": {
+  "company": "Novafield Logistics",
+  "company_size": 6,
+  "industry": "education",
+  "country": "GB",
+  "observed_at": "2025-04-17T19:00:00+00:00"
+ },
+ "maplepathretail.example.com": {
+  "company": "Maplepath Retail",
+  "company_size": 25,
+  "industry": "logistics",
+  "country": "CA",
+  "observed_at": "2026-06-17T18:00:00+00:00"
+ },
+ "bluestackhealth.example.com": {
+  "company": "Bluestack Health",
+  "company_size": 60,
+  "industry": "fintech",
+  "country": "US",
+  "observed_at": "2026-08-31T03:00:00+00:00"
+ }
+}

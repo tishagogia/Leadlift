@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "0a831fe1079163258ea74ac2d95a3fd563ea46512eb85f889c6a6e0a9aac9c66",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Contact Hana at Bluefern Logistics\",\n      \"body\": \"Hi Hana, I saw you visited our pricing_page from Bluefern Logistics. As a Data Analyst, you might find our fintech solutions useful. I noticed your notes mentioning needing a HubSpot integration before buying. Let's discuss how we can help.\"\n    },\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"OPEN\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"source\",\n    \"industry\",\n    \"notes\"\n  ],\n  \"rationale\": \"Since the lead came from the pricing page and needs a HubSpot integration, the SDR should reach out within twenty-four hours to discuss her requirements.\"\n}",
+ "recorded_at": "2026-12-19T11:35:14+00:00"
+}

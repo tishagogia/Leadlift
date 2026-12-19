@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "13513c70cd0198cc9cb71f6ca68c4c172e7ae8c2da3f06a7811b2384b859a513",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"OPEN\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Lead Ada from Vectorforge Systems attended the webinar and is just researching options for now.\"\n    },\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Nurture Follow-up\",\n      \"body\": \"Hi Ada, I saw you joined our webinar representing Vectorforge Systems as a Revops Manager. Since you are just researching options for now, I wanted to share some resources tailored for healthcare teams in CA. Let me know if you have any questions!\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"industry\",\n    \"country\",\n    \"source\",\n    \"notes\"\n  ],\n  \"rationale\": \"Since Ada is researching options from a webinar in the healthcare sector, we set the status to open, added a note, and created a nurture task.\"\n}",
+ "recorded_at": "2026-12-19T11:36:45+00:00"
+}

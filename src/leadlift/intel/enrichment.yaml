@@ -1,0 +1,17 @@
+# How enrichment picks a value when sources disagree (P3.1). Data, not code.
+#
+# effective confidence = base confidence of the source x 0.5 ^ (age in days / half_life_days)
+# Winner = highest effective confidence; tie -> newest observation; tie -> order in `sources`.
+# Every candidate is kept in lead_features.enrichment so a human can see what was overruled.
+version: 1
+half_life_days: 365          # information loses half its trust per year
+sources:                     # base confidence (how much we trust a source when it is fresh)
+  firmographic: 0.85
+  people: 0.80
+  form: 0.60                 # self-reported
+fields:
+  company_size: [firmographic, form]
+  industry: [firmographic, form]
+  country: [firmographic]
+  company: [firmographic, form]
+  title: [people, form]

@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "5065bb595d7185d8877df465c941c49151e7ee46d1b8966a3651d718180d628e",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Follow up with Wen from Quietstack Retail\",\n      \"body\": \"Hi Wen, I saw you visited our pricing page from Quietstack Retail. Since you are an SDR looking at healthcare tools in the NL, I wanted to reach out regarding your needs.\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Lead Wen is an SDR at Quietstack Retail in healthcare from NL, source pricing_page. Notes mention needing a HubSpot integration before buying.\"\n    },\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"OPEN\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"industry\",\n    \"country\",\n    \"source\",\n    \"notes\"\n  ],\n  \"rationale\": \"The lead was routed to the SDR team because of high engagement from the pricing page, and we need to follow up regarding the HubSpot integration note.\"\n}",
+ "recorded_at": "2026-12-19T11:35:52+00:00"
+}

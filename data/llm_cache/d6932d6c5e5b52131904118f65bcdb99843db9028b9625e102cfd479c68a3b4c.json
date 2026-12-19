@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "d6932d6c5e5b52131904118f65bcdb99843db9028b9625e102cfd479c68a3b4c",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"OPEN\"\n    },\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Follow up with Yara\",\n      \"body\": \"Hello Yara, I saw you visited our pricing_page on behalf of Novafern Works. As a Sales Manager in the logistics industry, you might be evaluating options for your team of 400. Let us know if you need any details from Germany.\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Lead is Yara from Novafern Works, currently researching options.\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"company_size\",\n    \"industry\",\n    \"country\",\n    \"source\",\n    \"notes\"\n  ],\n  \"rationale\": \"Since the route is sdr and the lead scored 48/100 from the pricing page source, we created an initial outreach task, updated the status to open, and added a CRM note.\"\n}",
+ "recorded_at": "2026-12-19T11:35:41+00:00"
+}

@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "5f4be938f18f2efbb4da3039a3cddbfd6b1f51235bd78dedd78b5175eec7f967",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Follow up with Ben\",\n      \"body\": \"Hi Ben, I saw your referral from Ironfield Analytics where you are Head of Growth. Since you are researching options for now, I wanted to introduce myself and see how we might assist your team of 150.\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Lead is Ben, Head of Growth at Ironfield Analytics in GB, sourced via referral. Notes indicate they are just researching options for now.\"\n    },\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"OPEN\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"company_size\",\n    \"country\",\n    \"source\",\n    \"notes\"\n  ],\n  \"rationale\": \"Since the route is sdr and the lead is researching options, we create a task for initial outreach, add a CRM note, and set the status to open.\"\n}",
+ "recorded_at": "2026-12-19T11:35:25+00:00"
+}

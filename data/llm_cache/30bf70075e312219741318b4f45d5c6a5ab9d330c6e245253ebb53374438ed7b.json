@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "30bf70075e312219741318b4f45d5c6a5ab9d330c6e245253ebb53374438ed7b",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Urgent Follow-up with Zane\",\n      \"body\": \"Call Zane immediately to lock in the demo for next week before their current contract ends this quarter. Emphasize our proven 30% pipeline lift to seal the deal.\"\n    },\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"IN_PROGRESS\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"notes\",\n    \"country\"\n  ],\n  \"rationale\": \"Zane wants a demo next week and his contract ends this quarter, making this a prime opportunity to aggressively push for a close by highlighting urgent value and a 30% pipeline lift.\"\n}",
+ "recorded_at": "2026-12-19T11:38:39+00:00"
+}

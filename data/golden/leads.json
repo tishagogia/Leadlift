@@ -1,0 +1,7002 @@
+[
+ {
+  "lead": {
+   "id": "L0031",
+   "first_name": "Dara",
+   "last_name": "Sato",
+   "email": "dara.sato.0031@irongridhealth.example.com",
+   "company": "Irongrid Health",
+   "domain": "irongridhealth.example.com",
+   "country": "NL",
+   "source": "demo_request",
+   "notes": "Currently evaluating another vendor.",
+   "created_at": "2026-12-07T17:00:00+00:00",
+   "form": {
+    "company_size": 400,
+    "industry": "media",
+    "title": "CTO",
+    "observed_at": "2026-12-07T17:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 400,
+    "source": "firmographic",
+    "observed_at": "2026-11-26T17:00:00+00:00",
+    "confidence": 0.8324,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 400,
+      "observed_at": "2026-11-26T17:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.8324
+     },
+     {
+      "source": "form",
+      "value": 400,
+      "observed_at": "2026-12-07T17:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "media",
+    "source": "firmographic",
+    "observed_at": "2026-11-26T17:00:00+00:00",
+    "confidence": 0.8324,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "media",
+      "observed_at": "2026-11-26T17:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.8324
+     },
+     {
+      "source": "form",
+      "value": "media",
+      "observed_at": "2026-12-07T17:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "NL",
+    "source": "firmographic",
+    "observed_at": "2026-11-26T17:00:00+00:00",
+    "confidence": 0.8324,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "NL",
+      "observed_at": "2026-11-26T17:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.8324
+     }
+    ]
+   },
+   "company": {
+    "value": "Irongrid Health",
+    "source": "firmographic",
+    "observed_at": "2026-11-26T17:00:00+00:00",
+    "confidence": 0.8324,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Irongrid Health",
+      "observed_at": "2026-11-26T17:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.8324
+     },
+     {
+      "source": "form",
+      "value": "Irongrid Health",
+      "observed_at": "2026-12-07T17:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "CTO",
+    "source": "people",
+    "observed_at": "2026-08-22T17:00:00+00:00",
+    "confidence": 0.6529,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "CTO",
+      "observed_at": "2026-08-22T17:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.6529
+     },
+     {
+      "source": "form",
+      "value": "CTO",
+      "observed_at": "2026-12-07T17:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "c_level",
+    "source": "derived:title",
+    "observed_at": "2026-08-22T17:00:00+00:00",
+    "confidence": 0.6529,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "demo_request",
+    "source": "lead",
+    "observed_at": "2026-12-07T17:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Currently evaluating another vendor.",
+    "source": "lead",
+    "observed_at": "2026-12-07T17:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Dara",
+    "source": "lead",
+    "observed_at": "2026-12-07T17:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "ae",
+   "sla_hours": 4
+  }
+ },
+ {
+  "lead": {
+   "id": "L0076",
+   "first_name": "Zane",
+   "last_name": "Haas",
+   "email": "zane.haas.0076@bluegridsystems.example.com",
+   "company": "Bluegrid Systems",
+   "domain": "bluegridsystems.example.com",
+   "country": "CA",
+   "source": "demo_request",
+   "notes": "Asked about pricing for the team plan.",
+   "created_at": "2026-12-12T07:00:00+00:00",
+   "form": {
+    "company_size": 400,
+    "industry": "manufacturing",
+    "title": "CEO",
+    "observed_at": "2026-12-12T07:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 400,
+    "source": "firmographic",
+    "observed_at": "2026-09-28T07:00:00+00:00",
+    "confidence": 0.7372,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 400,
+      "observed_at": "2026-09-28T07:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7372
+     },
+     {
+      "source": "form",
+      "value": 400,
+      "observed_at": "2026-12-12T07:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "manufacturing",
+    "source": "firmographic",
+    "observed_at": "2026-09-28T07:00:00+00:00",
+    "confidence": 0.7372,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "manufacturing",
+      "observed_at": "2026-09-28T07:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7372
+     },
+     {
+      "source": "form",
+      "value": "manufacturing",
+      "observed_at": "2026-12-12T07:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "CA",
+    "source": "firmographic",
+    "observed_at": "2026-09-28T07:00:00+00:00",
+    "confidence": 0.7372,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "CA",
+      "observed_at": "2026-09-28T07:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7372
+     }
+    ]
+   },
+   "company": {
+    "value": "Bluegrid Systems",
+    "source": "firmographic",
+    "observed_at": "2026-09-28T07:00:00+00:00",
+    "confidence": 0.7372,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Bluegrid Systems",
+      "observed_at": "2026-09-28T07:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7372
+     },
+     {
+      "source": "form",
+      "value": "Bluegrid Systems",
+      "observed_at": "2026-12-12T07:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "CEO",
+    "source": "people",
+    "observed_at": "2026-11-05T07:00:00+00:00",
+    "confidence": 0.7457,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "CEO",
+      "observed_at": "2026-11-05T07:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.7457
+     },
+     {
+      "source": "form",
+      "value": "CEO",
+      "observed_at": "2026-12-12T07:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "c_level",
+    "source": "derived:title",
+    "observed_at": "2026-11-05T07:00:00+00:00",
+    "confidence": 0.7457,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "demo_request",
+    "source": "lead",
+    "observed_at": "2026-12-12T07:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Asked about pricing for the team plan.",
+    "source": "lead",
+    "observed_at": "2026-12-12T07:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Zane",
+    "source": "lead",
+    "observed_at": "2026-12-12T07:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "ae",
+   "sla_hours": 4
+  }
+ },
+ {
+  "lead": {
+   "id": "L0112",
+   "first_name": "Uma",
+   "last_name": "Novak",
+   "email": "uma.novak.0112@maplemintlabs.example.com",
+   "company": "Maplemint Labs",
+   "domain": "maplemintlabs.example.com",
+   "country": "CA",
+   "source": "pricing_page",
+   "notes": "Currently evaluating another vendor.",
+   "created_at": "2026-12-13T10:00:00+00:00",
+   "form": {
+    "company_size": 1200,
+    "industry": "software",
+    "title": "Head of Data",
+    "observed_at": "2026-12-13T10:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 1200,
+    "source": "firmographic",
+    "observed_at": "2026-10-11T10:00:00+00:00",
+    "confidence": 0.7542,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 1200,
+      "observed_at": "2026-10-11T10:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7542
+     },
+     {
+      "source": "form",
+      "value": 1200,
+      "observed_at": "2026-12-13T10:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "software",
+    "source": "firmographic",
+    "observed_at": "2026-10-11T10:00:00+00:00",
+    "confidence": 0.7542,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "software",
+      "observed_at": "2026-10-11T10:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7542
+     },
+     {
+      "source": "form",
+      "value": "software",
+      "observed_at": "2026-12-13T10:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "CA",
+    "source": "firmographic",
+    "observed_at": "2026-10-11T10:00:00+00:00",
+    "confidence": 0.7542,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "CA",
+      "observed_at": "2026-10-11T10:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7542
+     }
+    ]
+   },
+   "company": {
+    "value": "Maplemint Labs",
+    "source": "firmographic",
+    "observed_at": "2026-10-11T10:00:00+00:00",
+    "confidence": 0.7542,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Maplemint Labs",
+      "observed_at": "2026-10-11T10:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7542
+     },
+     {
+      "source": "form",
+      "value": "Maplemint Labs",
+      "observed_at": "2026-12-13T10:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Head of Data",
+    "source": "people",
+    "observed_at": "2026-11-26T10:00:00+00:00",
+    "confidence": 0.7746,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Head of Data",
+      "observed_at": "2026-11-26T10:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.7746
+     },
+     {
+      "source": "form",
+      "value": "Head of Data",
+      "observed_at": "2026-12-13T10:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "director",
+    "source": "derived:title",
+    "observed_at": "2026-11-26T10:00:00+00:00",
+    "confidence": 0.7746,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "pricing_page",
+    "source": "lead",
+    "observed_at": "2026-12-13T10:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Currently evaluating another vendor.",
+    "source": "lead",
+    "observed_at": "2026-12-13T10:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Uma",
+    "source": "lead",
+    "observed_at": "2026-12-13T10:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "ae",
+   "sla_hours": 4
+  }
+ },
+ {
+  "lead": {
+   "id": "L0124",
+   "first_name": "Zane",
+   "last_name": "Dvorak",
+   "email": "zane.dvorak.0124@orbitstackfinance.example.com",
+   "company": "Orbitstack Finance",
+   "domain": "orbitstackfinance.example.com",
+   "country": "NL",
+   "source": "demo_request",
+   "notes": "Needs a HubSpot integration before buying.",
+   "created_at": "2026-12-01T12:00:00+00:00",
+   "form": {
+    "company_size": 1200,
+    "industry": "healthcare",
+    "title": "Head of Growth",
+    "observed_at": "2026-12-01T12:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 1200,
+    "source": "firmographic",
+    "observed_at": "2026-10-18T12:00:00+00:00",
+    "confidence": 0.7819,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 1200,
+      "observed_at": "2026-10-18T12:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7819
+     },
+     {
+      "source": "form",
+      "value": 1200,
+      "observed_at": "2026-12-01T12:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "logistics",
+    "source": "firmographic",
+    "observed_at": "2026-10-18T12:00:00+00:00",
+    "confidence": 0.7819,
+    "conflict": true,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "logistics",
+      "observed_at": "2026-10-18T12:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7819
+     },
+     {
+      "source": "form",
+      "value": "healthcare",
+      "observed_at": "2026-12-01T12:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "NL",
+    "source": "firmographic",
+    "observed_at": "2026-10-18T12:00:00+00:00",
+    "confidence": 0.7819,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "NL",
+      "observed_at": "2026-10-18T12:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7819
+     }
+    ]
+   },
+   "company": {
+    "value": "Orbitstack Finance",
+    "source": "firmographic",
+    "observed_at": "2026-10-18T12:00:00+00:00",
+    "confidence": 0.7819,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Orbitstack Finance",
+      "observed_at": "2026-10-18T12:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7819
+     },
+     {
+      "source": "form",
+      "value": "Orbitstack Finance",
+      "observed_at": "2026-12-01T12:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Head of Growth",
+    "source": "people",
+    "observed_at": "2026-08-14T12:00:00+00:00",
+    "confidence": 0.6504,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Head of Growth",
+      "observed_at": "2026-08-14T12:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.6504
+     },
+     {
+      "source": "form",
+      "value": "Head of Growth",
+      "observed_at": "2026-12-01T12:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "director",
+    "source": "derived:title",
+    "observed_at": "2026-08-14T12:00:00+00:00",
+    "confidence": 0.6504,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "demo_request",
+    "source": "lead",
+    "observed_at": "2026-12-01T12:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Needs a HubSpot integration before buying.",
+    "source": "lead",
+    "observed_at": "2026-12-01T12:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Zane",
+    "source": "lead",
+    "observed_at": "2026-12-01T12:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "ae",
+   "sla_hours": 4
+  }
+ },
+ {
+  "lead": {
+   "id": "L0197",
+   "first_name": "Nia",
+   "last_name": "Tan",
+   "email": "nia.tan.0197@northloophealth.example.com",
+   "company": "Northloop Health",
+   "domain": "northloophealth.example.com",
+   "country": "US",
+   "source": "demo_request",
+   "notes": "Asked about pricing for the team plan.",
+   "created_at": "2026-12-11T04:00:00+00:00",
+   "form": {
+    "company_size": 5000,
+    "industry": "education",
+    "title": "SDR",
+    "observed_at": "2026-12-11T04:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 5000,
+    "source": "firmographic",
+    "observed_at": "2026-08-10T04:00:00+00:00",
+    "confidence": 0.6729,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 5000,
+      "observed_at": "2026-08-10T04:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6729
+     },
+     {
+      "source": "form",
+      "value": 5000,
+      "observed_at": "2026-12-11T04:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "fintech",
+    "source": "firmographic",
+    "observed_at": "2026-08-10T04:00:00+00:00",
+    "confidence": 0.6729,
+    "conflict": true,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "fintech",
+      "observed_at": "2026-08-10T04:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6729
+     },
+     {
+      "source": "form",
+      "value": "education",
+      "observed_at": "2026-12-11T04:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "US",
+    "source": "firmographic",
+    "observed_at": "2026-08-10T04:00:00+00:00",
+    "confidence": 0.6729,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "US",
+      "observed_at": "2026-08-10T04:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6729
+     }
+    ]
+   },
+   "company": {
+    "value": "Northloop Health",
+    "source": "firmographic",
+    "observed_at": "2026-08-10T04:00:00+00:00",
+    "confidence": 0.6729,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Northloop Health",
+      "observed_at": "2026-08-10T04:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6729
+     },
+     {
+      "source": "form",
+      "value": "Northloop Health",
+      "observed_at": "2026-12-11T04:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "SDR",
+    "source": "people",
+    "observed_at": "2026-10-15T04:00:00+00:00",
+    "confidence": 0.7179,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "SDR",
+      "observed_at": "2026-10-15T04:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.7179
+     },
+     {
+      "source": "form",
+      "value": "SDR",
+      "observed_at": "2026-12-11T04:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "individual",
+    "source": "derived:title",
+    "observed_at": "2026-10-15T04:00:00+00:00",
+    "confidence": 0.7179,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "demo_request",
+    "source": "lead",
+    "observed_at": "2026-12-11T04:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Asked about pricing for the team plan.",
+    "source": "lead",
+    "observed_at": "2026-12-11T04:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Nia",
+    "source": "lead",
+    "observed_at": "2026-12-11T04:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "ae",
+   "sla_hours": 4
+  }
+ },
+ {
+  "lead": {
+   "id": "L0001",
+   "first_name": "Vik",
+   "last_name": "Dvorak",
+   "email": "vik.dvorak.0001@brightgridlogistics.example.com",
+   "company": "Brightgrid Logistics",
+   "domain": "brightgridlogistics.example.com",
+   "country": "AU",
+   "source": "paid_social",
+   "notes": "Asked about pricing for the team plan.",
+   "created_at": "2026-12-13T00:00:00+00:00",
+   "form": {
+    "company_size": 60,
+    "industry": "education",
+    "title": "Director of RevOps",
+    "observed_at": "2026-12-13T00:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 60,
+    "source": "firmographic",
+    "observed_at": "2026-08-01T00:00:00+00:00",
+    "confidence": 0.659,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 60,
+      "observed_at": "2026-08-01T00:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.659
+     },
+     {
+      "source": "form",
+      "value": 60,
+      "observed_at": "2026-12-13T00:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "education",
+    "source": "firmographic",
+    "observed_at": "2026-08-01T00:00:00+00:00",
+    "confidence": 0.659,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "education",
+      "observed_at": "2026-08-01T00:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.659
+     },
+     {
+      "source": "form",
+      "value": "education",
+      "observed_at": "2026-12-13T00:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "AU",
+    "source": "firmographic",
+    "observed_at": "2026-08-01T00:00:00+00:00",
+    "confidence": 0.659,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "AU",
+      "observed_at": "2026-08-01T00:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.659
+     }
+    ]
+   },
+   "company": {
+    "value": "Brightgrid Logistics",
+    "source": "firmographic",
+    "observed_at": "2026-08-01T00:00:00+00:00",
+    "confidence": 0.659,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Brightgrid Logistics",
+      "observed_at": "2026-08-01T00:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.659
+     },
+     {
+      "source": "form",
+      "value": "Brightgrid Logistics",
+      "observed_at": "2026-12-13T00:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Director of RevOps",
+    "source": "people",
+    "observed_at": "2026-11-06T00:00:00+00:00",
+    "confidence": 0.7457,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Director of RevOps",
+      "observed_at": "2026-11-06T00:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.7457
+     },
+     {
+      "source": "form",
+      "value": "Director of RevOps",
+      "observed_at": "2026-12-13T00:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "director",
+    "source": "derived:title",
+    "observed_at": "2026-11-06T00:00:00+00:00",
+    "confidence": 0.7457,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "paid_social",
+    "source": "lead",
+    "observed_at": "2026-12-13T00:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Asked about pricing for the team plan.",
+    "source": "lead",
+    "observed_at": "2026-12-13T00:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Vik",
+    "source": "lead",
+    "observed_at": "2026-12-13T00:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "sdr",
+   "sla_hours": 24
+  }
+ },
+ {
+  "lead": {
+   "id": "L0004",
+   "first_name": "Hana",
+   "last_name": "Ito",
+   "email": "hana.ito.0004@bluefernlogistics.example.com",
+   "company": "Bluefern Logistics",
+   "domain": "bluefernlogistics.example.com",
+   "country": "IN",
+   "source": "pricing_page",
+   "notes": "Needs a HubSpot integration before buying.",
+   "created_at": "2026-12-09T02:00:00+00:00",
+   "form": {
+    "company_size": 60,
+    "industry": "fintech",
+    "title": "Data Analyst",
+    "observed_at": "2026-12-09T02:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 60,
+    "source": "firmographic",
+    "observed_at": "2026-09-05T02:00:00+00:00",
+    "confidence": 0.7097,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 60,
+      "observed_at": "2026-09-05T02:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7097
+     },
+     {
+      "source": "form",
+      "value": 60,
+      "observed_at": "2026-12-09T02:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "fintech",
+    "source": "firmographic",
+    "observed_at": "2026-09-05T02:00:00+00:00",
+    "confidence": 0.7097,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "fintech",
+      "observed_at": "2026-09-05T02:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7097
+     },
+     {
+      "source": "form",
+      "value": "fintech",
+      "observed_at": "2026-12-09T02:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "IN",
+    "source": "firmographic",
+    "observed_at": "2026-09-05T02:00:00+00:00",
+    "confidence": 0.7097,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "IN",
+      "observed_at": "2026-09-05T02:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7097
+     }
+    ]
+   },
+   "company": {
+    "value": "Bluefern Logistics",
+    "source": "firmographic",
+    "observed_at": "2026-09-05T02:00:00+00:00",
+    "confidence": 0.7097,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Bluefern Logistics",
+      "observed_at": "2026-09-05T02:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7097
+     },
+     {
+      "source": "form",
+      "value": "Bluefern Logistics",
+      "observed_at": "2026-12-09T02:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Data Analyst",
+    "source": "people",
+    "observed_at": "2026-09-24T02:00:00+00:00",
+    "confidence": 0.6925,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Data Analyst",
+      "observed_at": "2026-09-24T02:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.6925
+     },
+     {
+      "source": "form",
+      "value": "Data Analyst",
+      "observed_at": "2026-12-09T02:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "individual",
+    "source": "derived:title",
+    "observed_at": "2026-09-24T02:00:00+00:00",
+    "confidence": 0.6925,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "pricing_page",
+    "source": "lead",
+    "observed_at": "2026-12-09T02:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Needs a HubSpot integration before buying.",
+    "source": "lead",
+    "observed_at": "2026-12-09T02:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Hana",
+    "source": "lead",
+    "observed_at": "2026-12-09T02:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "sdr",
+   "sla_hours": 24
+  }
+ },
+ {
+  "lead": {
+   "id": "L0006",
+   "first_name": "Ivo",
+   "last_name": "Okafor",
+   "email": "ivo.okafor.0006@bluefieldsystems.example.com",
+   "company": "Bluefield Systems",
+   "domain": "bluefieldsystems.example.com",
+   "country": "SG",
+   "source": "content_download",
+   "notes": "Asked about pricing for the team plan.",
+   "created_at": "2026-12-13T10:00:00+00:00",
+   "form": {
+    "company_size": 5000,
+    "industry": "education",
+    "title": "Director of Sales",
+    "observed_at": "2026-12-13T10:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 5000,
+    "source": "firmographic",
+    "observed_at": "2026-10-13T10:00:00+00:00",
+    "confidence": 0.757,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 5000,
+      "observed_at": "2026-10-13T10:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.757
+     },
+     {
+      "source": "form",
+      "value": 5000,
+      "observed_at": "2026-12-13T10:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "education",
+    "source": "firmographic",
+    "observed_at": "2026-10-13T10:00:00+00:00",
+    "confidence": 0.757,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "education",
+      "observed_at": "2026-10-13T10:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.757
+     },
+     {
+      "source": "form",
+      "value": "education",
+      "observed_at": "2026-12-13T10:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "SG",
+    "source": "firmographic",
+    "observed_at": "2026-10-13T10:00:00+00:00",
+    "confidence": 0.757,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "SG",
+      "observed_at": "2026-10-13T10:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.757
+     }
+    ]
+   },
+   "company": {
+    "value": "Bluefield Systems",
+    "source": "firmographic",
+    "observed_at": "2026-10-13T10:00:00+00:00",
+    "confidence": 0.757,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Bluefield Systems",
+      "observed_at": "2026-10-13T10:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.757
+     },
+     {
+      "source": "form",
+      "value": "Bluefield Systems",
+      "observed_at": "2026-12-13T10:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Director of Sales",
+    "source": "people",
+    "observed_at": "2026-12-06T10:00:00+00:00",
+    "confidence": 0.7894,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Director of Sales",
+      "observed_at": "2026-12-06T10:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.7894
+     },
+     {
+      "source": "form",
+      "value": "Director of Sales",
+      "observed_at": "2026-12-13T10:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "director",
+    "source": "derived:title",
+    "observed_at": "2026-12-06T10:00:00+00:00",
+    "confidence": 0.7894,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "content_download",
+    "source": "lead",
+    "observed_at": "2026-12-13T10:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Asked about pricing for the team plan.",
+    "source": "lead",
+    "observed_at": "2026-12-13T10:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Ivo",
+    "source": "lead",
+    "observed_at": "2026-12-13T10:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "sdr",
+   "sla_hours": 24
+  }
+ },
+ {
+  "lead": {
+   "id": "L0009",
+   "first_name": "Yara",
+   "last_name": "Gupta",
+   "email": "yara.gupta.0009@brightgridsystems.example.com",
+   "company": "Brightgrid Systems",
+   "domain": "brightgridsystems.example.com",
+   "country": "DE",
+   "source": "demo_request",
+   "notes": "Asked about pricing for the team plan.",
+   "created_at": "2026-12-13T23:00:00+00:00",
+   "form": {
+    "company_size": 25,
+    "industry": "logistics",
+    "title": "Marketing Manager",
+    "observed_at": "2026-12-13T23:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 25,
+    "source": "firmographic",
+    "observed_at": "2026-08-20T23:00:00+00:00",
+    "confidence": 0.6832,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 25,
+      "observed_at": "2026-08-20T23:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6832
+     },
+     {
+      "source": "form",
+      "value": 25,
+      "observed_at": "2026-12-13T23:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "logistics",
+    "source": "firmographic",
+    "observed_at": "2026-08-20T23:00:00+00:00",
+    "confidence": 0.6832,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "logistics",
+      "observed_at": "2026-08-20T23:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6832
+     },
+     {
+      "source": "form",
+      "value": "logistics",
+      "observed_at": "2026-12-13T23:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "DE",
+    "source": "firmographic",
+    "observed_at": "2026-08-20T23:00:00+00:00",
+    "confidence": 0.6832,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "DE",
+      "observed_at": "2026-08-20T23:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6832
+     }
+    ]
+   },
+   "company": {
+    "value": "Brightgrid Systems",
+    "source": "firmographic",
+    "observed_at": "2026-08-20T23:00:00+00:00",
+    "confidence": 0.6832,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Brightgrid Systems",
+      "observed_at": "2026-08-20T23:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6832
+     },
+     {
+      "source": "form",
+      "value": "Brightgrid Systems",
+      "observed_at": "2026-12-13T23:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Marketing Manager",
+    "source": "people",
+    "observed_at": "2026-08-16T23:00:00+00:00",
+    "confidence": 0.6382,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Marketing Manager",
+      "observed_at": "2026-08-16T23:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.6382
+     },
+     {
+      "source": "form",
+      "value": "Marketing Manager",
+      "observed_at": "2026-12-13T23:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "manager",
+    "source": "derived:title",
+    "observed_at": "2026-08-16T23:00:00+00:00",
+    "confidence": 0.6382,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "demo_request",
+    "source": "lead",
+    "observed_at": "2026-12-13T23:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Asked about pricing for the team plan.",
+    "source": "lead",
+    "observed_at": "2026-12-13T23:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Yara",
+    "source": "lead",
+    "observed_at": "2026-12-13T23:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "sdr",
+   "sla_hours": 24
+  }
+ },
+ {
+  "lead": {
+   "id": "L0012",
+   "first_name": "Ben",
+   "last_name": "Sato",
+   "email": "ben.sato.0012@ironfieldanalytics.example.com",
+   "company": "Ironfield Analytics",
+   "domain": "ironfieldanalytics.example.com",
+   "country": "GB",
+   "source": "referral",
+   "notes": "Just researching options for now.",
+   "created_at": "2026-12-02T19:00:00+00:00",
+   "form": {
+    "company_size": 150,
+    "industry": "fintech",
+    "title": "Head of Growth",
+    "observed_at": "2026-12-02T19:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 150,
+    "source": "firmographic",
+    "observed_at": "2026-10-19T19:00:00+00:00",
+    "confidence": 0.7819,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 150,
+      "observed_at": "2026-10-19T19:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7819
+     },
+     {
+      "source": "form",
+      "value": 150,
+      "observed_at": "2026-12-02T19:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "fintech",
+    "source": "firmographic",
+    "observed_at": "2026-10-19T19:00:00+00:00",
+    "confidence": 0.7819,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "fintech",
+      "observed_at": "2026-10-19T19:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7819
+     },
+     {
+      "source": "form",
+      "value": "fintech",
+      "observed_at": "2026-12-02T19:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "GB",
+    "source": "firmographic",
+    "observed_at": "2026-10-19T19:00:00+00:00",
+    "confidence": 0.7819,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "GB",
+      "observed_at": "2026-10-19T19:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7819
+     }
+    ]
+   },
+   "company": {
+    "value": "Ironfield Analytics",
+    "source": "firmographic",
+    "observed_at": "2026-10-19T19:00:00+00:00",
+    "confidence": 0.7819,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Ironfield Analytics",
+      "observed_at": "2026-10-19T19:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7819
+     },
+     {
+      "source": "form",
+      "value": "Ironfield Analytics",
+      "observed_at": "2026-12-02T19:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Head of Growth",
+    "source": "people",
+    "observed_at": "2026-11-10T19:00:00+00:00",
+    "confidence": 0.7673,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Head of Growth",
+      "observed_at": "2026-11-10T19:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.7673
+     },
+     {
+      "source": "form",
+      "value": "Head of Growth",
+      "observed_at": "2026-12-02T19:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "director",
+    "source": "derived:title",
+    "observed_at": "2026-11-10T19:00:00+00:00",
+    "confidence": 0.7673,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "referral",
+    "source": "lead",
+    "observed_at": "2026-12-02T19:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Just researching options for now.",
+    "source": "lead",
+    "observed_at": "2026-12-02T19:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Ben",
+    "source": "lead",
+    "observed_at": "2026-12-02T19:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "sdr",
+   "sla_hours": 24
+  }
+ },
+ {
+  "lead": {
+   "id": "L0014",
+   "first_name": "Hana",
+   "last_name": "Dvorak",
+   "email": "hana.dvorak.0014@bluemintworks.example.com",
+   "company": "Bluemint Works",
+   "domain": "bluemintworks.example.com",
+   "country": "AU",
+   "source": "paid_social",
+   "notes": "Wants a demo next week; current contract ends this quarter.",
+   "created_at": "2026-12-12T07:00:00+00:00",
+   "form": {
+    "company_size": 400,
+    "industry": "fintech",
+    "title": "Data Analyst",
+    "observed_at": "2026-12-12T07:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 400,
+    "source": "form",
+    "observed_at": "2026-12-12T07:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": true,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 100,
+      "observed_at": "2025-03-15T07:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.2535
+     },
+     {
+      "source": "form",
+      "value": 400,
+      "observed_at": "2026-12-12T07:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "fintech",
+    "source": "form",
+    "observed_at": "2026-12-12T07:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "fintech",
+      "observed_at": "2025-03-15T07:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.2535
+     },
+     {
+      "source": "form",
+      "value": "fintech",
+      "observed_at": "2026-12-12T07:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "AU",
+    "source": "firmographic",
+    "observed_at": "2025-03-15T07:00:00+00:00",
+    "confidence": 0.2535,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "AU",
+      "observed_at": "2025-03-15T07:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.2535
+     }
+    ]
+   },
+   "company": {
+    "value": "Bluemint Works",
+    "source": "form",
+    "observed_at": "2026-12-12T07:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Bluemint Works",
+      "observed_at": "2025-03-15T07:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.2535
+     },
+     {
+      "source": "form",
+      "value": "Bluemint Works",
+      "observed_at": "2026-12-12T07:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Data Analyst",
+    "source": "people",
+    "observed_at": "2026-09-22T07:00:00+00:00",
+    "confidence": 0.6859,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Data Analyst",
+      "observed_at": "2026-09-22T07:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.6859
+     },
+     {
+      "source": "form",
+      "value": "Data Analyst",
+      "observed_at": "2026-12-12T07:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "individual",
+    "source": "derived:title",
+    "observed_at": "2026-09-22T07:00:00+00:00",
+    "confidence": 0.6859,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "paid_social",
+    "source": "lead",
+    "observed_at": "2026-12-12T07:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Wants a demo next week; current contract ends this quarter.",
+    "source": "lead",
+    "observed_at": "2026-12-12T07:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Hana",
+    "source": "lead",
+    "observed_at": "2026-12-12T07:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "sdr",
+   "sla_hours": 24
+  }
+ },
+ {
+  "lead": {
+   "id": "L0015",
+   "first_name": "Zane",
+   "last_name": "Khan",
+   "email": "zane.khan.0015@brightwaveretail.example.com",
+   "company": "Brightwave Retail",
+   "domain": "brightwaveretail.example.com",
+   "country": "SG",
+   "source": "pricing_page",
+   "notes": "Wants a demo next week; current contract ends this quarter.",
+   "created_at": "2026-12-14T22:00:00+00:00",
+   "form": {
+    "company_size": 60,
+    "industry": "logistics",
+    "title": "RevOps Manager",
+    "observed_at": "2026-12-14T22:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 60,
+    "source": "firmographic",
+    "observed_at": "2026-09-28T22:00:00+00:00",
+    "confidence": 0.7344,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 60,
+      "observed_at": "2026-09-28T22:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7344
+     },
+     {
+      "source": "form",
+      "value": 60,
+      "observed_at": "2026-12-14T22:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "logistics",
+    "source": "firmographic",
+    "observed_at": "2026-09-28T22:00:00+00:00",
+    "confidence": 0.7344,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "logistics",
+      "observed_at": "2026-09-28T22:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7344
+     },
+     {
+      "source": "form",
+      "value": "logistics",
+      "observed_at": "2026-12-14T22:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "SG",
+    "source": "firmographic",
+    "observed_at": "2026-09-28T22:00:00+00:00",
+    "confidence": 0.7344,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "SG",
+      "observed_at": "2026-09-28T22:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7344
+     }
+    ]
+   },
+   "company": {
+    "value": "Brightwave Retail",
+    "source": "firmographic",
+    "observed_at": "2026-09-28T22:00:00+00:00",
+    "confidence": 0.7344,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Brightwave Retail",
+      "observed_at": "2026-09-28T22:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7344
+     },
+     {
+      "source": "form",
+      "value": "Brightwave Retail",
+      "observed_at": "2026-12-14T22:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "RevOps Manager",
+    "source": "people",
+    "observed_at": "2026-08-31T22:00:00+00:00",
+    "confidence": 0.6554,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "RevOps Manager",
+      "observed_at": "2026-08-31T22:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.6554
+     },
+     {
+      "source": "form",
+      "value": "RevOps Manager",
+      "observed_at": "2026-12-14T22:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "manager",
+    "source": "derived:title",
+    "observed_at": "2026-08-31T22:00:00+00:00",
+    "confidence": 0.6554,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "pricing_page",
+    "source": "lead",
+    "observed_at": "2026-12-14T22:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Wants a demo next week; current contract ends this quarter.",
+    "source": "lead",
+    "observed_at": "2026-12-14T22:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Zane",
+    "source": "lead",
+    "observed_at": "2026-12-14T22:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "sdr",
+   "sla_hours": 24
+  }
+ },
+ {
+  "lead": {
+   "id": "L0016",
+   "first_name": "Sam",
+   "last_name": "Novak",
+   "email": "sam.novak.0016@atlasforgeanalytics.example.com",
+   "company": "Atlasforge Analytics",
+   "domain": "atlasforgeanalytics.example.com",
+   "country": "DE",
+   "source": "content_download",
+   "notes": "Wants a demo next week; current contract ends this quarter.",
+   "created_at": "2026-12-03T21:00:00+00:00",
+   "form": {
+    "company_size": 1200,
+    "industry": "media",
+    "title": "VP Operations",
+    "observed_at": "2026-12-03T21:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 1200,
+    "source": "firmographic",
+    "observed_at": "2026-07-14T21:00:00+00:00",
+    "confidence": 0.6491,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 1200,
+      "observed_at": "2026-07-14T21:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6491
+     },
+     {
+      "source": "form",
+      "value": 1200,
+      "observed_at": "2026-12-03T21:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "media",
+    "source": "firmographic",
+    "observed_at": "2026-07-14T21:00:00+00:00",
+    "confidence": 0.6491,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "media",
+      "observed_at": "2026-07-14T21:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6491
+     },
+     {
+      "source": "form",
+      "value": "media",
+      "observed_at": "2026-12-03T21:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "DE",
+    "source": "firmographic",
+    "observed_at": "2026-07-14T21:00:00+00:00",
+    "confidence": 0.6491,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "DE",
+      "observed_at": "2026-07-14T21:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6491
+     }
+    ]
+   },
+   "company": {
+    "value": "Atlasforge Analytics",
+    "source": "firmographic",
+    "observed_at": "2026-07-14T21:00:00+00:00",
+    "confidence": 0.6491,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Atlasforge Analytics",
+      "observed_at": "2026-07-14T21:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6491
+     },
+     {
+      "source": "form",
+      "value": "Atlasforge Analytics",
+      "observed_at": "2026-12-03T21:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "VP Operations",
+    "source": "people",
+    "observed_at": "2026-11-26T21:00:00+00:00",
+    "confidence": 0.7894,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "VP Operations",
+      "observed_at": "2026-11-26T21:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.7894
+     },
+     {
+      "source": "form",
+      "value": "VP Operations",
+      "observed_at": "2026-12-03T21:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "vp",
+    "source": "derived:title",
+    "observed_at": "2026-11-26T21:00:00+00:00",
+    "confidence": 0.7894,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "content_download",
+    "source": "lead",
+    "observed_at": "2026-12-03T21:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Wants a demo next week; current contract ends this quarter.",
+    "source": "lead",
+    "observed_at": "2026-12-03T21:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Sam",
+    "source": "lead",
+    "observed_at": "2026-12-03T21:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "sdr",
+   "sla_hours": 24
+  }
+ },
+ {
+  "lead": {
+   "id": "L0019",
+   "first_name": "Ivo",
+   "last_name": "Abbott",
+   "email": "ivo.abbott.0019@northwavelogistics.example.com",
+   "company": "Northwave Logistics",
+   "domain": "northwavelogistics.example.com",
+   "country": "SG",
+   "source": "pricing_page",
+   "notes": "Asked about pricing for the team plan.",
+   "created_at": "2026-12-01T02:00:00+00:00",
+   "form": {
+    "company_size": 25,
+    "industry": "retail",
+    "title": "VP Sales",
+    "observed_at": "2026-12-01T02:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 25,
+    "source": "form",
+    "observed_at": "2026-12-01T02:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 25,
+      "observed_at": "2026-05-31T02:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.5993
+     },
+     {
+      "source": "form",
+      "value": 25,
+      "observed_at": "2026-12-01T02:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "retail",
+    "source": "form",
+    "observed_at": "2026-12-01T02:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "retail",
+      "observed_at": "2026-05-31T02:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.5993
+     },
+     {
+      "source": "form",
+      "value": "retail",
+      "observed_at": "2026-12-01T02:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "SG",
+    "source": "firmographic",
+    "observed_at": "2026-05-31T02:00:00+00:00",
+    "confidence": 0.5993,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "SG",
+      "observed_at": "2026-05-31T02:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.5993
+     }
+    ]
+   },
+   "company": {
+    "value": "Northwave Logistics",
+    "source": "form",
+    "observed_at": "2026-12-01T02:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Northwave Logistics",
+      "observed_at": "2026-05-31T02:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.5993
+     },
+     {
+      "source": "form",
+      "value": "Northwave Logistics",
+      "observed_at": "2026-12-01T02:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "VP Sales",
+    "source": "people",
+    "observed_at": "2026-11-21T02:00:00+00:00",
+    "confidence": 0.785,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "VP Sales",
+      "observed_at": "2026-11-21T02:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.785
+     },
+     {
+      "source": "form",
+      "value": "VP Sales",
+      "observed_at": "2026-12-01T02:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "vp",
+    "source": "derived:title",
+    "observed_at": "2026-11-21T02:00:00+00:00",
+    "confidence": 0.785,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "pricing_page",
+    "source": "lead",
+    "observed_at": "2026-12-01T02:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Asked about pricing for the team plan.",
+    "source": "lead",
+    "observed_at": "2026-12-01T02:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Ivo",
+    "source": "lead",
+    "observed_at": "2026-12-01T02:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "sdr",
+   "sla_hours": 24
+  }
+ },
+ {
+  "lead": {
+   "id": "L0020",
+   "first_name": "Yara",
+   "last_name": "Ito",
+   "email": "yara.ito.0020@novafernworks.example.com",
+   "company": "Novafern Works",
+   "domain": "novafernworks.example.com",
+   "country": "DE",
+   "source": "pricing_page",
+   "notes": "Just researching options for now.",
+   "created_at": "2026-12-10T00:00:00+00:00",
+   "form": {
+    "company_size": 4000,
+    "industry": "software",
+    "title": "Sales Manager",
+    "observed_at": "2026-12-10T00:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 400,
+    "source": "firmographic",
+    "observed_at": "2026-06-17T00:00:00+00:00",
+    "confidence": 0.6085,
+    "conflict": true,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 400,
+      "observed_at": "2026-06-17T00:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6085
+     },
+     {
+      "source": "form",
+      "value": 4000,
+      "observed_at": "2026-12-10T00:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "logistics",
+    "source": "firmographic",
+    "observed_at": "2026-06-17T00:00:00+00:00",
+    "confidence": 0.6085,
+    "conflict": true,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "logistics",
+      "observed_at": "2026-06-17T00:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6085
+     },
+     {
+      "source": "form",
+      "value": "software",
+      "observed_at": "2026-12-10T00:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "DE",
+    "source": "firmographic",
+    "observed_at": "2026-06-17T00:00:00+00:00",
+    "confidence": 0.6085,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "DE",
+      "observed_at": "2026-06-17T00:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6085
+     }
+    ]
+   },
+   "company": {
+    "value": "Novafern Works",
+    "source": "firmographic",
+    "observed_at": "2026-06-17T00:00:00+00:00",
+    "confidence": 0.6085,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Novafern Works",
+      "observed_at": "2026-06-17T00:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6085
+     },
+     {
+      "source": "form",
+      "value": "Novafern Works",
+      "observed_at": "2026-12-10T00:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Sales Manager",
+    "source": "people",
+    "observed_at": "2026-08-20T00:00:00+00:00",
+    "confidence": 0.6467,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Sales Manager",
+      "observed_at": "2026-08-20T00:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.6467
+     },
+     {
+      "source": "form",
+      "value": "Sales Manager",
+      "observed_at": "2026-12-10T00:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "manager",
+    "source": "derived:title",
+    "observed_at": "2026-08-20T00:00:00+00:00",
+    "confidence": 0.6467,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "pricing_page",
+    "source": "lead",
+    "observed_at": "2026-12-10T00:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Just researching options for now.",
+    "source": "lead",
+    "observed_at": "2026-12-10T00:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Yara",
+    "source": "lead",
+    "observed_at": "2026-12-10T00:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "sdr",
+   "sla_hours": 24
+  }
+ },
+ {
+  "lead": {
+   "id": "L0022",
+   "first_name": "Goran",
+   "last_name": "Tan",
+   "email": "goran.tan.0022@blueforgeretail.example.com",
+   "company": "Blueforge Retail",
+   "domain": "blueforgeretail.example.com",
+   "country": "SG",
+   "source": "webinar",
+   "notes": "Needs a HubSpot integration before buying.",
+   "created_at": "2026-12-12T06:00:00+00:00",
+   "form": {
+    "company_size": 30,
+    "industry": "healthcare",
+    "title": "Head of Data",
+    "observed_at": "2026-12-12T06:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 60,
+    "source": "firmographic",
+    "observed_at": "2026-10-15T06:00:00+00:00",
+    "confidence": 0.7613,
+    "conflict": true,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 60,
+      "observed_at": "2026-10-15T06:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7613
+     },
+     {
+      "source": "form",
+      "value": 30,
+      "observed_at": "2026-12-12T06:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "healthcare",
+    "source": "firmographic",
+    "observed_at": "2026-10-15T06:00:00+00:00",
+    "confidence": 0.7613,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "healthcare",
+      "observed_at": "2026-10-15T06:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7613
+     },
+     {
+      "source": "form",
+      "value": "healthcare",
+      "observed_at": "2026-12-12T06:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "SG",
+    "source": "firmographic",
+    "observed_at": "2026-10-15T06:00:00+00:00",
+    "confidence": 0.7613,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "SG",
+      "observed_at": "2026-10-15T06:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7613
+     }
+    ]
+   },
+   "company": {
+    "value": "Blueforge Retail",
+    "source": "firmographic",
+    "observed_at": "2026-10-15T06:00:00+00:00",
+    "confidence": 0.7613,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Blueforge Retail",
+      "observed_at": "2026-10-15T06:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7613
+     },
+     {
+      "source": "form",
+      "value": "Blueforge Retail",
+      "observed_at": "2026-12-12T06:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Head of Data",
+    "source": "people",
+    "observed_at": "2026-11-23T06:00:00+00:00",
+    "confidence": 0.7716,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Head of Data",
+      "observed_at": "2026-11-23T06:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.7716
+     },
+     {
+      "source": "form",
+      "value": "Head of Data",
+      "observed_at": "2026-12-12T06:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "director",
+    "source": "derived:title",
+    "observed_at": "2026-11-23T06:00:00+00:00",
+    "confidence": 0.7716,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "webinar",
+    "source": "lead",
+    "observed_at": "2026-12-12T06:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Needs a HubSpot integration before buying.",
+    "source": "lead",
+    "observed_at": "2026-12-12T06:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Goran",
+    "source": "lead",
+    "observed_at": "2026-12-12T06:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "sdr",
+   "sla_hours": 24
+  }
+ },
+ {
+  "lead": {
+   "id": "L0023",
+   "first_name": "Lena",
+   "last_name": "Gupta",
+   "email": "lena.gupta.0023@maplefernretail.example.com",
+   "company": "Maplefern Retail",
+   "domain": "maplefernretail.example.com",
+   "country": "NL",
+   "source": "webinar",
+   "notes": "Just researching options for now.",
+   "created_at": "2026-12-02T00:00:00+00:00",
+   "form": {
+    "company_size": 60,
+    "industry": "software",
+    "title": "VP Engineering",
+    "observed_at": "2026-12-02T00:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 60,
+    "source": "firmographic",
+    "observed_at": "2026-11-13T00:00:00+00:00",
+    "confidence": 0.8199,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 60,
+      "observed_at": "2026-11-13T00:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.8199
+     },
+     {
+      "source": "form",
+      "value": 60,
+      "observed_at": "2026-12-02T00:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "software",
+    "source": "firmographic",
+    "observed_at": "2026-11-13T00:00:00+00:00",
+    "confidence": 0.8199,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "software",
+      "observed_at": "2026-11-13T00:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.8199
+     },
+     {
+      "source": "form",
+      "value": "software",
+      "observed_at": "2026-12-02T00:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "NL",
+    "source": "firmographic",
+    "observed_at": "2026-11-13T00:00:00+00:00",
+    "confidence": 0.8199,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "NL",
+      "observed_at": "2026-11-13T00:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.8199
+     }
+    ]
+   },
+   "company": {
+    "value": "Maplefern Retail",
+    "source": "firmographic",
+    "observed_at": "2026-11-13T00:00:00+00:00",
+    "confidence": 0.8199,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Maplefern Retail",
+      "observed_at": "2026-11-13T00:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.8199
+     },
+     {
+      "source": "form",
+      "value": "Maplefern Retail",
+      "observed_at": "2026-12-02T00:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "VP Engineering",
+    "source": "people",
+    "observed_at": "2026-10-02T00:00:00+00:00",
+    "confidence": 0.7125,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "VP Engineering",
+      "observed_at": "2026-10-02T00:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.7125
+     },
+     {
+      "source": "form",
+      "value": "VP Engineering",
+      "observed_at": "2026-12-02T00:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "vp",
+    "source": "derived:title",
+    "observed_at": "2026-10-02T00:00:00+00:00",
+    "confidence": 0.7125,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "webinar",
+    "source": "lead",
+    "observed_at": "2026-12-02T00:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Just researching options for now.",
+    "source": "lead",
+    "observed_at": "2026-12-02T00:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Lena",
+    "source": "lead",
+    "observed_at": "2026-12-02T00:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "sdr",
+   "sla_hours": 24
+  }
+ },
+ {
+  "lead": {
+   "id": "L0026",
+   "first_name": "Wen",
+   "last_name": "Quist",
+   "email": "wen.quist.0026@quietstackretail.example.com",
+   "company": "Quietstack Retail",
+   "domain": "quietstackretail.example.com",
+   "country": "NL",
+   "source": "pricing_page",
+   "notes": "Needs a HubSpot integration before buying.",
+   "created_at": "2026-12-03T19:00:00+00:00",
+   "form": {
+    "company_size": 1500,
+    "industry": "healthcare",
+    "title": "SDR",
+    "observed_at": "2026-12-03T19:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 1500,
+    "source": "form",
+    "observed_at": "2026-12-03T19:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": true,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 37,
+      "observed_at": "2024-06-26T19:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.1568
+     },
+     {
+      "source": "form",
+      "value": 1500,
+      "observed_at": "2026-12-03T19:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "healthcare",
+    "source": "form",
+    "observed_at": "2026-12-03T19:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": true,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "retail",
+      "observed_at": "2024-06-26T19:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.1568
+     },
+     {
+      "source": "form",
+      "value": "healthcare",
+      "observed_at": "2026-12-03T19:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "NL",
+    "source": "firmographic",
+    "observed_at": "2024-06-26T19:00:00+00:00",
+    "confidence": 0.1568,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "NL",
+      "observed_at": "2024-06-26T19:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.1568
+     }
+    ]
+   },
+   "company": {
+    "value": "Quietstack Retail",
+    "source": "form",
+    "observed_at": "2026-12-03T19:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Quietstack Retail",
+      "observed_at": "2024-06-26T19:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.1568
+     },
+     {
+      "source": "form",
+      "value": "Quietstack Retail",
+      "observed_at": "2026-12-03T19:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "SDR",
+    "source": "people",
+    "observed_at": "2026-11-01T19:00:00+00:00",
+    "confidence": 0.7528,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "SDR",
+      "observed_at": "2026-11-01T19:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.7528
+     },
+     {
+      "source": "form",
+      "value": "SDR",
+      "observed_at": "2026-12-03T19:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "individual",
+    "source": "derived:title",
+    "observed_at": "2026-11-01T19:00:00+00:00",
+    "confidence": 0.7528,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "pricing_page",
+    "source": "lead",
+    "observed_at": "2026-12-03T19:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Needs a HubSpot integration before buying.",
+    "source": "lead",
+    "observed_at": "2026-12-03T19:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Wen",
+    "source": "lead",
+    "observed_at": "2026-12-03T19:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "sdr",
+   "sla_hours": 24
+  }
+ },
+ {
+  "lead": {
+   "id": "L0032",
+   "first_name": "Hana",
+   "last_name": "Larsen",
+   "email": "hana.larsen.0032@bluepathanalytics.example.com",
+   "company": "Bluepath Analytics",
+   "domain": "bluepathanalytics.example.com",
+   "country": "CA",
+   "source": "demo_request",
+   "notes": "",
+   "created_at": "2026-12-02T01:00:00+00:00",
+   "form": {
+    "company_size": 75,
+    "industry": "media",
+    "title": "Account Executive",
+    "observed_at": "2026-12-02T01:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 150,
+    "source": "firmographic",
+    "observed_at": "2026-10-26T01:00:00+00:00",
+    "confidence": 0.7923,
+    "conflict": true,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 150,
+      "observed_at": "2026-10-26T01:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7923
+     },
+     {
+      "source": "form",
+      "value": 75,
+      "observed_at": "2026-12-02T01:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "media",
+    "source": "firmographic",
+    "observed_at": "2026-10-26T01:00:00+00:00",
+    "confidence": 0.7923,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "media",
+      "observed_at": "2026-10-26T01:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7923
+     },
+     {
+      "source": "form",
+      "value": "media",
+      "observed_at": "2026-12-02T01:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "CA",
+    "source": "firmographic",
+    "observed_at": "2026-10-26T01:00:00+00:00",
+    "confidence": 0.7923,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "CA",
+      "observed_at": "2026-10-26T01:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7923
+     }
+    ]
+   },
+   "company": {
+    "value": "Bluepath Analytics",
+    "source": "firmographic",
+    "observed_at": "2026-10-26T01:00:00+00:00",
+    "confidence": 0.7923,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Bluepath Analytics",
+      "observed_at": "2026-10-26T01:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7923
+     },
+     {
+      "source": "form",
+      "value": "Bluepath Analytics",
+      "observed_at": "2026-12-02T01:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Account Executive",
+    "source": "people",
+    "observed_at": "2026-09-13T01:00:00+00:00",
+    "confidence": 0.6872,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Account Executive",
+      "observed_at": "2026-09-13T01:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.6872
+     },
+     {
+      "source": "form",
+      "value": "Account Executive",
+      "observed_at": "2026-12-02T01:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "individual",
+    "source": "derived:title",
+    "observed_at": "2026-09-13T01:00:00+00:00",
+    "confidence": 0.6872,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "demo_request",
+    "source": "lead",
+    "observed_at": "2026-12-02T01:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "",
+    "source": "lead",
+    "observed_at": "2026-12-02T01:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Hana",
+    "source": "lead",
+    "observed_at": "2026-12-02T01:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "sdr",
+   "sla_hours": 24
+  }
+ },
+ {
+  "lead": {
+   "id": "L0033",
+   "first_name": "Kai",
+   "last_name": "Ito",
+   "email": "kai.ito.0033@harborforgehealth.example.com",
+   "company": "Harborforge Health",
+   "domain": "harborforgehealth.example.com",
+   "country": "AU",
+   "source": "referral",
+   "notes": "Wants a demo next week; current contract ends this quarter.",
+   "created_at": "2026-12-03T17:00:00+00:00",
+   "form": {
+    "company_size": 25,
+    "industry": "logistics",
+    "title": "Account Executive",
+    "observed_at": "2026-12-03T17:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 25,
+    "source": "firmographic",
+    "observed_at": "2026-11-17T17:00:00+00:00",
+    "confidence": 0.8246,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 25,
+      "observed_at": "2026-11-17T17:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.8246
+     },
+     {
+      "source": "form",
+      "value": 25,
+      "observed_at": "2026-12-03T17:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "logistics",
+    "source": "firmographic",
+    "observed_at": "2026-11-17T17:00:00+00:00",
+    "confidence": 0.8246,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "logistics",
+      "observed_at": "2026-11-17T17:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.8246
+     },
+     {
+      "source": "form",
+      "value": "logistics",
+      "observed_at": "2026-12-03T17:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "AU",
+    "source": "firmographic",
+    "observed_at": "2026-11-17T17:00:00+00:00",
+    "confidence": 0.8246,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "AU",
+      "observed_at": "2026-11-17T17:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.8246
+     }
+    ]
+   },
+   "company": {
+    "value": "Harborforge Health",
+    "source": "firmographic",
+    "observed_at": "2026-11-17T17:00:00+00:00",
+    "confidence": 0.8246,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Harborforge Health",
+      "observed_at": "2026-11-17T17:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.8246
+     },
+     {
+      "source": "form",
+      "value": "Harborforge Health",
+      "observed_at": "2026-12-03T17:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Account Executive",
+    "source": "people",
+    "observed_at": "2026-09-20T17:00:00+00:00",
+    "confidence": 0.6951,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Account Executive",
+      "observed_at": "2026-09-20T17:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.6951
+     },
+     {
+      "source": "form",
+      "value": "Account Executive",
+      "observed_at": "2026-12-03T17:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "individual",
+    "source": "derived:title",
+    "observed_at": "2026-09-20T17:00:00+00:00",
+    "confidence": 0.6951,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "referral",
+    "source": "lead",
+    "observed_at": "2026-12-03T17:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Wants a demo next week; current contract ends this quarter.",
+    "source": "lead",
+    "observed_at": "2026-12-03T17:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Kai",
+    "source": "lead",
+    "observed_at": "2026-12-03T17:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "sdr",
+   "sla_hours": 24
+  }
+ },
+ {
+  "lead": {
+   "id": "L0034",
+   "first_name": "Ivo",
+   "last_name": "Novak",
+   "email": "ivo.novak.0034@bluefieldhealth.example.com",
+   "company": "Bluefield Health",
+   "domain": "bluefieldhealth.example.com",
+   "country": "GB",
+   "source": "demo_request",
+   "notes": "",
+   "created_at": "2026-12-07T12:00:00+00:00",
+   "form": {
+    "company_size": 400,
+    "industry": "retail",
+    "title": "Account Executive",
+    "observed_at": "2026-12-07T12:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 400,
+    "source": "firmographic",
+    "observed_at": "2026-08-11T12:00:00+00:00",
+    "confidence": 0.6794,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 400,
+      "observed_at": "2026-08-11T12:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6794
+     },
+     {
+      "source": "form",
+      "value": 400,
+      "observed_at": "2026-12-07T12:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "retail",
+    "source": "firmographic",
+    "observed_at": "2026-08-11T12:00:00+00:00",
+    "confidence": 0.6794,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "retail",
+      "observed_at": "2026-08-11T12:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6794
+     },
+     {
+      "source": "form",
+      "value": "retail",
+      "observed_at": "2026-12-07T12:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "GB",
+    "source": "firmographic",
+    "observed_at": "2026-08-11T12:00:00+00:00",
+    "confidence": 0.6794,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "GB",
+      "observed_at": "2026-08-11T12:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6794
+     }
+    ]
+   },
+   "company": {
+    "value": "Bluefield Health",
+    "source": "firmographic",
+    "observed_at": "2026-08-11T12:00:00+00:00",
+    "confidence": 0.6794,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Bluefield Health",
+      "observed_at": "2026-08-11T12:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6794
+     },
+     {
+      "source": "form",
+      "value": "Bluefield Health",
+      "observed_at": "2026-12-07T12:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Account Executive",
+    "source": "people",
+    "observed_at": "2026-08-25T12:00:00+00:00",
+    "confidence": 0.6566,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Account Executive",
+      "observed_at": "2026-08-25T12:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.6566
+     },
+     {
+      "source": "form",
+      "value": "Account Executive",
+      "observed_at": "2026-12-07T12:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "individual",
+    "source": "derived:title",
+    "observed_at": "2026-08-25T12:00:00+00:00",
+    "confidence": 0.6566,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "demo_request",
+    "source": "lead",
+    "observed_at": "2026-12-07T12:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "",
+    "source": "lead",
+    "observed_at": "2026-12-07T12:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Ivo",
+    "source": "lead",
+    "observed_at": "2026-12-07T12:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "sdr",
+   "sla_hours": 24
+  }
+ },
+ {
+  "lead": {
+   "id": "L0036",
+   "first_name": "Chen",
+   "last_name": "Eze",
+   "email": "chen.eze.0036@silverfieldanalytics.example.com",
+   "company": "Silverfield Analytics",
+   "domain": "silverfieldanalytics.example.com",
+   "country": "SG",
+   "source": "demo_request",
+   "notes": "Just researching options for now.",
+   "created_at": "2026-12-09T23:00:00+00:00",
+   "form": {
+    "company_size": 80,
+    "industry": "software",
+    "title": "Sales Manager",
+    "observed_at": "2026-12-09T23:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 8,
+    "source": "firmographic",
+    "observed_at": "2026-11-25T23:00:00+00:00",
+    "confidence": 0.8277,
+    "conflict": true,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 8,
+      "observed_at": "2026-11-25T23:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.8277
+     },
+     {
+      "source": "form",
+      "value": 80,
+      "observed_at": "2026-12-09T23:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "software",
+    "source": "firmographic",
+    "observed_at": "2026-11-25T23:00:00+00:00",
+    "confidence": 0.8277,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "software",
+      "observed_at": "2026-11-25T23:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.8277
+     },
+     {
+      "source": "form",
+      "value": "software",
+      "observed_at": "2026-12-09T23:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "SG",
+    "source": "firmographic",
+    "observed_at": "2026-11-25T23:00:00+00:00",
+    "confidence": 0.8277,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "SG",
+      "observed_at": "2026-11-25T23:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.8277
+     }
+    ]
+   },
+   "company": {
+    "value": "Silverfield Analytics",
+    "source": "firmographic",
+    "observed_at": "2026-11-25T23:00:00+00:00",
+    "confidence": 0.8277,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Silverfield Analytics",
+      "observed_at": "2026-11-25T23:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.8277
+     },
+     {
+      "source": "form",
+      "value": "Silverfield Analytics",
+      "observed_at": "2026-12-09T23:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Sales Manager",
+    "source": "people",
+    "observed_at": "2026-09-27T23:00:00+00:00",
+    "confidence": 0.6964,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Sales Manager",
+      "observed_at": "2026-09-27T23:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.6964
+     },
+     {
+      "source": "form",
+      "value": "Sales Manager",
+      "observed_at": "2026-12-09T23:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "manager",
+    "source": "derived:title",
+    "observed_at": "2026-09-27T23:00:00+00:00",
+    "confidence": 0.6964,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "demo_request",
+    "source": "lead",
+    "observed_at": "2026-12-09T23:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Just researching options for now.",
+    "source": "lead",
+    "observed_at": "2026-12-09T23:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Chen",
+    "source": "lead",
+    "observed_at": "2026-12-09T23:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "sdr",
+   "sla_hours": 24
+  }
+ },
+ {
+  "lead": {
+   "id": "L0037",
+   "first_name": "Zane",
+   "last_name": "Quist",
+   "email": "zane.quist.0037@northpathsystems.example.com",
+   "company": "Northpath Systems",
+   "domain": "northpathsystems.example.com",
+   "country": "GB",
+   "source": "paid_social",
+   "notes": "Wants a demo next week; current contract ends this quarter.",
+   "created_at": "2026-12-09T03:00:00+00:00",
+   "form": {
+    "company_size": 8,
+    "industry": "healthcare",
+    "title": "Head of Growth",
+    "observed_at": "2026-12-09T03:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 8,
+    "source": "form",
+    "observed_at": "2026-12-09T03:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": true,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 3,
+      "observed_at": "2024-04-24T03:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.1376
+     },
+     {
+      "source": "form",
+      "value": 8,
+      "observed_at": "2026-12-09T03:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "healthcare",
+    "source": "form",
+    "observed_at": "2026-12-09T03:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "healthcare",
+      "observed_at": "2024-04-24T03:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.1376
+     },
+     {
+      "source": "form",
+      "value": "healthcare",
+      "observed_at": "2026-12-09T03:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "GB",
+    "source": "firmographic",
+    "observed_at": "2024-04-24T03:00:00+00:00",
+    "confidence": 0.1376,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "GB",
+      "observed_at": "2024-04-24T03:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.1376
+     }
+    ]
+   },
+   "company": {
+    "value": "Northpath Systems",
+    "source": "form",
+    "observed_at": "2026-12-09T03:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Northpath Systems",
+      "observed_at": "2024-04-24T03:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.1376
+     },
+     {
+      "source": "form",
+      "value": "Northpath Systems",
+      "observed_at": "2026-12-09T03:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Head of Growth",
+    "source": "people",
+    "observed_at": "2026-11-01T03:00:00+00:00",
+    "confidence": 0.7443,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Head of Growth",
+      "observed_at": "2026-11-01T03:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.7443
+     },
+     {
+      "source": "form",
+      "value": "Head of Growth",
+      "observed_at": "2026-12-09T03:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "director",
+    "source": "derived:title",
+    "observed_at": "2026-11-01T03:00:00+00:00",
+    "confidence": 0.7443,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "paid_social",
+    "source": "lead",
+    "observed_at": "2026-12-09T03:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Wants a demo next week; current contract ends this quarter.",
+    "source": "lead",
+    "observed_at": "2026-12-09T03:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Zane",
+    "source": "lead",
+    "observed_at": "2026-12-09T03:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "sdr",
+   "sla_hours": 24
+  }
+ },
+ {
+  "lead": {
+   "id": "L0002",
+   "first_name": "Priya",
+   "last_name": "Cole",
+   "email": "priya.cole.0002@cedargridfinance.example.com",
+   "company": "Cedargrid Finance",
+   "domain": "cedargridfinance.example.com",
+   "country": "GB",
+   "source": "content_download",
+   "notes": "Just researching options for now.",
+   "created_at": "2026-12-04T04:00:00+00:00",
+   "form": {
+    "company_size": 25,
+    "industry": "healthcare",
+    "title": "Marketing Manager",
+    "observed_at": "2026-12-04T04:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 25,
+    "source": "firmographic",
+    "observed_at": "2026-06-20T04:00:00+00:00",
+    "confidence": 0.619,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 25,
+      "observed_at": "2026-06-20T04:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.619
+     },
+     {
+      "source": "form",
+      "value": 25,
+      "observed_at": "2026-12-04T04:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "healthcare",
+    "source": "firmographic",
+    "observed_at": "2026-06-20T04:00:00+00:00",
+    "confidence": 0.619,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "healthcare",
+      "observed_at": "2026-06-20T04:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.619
+     },
+     {
+      "source": "form",
+      "value": "healthcare",
+      "observed_at": "2026-12-04T04:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "GB",
+    "source": "firmographic",
+    "observed_at": "2026-06-20T04:00:00+00:00",
+    "confidence": 0.619,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "GB",
+      "observed_at": "2026-06-20T04:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.619
+     }
+    ]
+   },
+   "company": {
+    "value": "Cedargrid Finance",
+    "source": "firmographic",
+    "observed_at": "2026-06-20T04:00:00+00:00",
+    "confidence": 0.619,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Cedargrid Finance",
+      "observed_at": "2026-06-20T04:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.619
+     },
+     {
+      "source": "form",
+      "value": "Cedargrid Finance",
+      "observed_at": "2026-12-04T04:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Marketing Manager",
+    "source": "people",
+    "observed_at": "2026-11-28T04:00:00+00:00",
+    "confidence": 0.7909,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Marketing Manager",
+      "observed_at": "2026-11-28T04:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.7909
+     },
+     {
+      "source": "form",
+      "value": "Marketing Manager",
+      "observed_at": "2026-12-04T04:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "manager",
+    "source": "derived:title",
+    "observed_at": "2026-11-28T04:00:00+00:00",
+    "confidence": 0.7909,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "content_download",
+    "source": "lead",
+    "observed_at": "2026-12-04T04:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Just researching options for now.",
+    "source": "lead",
+    "observed_at": "2026-12-04T04:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Priya",
+    "source": "lead",
+    "observed_at": "2026-12-04T04:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "nurture",
+   "sla_hours": 72
+  }
+ },
+ {
+  "lead": {
+   "id": "L0003",
+   "first_name": "Lena",
+   "last_name": "Larsen",
+   "email": "lena.larsen.0003@bluewaveretail.example.com",
+   "company": "Bluewave Retail",
+   "domain": "bluewaveretail.example.com",
+   "country": "AU",
+   "source": "content_download",
+   "notes": "Just researching options for now.",
+   "created_at": "2026-12-07T11:00:00+00:00",
+   "form": {
+    "company_size": 1200,
+    "industry": "media",
+    "title": "VP Marketing",
+    "observed_at": "2026-12-07T11:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 1200,
+    "source": "form",
+    "observed_at": "2026-12-07T11:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 1200,
+      "observed_at": "2026-06-01T11:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.5937
+     },
+     {
+      "source": "form",
+      "value": 1200,
+      "observed_at": "2026-12-07T11:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "media",
+    "source": "form",
+    "observed_at": "2026-12-07T11:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "media",
+      "observed_at": "2026-06-01T11:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.5937
+     },
+     {
+      "source": "form",
+      "value": "media",
+      "observed_at": "2026-12-07T11:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "AU",
+    "source": "firmographic",
+    "observed_at": "2026-06-01T11:00:00+00:00",
+    "confidence": 0.5937,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "AU",
+      "observed_at": "2026-06-01T11:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.5937
+     }
+    ]
+   },
+   "company": {
+    "value": "Bluewave Retail",
+    "source": "form",
+    "observed_at": "2026-12-07T11:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Bluewave Retail",
+      "observed_at": "2026-06-01T11:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.5937
+     },
+     {
+      "source": "form",
+      "value": "Bluewave Retail",
+      "observed_at": "2026-12-07T11:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "VP Marketing",
+    "source": "people",
+    "observed_at": "2026-12-02T11:00:00+00:00",
+    "confidence": 0.7924,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "VP Marketing",
+      "observed_at": "2026-12-02T11:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.7924
+     },
+     {
+      "source": "form",
+      "value": "VP Marketing",
+      "observed_at": "2026-12-07T11:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "vp",
+    "source": "derived:title",
+    "observed_at": "2026-12-02T11:00:00+00:00",
+    "confidence": 0.7924,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "content_download",
+    "source": "lead",
+    "observed_at": "2026-12-07T11:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Just researching options for now.",
+    "source": "lead",
+    "observed_at": "2026-12-07T11:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Lena",
+    "source": "lead",
+    "observed_at": "2026-12-07T11:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "nurture",
+   "sla_hours": 72
+  }
+ },
+ {
+  "lead": {
+   "id": "L0005",
+   "first_name": "Vik",
+   "last_name": "Jensen",
+   "email": "vik.jensen.0005@brightgridfinance.example.com",
+   "company": "Brightgrid Finance",
+   "domain": "brightgridfinance.example.com",
+   "country": "AU",
+   "source": "content_download",
+   "notes": "Just researching options for now.",
+   "created_at": "2026-12-11T04:00:00+00:00",
+   "form": {
+    "company_size": 4,
+    "industry": "media",
+    "title": "Head of Growth",
+    "observed_at": "2026-12-11T04:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 8,
+    "source": "firmographic",
+    "observed_at": "2026-10-29T04:00:00+00:00",
+    "confidence": 0.7833,
+    "conflict": true,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 8,
+      "observed_at": "2026-10-29T04:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7833
+     },
+     {
+      "source": "form",
+      "value": 4,
+      "observed_at": "2026-12-11T04:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "software",
+    "source": "firmographic",
+    "observed_at": "2026-10-29T04:00:00+00:00",
+    "confidence": 0.7833,
+    "conflict": true,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "software",
+      "observed_at": "2026-10-29T04:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7833
+     },
+     {
+      "source": "form",
+      "value": "media",
+      "observed_at": "2026-12-11T04:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "AU",
+    "source": "firmographic",
+    "observed_at": "2026-10-29T04:00:00+00:00",
+    "confidence": 0.7833,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "AU",
+      "observed_at": "2026-10-29T04:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7833
+     }
+    ]
+   },
+   "company": {
+    "value": "Brightgrid Finance",
+    "source": "firmographic",
+    "observed_at": "2026-10-29T04:00:00+00:00",
+    "confidence": 0.7833,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Brightgrid Finance",
+      "observed_at": "2026-10-29T04:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7833
+     },
+     {
+      "source": "form",
+      "value": "Brightgrid Finance",
+      "observed_at": "2026-12-11T04:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Head of Growth",
+    "source": "people",
+    "observed_at": "2026-11-07T04:00:00+00:00",
+    "confidence": 0.75,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Head of Growth",
+      "observed_at": "2026-11-07T04:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.75
+     },
+     {
+      "source": "form",
+      "value": "Head of Growth",
+      "observed_at": "2026-12-11T04:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "director",
+    "source": "derived:title",
+    "observed_at": "2026-11-07T04:00:00+00:00",
+    "confidence": 0.75,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "content_download",
+    "source": "lead",
+    "observed_at": "2026-12-11T04:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Just researching options for now.",
+    "source": "lead",
+    "observed_at": "2026-12-11T04:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Vik",
+    "source": "lead",
+    "observed_at": "2026-12-11T04:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "nurture",
+   "sla_hours": 72
+  }
+ },
+ {
+  "lead": {
+   "id": "L0007",
+   "first_name": "Ben",
+   "last_name": "Jensen",
+   "email": "ben.jensen.0007@northfernlogistics.example.com",
+   "company": "Northfern Logistics",
+   "domain": "northfernlogistics.example.com",
+   "country": "NL",
+   "source": "content_download",
+   "notes": "",
+   "created_at": "2026-12-05T05:00:00+00:00",
+   "form": {
+    "company_size": 60,
+    "industry": "retail",
+    "title": "Sales Manager",
+    "observed_at": "2026-12-05T05:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 60,
+    "source": "form",
+    "observed_at": "2026-12-05T05:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 60,
+      "observed_at": "2026-06-04T05:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.5993
+     },
+     {
+      "source": "form",
+      "value": 60,
+      "observed_at": "2026-12-05T05:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "retail",
+    "source": "form",
+    "observed_at": "2026-12-05T05:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "retail",
+      "observed_at": "2026-06-04T05:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.5993
+     },
+     {
+      "source": "form",
+      "value": "retail",
+      "observed_at": "2026-12-05T05:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "NL",
+    "source": "firmographic",
+    "observed_at": "2026-06-04T05:00:00+00:00",
+    "confidence": 0.5993,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "NL",
+      "observed_at": "2026-06-04T05:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.5993
+     }
+    ]
+   },
+   "company": {
+    "value": "Northfern Logistics",
+    "source": "form",
+    "observed_at": "2026-12-05T05:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Northfern Logistics",
+      "observed_at": "2026-06-04T05:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.5993
+     },
+     {
+      "source": "form",
+      "value": "Northfern Logistics",
+      "observed_at": "2026-12-05T05:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Sales Manager",
+    "source": "people",
+    "observed_at": "2026-09-24T05:00:00+00:00",
+    "confidence": 0.6978,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Sales Manager",
+      "observed_at": "2026-09-24T05:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.6978
+     },
+     {
+      "source": "form",
+      "value": "Sales Manager",
+      "observed_at": "2026-12-05T05:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "manager",
+    "source": "derived:title",
+    "observed_at": "2026-09-24T05:00:00+00:00",
+    "confidence": 0.6978,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "content_download",
+    "source": "lead",
+    "observed_at": "2026-12-05T05:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "",
+    "source": "lead",
+    "observed_at": "2026-12-05T05:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Ben",
+    "source": "lead",
+    "observed_at": "2026-12-05T05:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "nurture",
+   "sla_hours": 72
+  }
+ },
+ {
+  "lead": {
+   "id": "L0008",
+   "first_name": "Priya",
+   "last_name": "Barros",
+   "email": "priya.barros.0008@novapathworks.example.com",
+   "company": "Novapath Works",
+   "domain": "novapathworks.example.com",
+   "country": "IN",
+   "source": "content_download",
+   "notes": "Just researching options for now.",
+   "created_at": "2026-12-02T21:00:00+00:00",
+   "form": {
+    "company_size": 400,
+    "industry": "retail",
+    "title": "Head of Data",
+    "observed_at": "2026-12-02T21:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 400,
+    "source": "firmographic",
+    "observed_at": "2026-09-20T21:00:00+00:00",
+    "confidence": 0.74,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 400,
+      "observed_at": "2026-09-20T21:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.74
+     },
+     {
+      "source": "form",
+      "value": 400,
+      "observed_at": "2026-12-02T21:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "retail",
+    "source": "firmographic",
+    "observed_at": "2026-09-20T21:00:00+00:00",
+    "confidence": 0.74,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "retail",
+      "observed_at": "2026-09-20T21:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.74
+     },
+     {
+      "source": "form",
+      "value": "retail",
+      "observed_at": "2026-12-02T21:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "IN",
+    "source": "firmographic",
+    "observed_at": "2026-09-20T21:00:00+00:00",
+    "confidence": 0.74,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "IN",
+      "observed_at": "2026-09-20T21:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.74
+     }
+    ]
+   },
+   "company": {
+    "value": "Novapath Works",
+    "source": "firmographic",
+    "observed_at": "2026-09-20T21:00:00+00:00",
+    "confidence": 0.74,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Novapath Works",
+      "observed_at": "2026-09-20T21:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.74
+     },
+     {
+      "source": "form",
+      "value": "Novapath Works",
+      "observed_at": "2026-12-02T21:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Head of Data",
+    "source": "people",
+    "observed_at": "2026-11-20T21:00:00+00:00",
+    "confidence": 0.782,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Head of Data",
+      "observed_at": "2026-11-20T21:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.782
+     },
+     {
+      "source": "form",
+      "value": "Head of Data",
+      "observed_at": "2026-12-02T21:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "director",
+    "source": "derived:title",
+    "observed_at": "2026-11-20T21:00:00+00:00",
+    "confidence": 0.782,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "content_download",
+    "source": "lead",
+    "observed_at": "2026-12-02T21:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Just researching options for now.",
+    "source": "lead",
+    "observed_at": "2026-12-02T21:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Priya",
+    "source": "lead",
+    "observed_at": "2026-12-02T21:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "nurture",
+   "sla_hours": 72
+  }
+ },
+ {
+  "lead": {
+   "id": "L0010",
+   "first_name": "Wen",
+   "last_name": "Petrov",
+   "email": "wen.petrov.0010@bluemintlogistics.example.com",
+   "company": "Bluemint Logistics",
+   "domain": "bluemintlogistics.example.com",
+   "country": "DE",
+   "source": "content_download",
+   "notes": "",
+   "created_at": "2026-12-07T14:00:00+00:00",
+   "form": {
+    "company_size": 400,
+    "industry": "manufacturing",
+    "title": "VP Marketing",
+    "observed_at": "2026-12-07T14:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 400,
+    "source": "firmographic",
+    "observed_at": "2026-08-19T14:00:00+00:00",
+    "confidence": 0.6898,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 400,
+      "observed_at": "2026-08-19T14:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6898
+     },
+     {
+      "source": "form",
+      "value": 400,
+      "observed_at": "2026-12-07T14:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "manufacturing",
+    "source": "firmographic",
+    "observed_at": "2026-08-19T14:00:00+00:00",
+    "confidence": 0.6898,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "manufacturing",
+      "observed_at": "2026-08-19T14:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6898
+     },
+     {
+      "source": "form",
+      "value": "manufacturing",
+      "observed_at": "2026-12-07T14:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "DE",
+    "source": "firmographic",
+    "observed_at": "2026-08-19T14:00:00+00:00",
+    "confidence": 0.6898,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "DE",
+      "observed_at": "2026-08-19T14:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6898
+     }
+    ]
+   },
+   "company": {
+    "value": "Bluemint Logistics",
+    "source": "firmographic",
+    "observed_at": "2026-08-19T14:00:00+00:00",
+    "confidence": 0.6898,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Bluemint Logistics",
+      "observed_at": "2026-08-19T14:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6898
+     },
+     {
+      "source": "form",
+      "value": "Bluemint Logistics",
+      "observed_at": "2026-12-07T14:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "VP Marketing",
+    "source": "people",
+    "observed_at": "2026-09-08T14:00:00+00:00",
+    "confidence": 0.6743,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "VP Marketing",
+      "observed_at": "2026-09-08T14:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.6743
+     },
+     {
+      "source": "form",
+      "value": "VP Marketing",
+      "observed_at": "2026-12-07T14:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "vp",
+    "source": "derived:title",
+    "observed_at": "2026-09-08T14:00:00+00:00",
+    "confidence": 0.6743,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "content_download",
+    "source": "lead",
+    "observed_at": "2026-12-07T14:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "",
+    "source": "lead",
+    "observed_at": "2026-12-07T14:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Wen",
+    "source": "lead",
+    "observed_at": "2026-12-07T14:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "nurture",
+   "sla_hours": 72
+  }
+ },
+ {
+  "lead": {
+   "id": "L0011",
+   "first_name": "Rosa",
+   "last_name": "Okafor",
+   "email": "rosa.okafor.0011@orbitmintworks.example.com",
+   "company": "Orbitmint Works",
+   "domain": "orbitmintworks.example.com",
+   "country": "IN",
+   "source": "demo_request",
+   "notes": "Just researching options for now.",
+   "created_at": "2026-12-06T05:00:00+00:00",
+   "form": {
+    "company_size": 150,
+    "industry": "retail",
+    "title": "Data Analyst",
+    "observed_at": "2026-12-06T05:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 150,
+    "source": "form",
+    "observed_at": "2026-12-06T05:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": true,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 37,
+      "observed_at": "2024-06-25T05:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.1556
+     },
+     {
+      "source": "form",
+      "value": 150,
+      "observed_at": "2026-12-06T05:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "retail",
+    "source": "form",
+    "observed_at": "2026-12-06T05:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "retail",
+      "observed_at": "2024-06-25T05:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.1556
+     },
+     {
+      "source": "form",
+      "value": "retail",
+      "observed_at": "2026-12-06T05:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "IN",
+    "source": "firmographic",
+    "observed_at": "2024-06-25T05:00:00+00:00",
+    "confidence": 0.1556,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "IN",
+      "observed_at": "2024-06-25T05:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.1556
+     }
+    ]
+   },
+   "company": {
+    "value": "Orbitmint Works",
+    "source": "form",
+    "observed_at": "2026-12-06T05:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Orbitmint Works",
+      "observed_at": "2024-06-25T05:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.1556
+     },
+     {
+      "source": "form",
+      "value": "Orbitmint Works",
+      "observed_at": "2026-12-06T05:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Data Analyst",
+    "source": "people",
+    "observed_at": "2026-10-20T05:00:00+00:00",
+    "confidence": 0.7317,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Data Analyst",
+      "observed_at": "2026-10-20T05:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.7317
+     },
+     {
+      "source": "form",
+      "value": "Data Analyst",
+      "observed_at": "2026-12-06T05:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "individual",
+    "source": "derived:title",
+    "observed_at": "2026-10-20T05:00:00+00:00",
+    "confidence": 0.7317,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "demo_request",
+    "source": "lead",
+    "observed_at": "2026-12-06T05:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Just researching options for now.",
+    "source": "lead",
+    "observed_at": "2026-12-06T05:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Rosa",
+    "source": "lead",
+    "observed_at": "2026-12-06T05:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "nurture",
+   "sla_hours": 72
+  }
+ },
+ {
+  "lead": {
+   "id": "L0013",
+   "first_name": "Goran",
+   "last_name": "Fischer",
+   "email": "goran.fischer.0013@ironfernanalytics.example.com",
+   "company": "Ironfern Analytics",
+   "domain": "ironfernanalytics.example.com",
+   "country": "CA",
+   "source": "pricing_page",
+   "notes": "Working on a university project.",
+   "created_at": "2026-12-07T12:00:00+00:00",
+   "form": {
+    "company_size": 25,
+    "industry": "software",
+    "title": "Intern",
+    "observed_at": "2026-12-07T12:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 25,
+    "source": "firmographic",
+    "observed_at": "2026-09-03T12:00:00+00:00",
+    "confidence": 0.7097,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 25,
+      "observed_at": "2026-09-03T12:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7097
+     },
+     {
+      "source": "form",
+      "value": 25,
+      "observed_at": "2026-12-07T12:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "software",
+    "source": "firmographic",
+    "observed_at": "2026-09-03T12:00:00+00:00",
+    "confidence": 0.7097,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "software",
+      "observed_at": "2026-09-03T12:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7097
+     },
+     {
+      "source": "form",
+      "value": "software",
+      "observed_at": "2026-12-07T12:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "CA",
+    "source": "firmographic",
+    "observed_at": "2026-09-03T12:00:00+00:00",
+    "confidence": 0.7097,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "CA",
+      "observed_at": "2026-09-03T12:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7097
+     }
+    ]
+   },
+   "company": {
+    "value": "Ironfern Analytics",
+    "source": "firmographic",
+    "observed_at": "2026-09-03T12:00:00+00:00",
+    "confidence": 0.7097,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Ironfern Analytics",
+      "observed_at": "2026-09-03T12:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7097
+     },
+     {
+      "source": "form",
+      "value": "Ironfern Analytics",
+      "observed_at": "2026-12-07T12:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Intern",
+    "source": "form",
+    "observed_at": "2026-12-07T12:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": true,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "RevOps Manager",
+      "observed_at": "2024-09-02T12:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.1667
+     },
+     {
+      "source": "form",
+      "value": "Intern",
+      "observed_at": "2026-12-07T12:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "student",
+    "source": "derived:title",
+    "observed_at": "2026-12-07T12:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "pricing_page",
+    "source": "lead",
+    "observed_at": "2026-12-07T12:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Working on a university project.",
+    "source": "lead",
+    "observed_at": "2026-12-07T12:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Goran",
+    "source": "lead",
+    "observed_at": "2026-12-07T12:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "nurture",
+   "sla_hours": 168
+  }
+ },
+ {
+  "lead": {
+   "id": "L0017",
+   "first_name": "Lena",
+   "last_name": "Larsen",
+   "email": "lena.larsen.0017@atlasstacklabs.example.com",
+   "company": "Atlasstack Labs",
+   "domain": "atlasstacklabs.example.com",
+   "country": "NL",
+   "source": "webinar",
+   "notes": "Just researching options for now.",
+   "created_at": "2026-12-08T06:00:00+00:00",
+   "form": {
+    "company_size": 150,
+    "industry": "media",
+    "title": "Marketing Manager",
+    "observed_at": "2026-12-08T06:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 150,
+    "source": "firmographic",
+    "observed_at": "2026-08-11T06:00:00+00:00",
+    "confidence": 0.6781,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 150,
+      "observed_at": "2026-08-11T06:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6781
+     },
+     {
+      "source": "form",
+      "value": 150,
+      "observed_at": "2026-12-08T06:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "media",
+    "source": "firmographic",
+    "observed_at": "2026-08-11T06:00:00+00:00",
+    "confidence": 0.6781,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "media",
+      "observed_at": "2026-08-11T06:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6781
+     },
+     {
+      "source": "form",
+      "value": "media",
+      "observed_at": "2026-12-08T06:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "NL",
+    "source": "firmographic",
+    "observed_at": "2026-08-11T06:00:00+00:00",
+    "confidence": 0.6781,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "NL",
+      "observed_at": "2026-08-11T06:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6781
+     }
+    ]
+   },
+   "company": {
+    "value": "Atlasstack Labs",
+    "source": "firmographic",
+    "observed_at": "2026-08-11T06:00:00+00:00",
+    "confidence": 0.6781,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Atlasstack Labs",
+      "observed_at": "2026-08-11T06:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6781
+     },
+     {
+      "source": "form",
+      "value": "Atlasstack Labs",
+      "observed_at": "2026-12-08T06:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Marketing Manager",
+    "source": "people",
+    "observed_at": "2026-09-20T06:00:00+00:00",
+    "confidence": 0.6886,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Marketing Manager",
+      "observed_at": "2026-09-20T06:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.6886
+     },
+     {
+      "source": "form",
+      "value": "Marketing Manager",
+      "observed_at": "2026-12-08T06:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "manager",
+    "source": "derived:title",
+    "observed_at": "2026-09-20T06:00:00+00:00",
+    "confidence": 0.6886,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "webinar",
+    "source": "lead",
+    "observed_at": "2026-12-08T06:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Just researching options for now.",
+    "source": "lead",
+    "observed_at": "2026-12-08T06:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Lena",
+    "source": "lead",
+    "observed_at": "2026-12-08T06:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "nurture",
+   "sla_hours": 72
+  }
+ },
+ {
+  "lead": {
+   "id": "L0018",
+   "first_name": "Ada",
+   "last_name": "Quist",
+   "email": "ada.quist.0018@vectorforgesystems.example.com",
+   "company": "Vectorforge Systems",
+   "domain": "vectorforgesystems.example.com",
+   "country": "CA",
+   "source": "webinar",
+   "notes": "Just researching options for now.",
+   "created_at": "2026-12-10T12:00:00+00:00",
+   "form": {
+    "company_size": 25,
+    "industry": "healthcare",
+    "title": "RevOps Manager",
+    "observed_at": "2026-12-10T12:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 25,
+    "source": "firmographic",
+    "observed_at": "2026-11-29T12:00:00+00:00",
+    "confidence": 0.8324,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 25,
+      "observed_at": "2026-11-29T12:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.8324
+     },
+     {
+      "source": "form",
+      "value": 25,
+      "observed_at": "2026-12-10T12:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "healthcare",
+    "source": "firmographic",
+    "observed_at": "2026-11-29T12:00:00+00:00",
+    "confidence": 0.8324,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "healthcare",
+      "observed_at": "2026-11-29T12:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.8324
+     },
+     {
+      "source": "form",
+      "value": "healthcare",
+      "observed_at": "2026-12-10T12:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "CA",
+    "source": "firmographic",
+    "observed_at": "2026-11-29T12:00:00+00:00",
+    "confidence": 0.8324,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "CA",
+      "observed_at": "2026-11-29T12:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.8324
+     }
+    ]
+   },
+   "company": {
+    "value": "Vectorforge Systems",
+    "source": "firmographic",
+    "observed_at": "2026-11-29T12:00:00+00:00",
+    "confidence": 0.8324,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Vectorforge Systems",
+      "observed_at": "2026-11-29T12:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.8324
+     },
+     {
+      "source": "form",
+      "value": "Vectorforge Systems",
+      "observed_at": "2026-12-10T12:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "RevOps Manager",
+    "source": "people",
+    "observed_at": "2026-08-19T12:00:00+00:00",
+    "confidence": 0.6455,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "RevOps Manager",
+      "observed_at": "2026-08-19T12:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.6455
+     },
+     {
+      "source": "form",
+      "value": "RevOps Manager",
+      "observed_at": "2026-12-10T12:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "manager",
+    "source": "derived:title",
+    "observed_at": "2026-08-19T12:00:00+00:00",
+    "confidence": 0.6455,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "webinar",
+    "source": "lead",
+    "observed_at": "2026-12-10T12:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Just researching options for now.",
+    "source": "lead",
+    "observed_at": "2026-12-10T12:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Ada",
+    "source": "lead",
+    "observed_at": "2026-12-10T12:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "nurture",
+   "sla_hours": 72
+  }
+ },
+ {
+  "lead": {
+   "id": "L0021",
+   "first_name": "Tomas",
+   "last_name": "Okafor",
+   "email": "tomas.okafor.0021@northwavesystems.example.com",
+   "company": "Northwave Systems",
+   "domain": "northwavesystems.example.com",
+   "country": "DE",
+   "source": "webinar",
+   "notes": "Needs a HubSpot integration before buying.",
+   "created_at": "2026-12-13T14:00:00+00:00",
+   "form": {
+    "company_size": 1,
+    "industry": "media",
+    "title": "COO",
+    "observed_at": "2026-12-13T14:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 8,
+    "source": "firmographic",
+    "observed_at": "2026-07-23T14:00:00+00:00",
+    "confidence": 0.6479,
+    "conflict": true,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 8,
+      "observed_at": "2026-07-23T14:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6479
+     },
+     {
+      "source": "form",
+      "value": 1,
+      "observed_at": "2026-12-13T14:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "media",
+    "source": "firmographic",
+    "observed_at": "2026-07-23T14:00:00+00:00",
+    "confidence": 0.6479,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "media",
+      "observed_at": "2026-07-23T14:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6479
+     },
+     {
+      "source": "form",
+      "value": "media",
+      "observed_at": "2026-12-13T14:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "DE",
+    "source": "firmographic",
+    "observed_at": "2026-07-23T14:00:00+00:00",
+    "confidence": 0.6479,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "DE",
+      "observed_at": "2026-07-23T14:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6479
+     }
+    ]
+   },
+   "company": {
+    "value": "Northwave Systems",
+    "source": "firmographic",
+    "observed_at": "2026-07-23T14:00:00+00:00",
+    "confidence": 0.6479,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Northwave Systems",
+      "observed_at": "2026-07-23T14:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6479
+     },
+     {
+      "source": "form",
+      "value": "Northwave Systems",
+      "observed_at": "2026-12-13T14:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "COO",
+    "source": "people",
+    "observed_at": "2026-09-19T14:00:00+00:00",
+    "confidence": 0.6807,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "COO",
+      "observed_at": "2026-09-19T14:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.6807
+     },
+     {
+      "source": "form",
+      "value": "COO",
+      "observed_at": "2026-12-13T14:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "c_level",
+    "source": "derived:title",
+    "observed_at": "2026-09-19T14:00:00+00:00",
+    "confidence": 0.6807,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "webinar",
+    "source": "lead",
+    "observed_at": "2026-12-13T14:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Needs a HubSpot integration before buying.",
+    "source": "lead",
+    "observed_at": "2026-12-13T14:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Tomas",
+    "source": "lead",
+    "observed_at": "2026-12-13T14:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "nurture",
+   "sla_hours": 72
+  }
+ },
+ {
+  "lead": {
+   "id": "L0024",
+   "first_name": "Wen",
+   "last_name": "Dvorak",
+   "email": "wen.dvorak.0024@quietfernhealth.example.com",
+   "company": "Quietfern Health",
+   "domain": "quietfernhealth.example.com",
+   "country": "DE",
+   "source": "paid_social",
+   "notes": "Just researching options for now.",
+   "created_at": "2026-12-12T18:00:00+00:00",
+   "form": {
+    "company_size": 8,
+    "industry": "software",
+    "title": "RevOps Manager",
+    "observed_at": "2026-12-12T18:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 8,
+    "source": "firmographic",
+    "observed_at": "2026-07-25T18:00:00+00:00",
+    "confidence": 0.6516,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 8,
+      "observed_at": "2026-07-25T18:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6516
+     },
+     {
+      "source": "form",
+      "value": 8,
+      "observed_at": "2026-12-12T18:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "software",
+    "source": "firmographic",
+    "observed_at": "2026-07-25T18:00:00+00:00",
+    "confidence": 0.6516,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "software",
+      "observed_at": "2026-07-25T18:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6516
+     },
+     {
+      "source": "form",
+      "value": "software",
+      "observed_at": "2026-12-12T18:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "DE",
+    "source": "firmographic",
+    "observed_at": "2026-07-25T18:00:00+00:00",
+    "confidence": 0.6516,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "DE",
+      "observed_at": "2026-07-25T18:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6516
+     }
+    ]
+   },
+   "company": {
+    "value": "Quietfern Health",
+    "source": "firmographic",
+    "observed_at": "2026-07-25T18:00:00+00:00",
+    "confidence": 0.6516,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Quietfern Health",
+      "observed_at": "2026-07-25T18:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6516
+     },
+     {
+      "source": "form",
+      "value": "Quietfern Health",
+      "observed_at": "2026-12-12T18:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "RevOps Manager",
+    "source": "people",
+    "observed_at": "2026-10-09T18:00:00+00:00",
+    "confidence": 0.7084,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "RevOps Manager",
+      "observed_at": "2026-10-09T18:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.7084
+     },
+     {
+      "source": "form",
+      "value": "RevOps Manager",
+      "observed_at": "2026-12-12T18:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "manager",
+    "source": "derived:title",
+    "observed_at": "2026-10-09T18:00:00+00:00",
+    "confidence": 0.7084,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "paid_social",
+    "source": "lead",
+    "observed_at": "2026-12-12T18:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Just researching options for now.",
+    "source": "lead",
+    "observed_at": "2026-12-12T18:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Wen",
+    "source": "lead",
+    "observed_at": "2026-12-12T18:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "nurture",
+   "sla_hours": 72
+  }
+ },
+ {
+  "lead": {
+   "id": "L0025",
+   "first_name": "Eli",
+   "last_name": "Rossi",
+   "email": "eli.rossi.0025@ironminthealth.example.com",
+   "company": "Ironmint Health",
+   "domain": "ironminthealth.example.com",
+   "country": "CA",
+   "source": "content_download",
+   "notes": "Just researching options for now.",
+   "created_at": "2026-12-12T20:00:00+00:00",
+   "form": {
+    "company_size": 60,
+    "industry": "retail",
+    "title": "Data Analyst",
+    "observed_at": "2026-12-12T20:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 60,
+    "source": "firmographic",
+    "observed_at": "2026-06-28T20:00:00+00:00",
+    "confidence": 0.619,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 60,
+      "observed_at": "2026-06-28T20:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.619
+     },
+     {
+      "source": "form",
+      "value": 60,
+      "observed_at": "2026-12-12T20:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "retail",
+    "source": "firmographic",
+    "observed_at": "2026-06-28T20:00:00+00:00",
+    "confidence": 0.619,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "retail",
+      "observed_at": "2026-06-28T20:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.619
+     },
+     {
+      "source": "form",
+      "value": "retail",
+      "observed_at": "2026-12-12T20:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "CA",
+    "source": "firmographic",
+    "observed_at": "2026-06-28T20:00:00+00:00",
+    "confidence": 0.619,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "CA",
+      "observed_at": "2026-06-28T20:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.619
+     }
+    ]
+   },
+   "company": {
+    "value": "Ironmint Health",
+    "source": "firmographic",
+    "observed_at": "2026-06-28T20:00:00+00:00",
+    "confidence": 0.619,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Ironmint Health",
+      "observed_at": "2026-06-28T20:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.619
+     },
+     {
+      "source": "form",
+      "value": "Ironmint Health",
+      "observed_at": "2026-12-12T20:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Data Analyst",
+    "source": "people",
+    "observed_at": "2026-10-23T20:00:00+00:00",
+    "confidence": 0.7275,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Data Analyst",
+      "observed_at": "2026-10-23T20:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.7275
+     },
+     {
+      "source": "form",
+      "value": "Data Analyst",
+      "observed_at": "2026-12-12T20:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "individual",
+    "source": "derived:title",
+    "observed_at": "2026-10-23T20:00:00+00:00",
+    "confidence": 0.7275,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "content_download",
+    "source": "lead",
+    "observed_at": "2026-12-12T20:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Just researching options for now.",
+    "source": "lead",
+    "observed_at": "2026-12-12T20:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Eli",
+    "source": "lead",
+    "observed_at": "2026-12-12T20:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "nurture",
+   "sla_hours": 72
+  }
+ },
+ {
+  "lead": {
+   "id": "L0027",
+   "first_name": "Quinn",
+   "last_name": "Gupta",
+   "email": "quinn.gupta.0027@cedarfieldlogistics.example.com",
+   "company": "Cedarfield Logistics",
+   "domain": "cedarfieldlogistics.example.com",
+   "country": "DE",
+   "source": "referral",
+   "notes": "",
+   "created_at": "2026-12-11T21:00:00+00:00",
+   "form": {
+    "company_size": 25,
+    "industry": "manufacturing",
+    "title": "RevOps Manager",
+    "observed_at": "2026-12-11T21:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 25,
+    "source": "form",
+    "observed_at": "2026-12-11T21:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": true,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 6,
+      "observed_at": "2024-02-22T21:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.1218
+     },
+     {
+      "source": "form",
+      "value": 25,
+      "observed_at": "2026-12-11T21:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "manufacturing",
+    "source": "form",
+    "observed_at": "2026-12-11T21:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "manufacturing",
+      "observed_at": "2024-02-22T21:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.1218
+     },
+     {
+      "source": "form",
+      "value": "manufacturing",
+      "observed_at": "2026-12-11T21:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "DE",
+    "source": "firmographic",
+    "observed_at": "2024-02-22T21:00:00+00:00",
+    "confidence": 0.1218,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "DE",
+      "observed_at": "2024-02-22T21:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.1218
+     }
+    ]
+   },
+   "company": {
+    "value": "Cedarfield Logistics",
+    "source": "form",
+    "observed_at": "2026-12-11T21:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Cedarfield Logistics",
+      "observed_at": "2024-02-22T21:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.1218
+     },
+     {
+      "source": "form",
+      "value": "Cedarfield Logistics",
+      "observed_at": "2026-12-11T21:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "RevOps Manager",
+    "source": "people",
+    "observed_at": "2026-10-14T21:00:00+00:00",
+    "confidence": 0.7166,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "RevOps Manager",
+      "observed_at": "2026-10-14T21:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.7166
+     },
+     {
+      "source": "form",
+      "value": "RevOps Manager",
+      "observed_at": "2026-12-11T21:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "manager",
+    "source": "derived:title",
+    "observed_at": "2026-10-14T21:00:00+00:00",
+    "confidence": 0.7166,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "referral",
+    "source": "lead",
+    "observed_at": "2026-12-11T21:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "",
+    "source": "lead",
+    "observed_at": "2026-12-11T21:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Quinn",
+    "source": "lead",
+    "observed_at": "2026-12-11T21:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "nurture",
+   "sla_hours": 72
+  }
+ },
+ {
+  "lead": {
+   "id": "L0039",
+   "first_name": "Rosa",
+   "last_name": "Moreau",
+   "email": "rosa.moreau.0039@maplefernsystems.example.com",
+   "company": "Maplefern Systems",
+   "domain": "maplefernsystems.example.com",
+   "country": "IN",
+   "source": "webinar",
+   "notes": "",
+   "created_at": "2026-12-14T16:00:00+00:00",
+   "form": {
+    "company_size": 1200,
+    "industry": "manufacturing",
+    "title": "Head of Data",
+    "observed_at": "2026-12-14T16:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 1200,
+    "source": "firmographic",
+    "observed_at": "2026-09-17T16:00:00+00:00",
+    "confidence": 0.7192,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 1200,
+      "observed_at": "2026-09-17T16:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7192
+     },
+     {
+      "source": "form",
+      "value": 1200,
+      "observed_at": "2026-12-14T16:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "manufacturing",
+    "source": "firmographic",
+    "observed_at": "2026-09-17T16:00:00+00:00",
+    "confidence": 0.7192,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "manufacturing",
+      "observed_at": "2026-09-17T16:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7192
+     },
+     {
+      "source": "form",
+      "value": "manufacturing",
+      "observed_at": "2026-12-14T16:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "IN",
+    "source": "firmographic",
+    "observed_at": "2026-09-17T16:00:00+00:00",
+    "confidence": 0.7192,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "IN",
+      "observed_at": "2026-09-17T16:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7192
+     }
+    ]
+   },
+   "company": {
+    "value": "Maplefern Systems",
+    "source": "firmographic",
+    "observed_at": "2026-09-17T16:00:00+00:00",
+    "confidence": 0.7192,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Maplefern Systems",
+      "observed_at": "2026-09-17T16:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.7192
+     },
+     {
+      "source": "form",
+      "value": "Maplefern Systems",
+      "observed_at": "2026-12-14T16:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "Head of Data",
+    "source": "people",
+    "observed_at": "2026-08-31T16:00:00+00:00",
+    "confidence": 0.6554,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "Head of Data",
+      "observed_at": "2026-08-31T16:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.6554
+     },
+     {
+      "source": "form",
+      "value": "Head of Data",
+      "observed_at": "2026-12-14T16:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "director",
+    "source": "derived:title",
+    "observed_at": "2026-08-31T16:00:00+00:00",
+    "confidence": 0.6554,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "webinar",
+    "source": "lead",
+    "observed_at": "2026-12-14T16:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "",
+    "source": "lead",
+    "observed_at": "2026-12-14T16:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Rosa",
+    "source": "lead",
+    "observed_at": "2026-12-14T16:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "sdr",
+   "sla_hours": 24
+  }
+ },
+ {
+  "lead": {
+   "id": "L0041",
+   "first_name": "Ivo",
+   "last_name": "Ito",
+   "email": "ivo.ito.0041@vectorfernworks.example.com",
+   "company": "Vectorfern Works",
+   "domain": "vectorfernworks.example.com",
+   "country": "US",
+   "source": "paid_social",
+   "notes": "Currently evaluating another vendor.",
+   "created_at": "2026-12-09T10:00:00+00:00",
+   "form": {
+    "company_size": 400,
+    "industry": "logistics",
+    "title": "VP Sales",
+    "observed_at": "2026-12-09T10:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 400,
+    "source": "firmographic",
+    "observed_at": "2026-06-15T10:00:00+00:00",
+    "confidence": 0.6074,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 400,
+      "observed_at": "2026-06-15T10:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6074
+     },
+     {
+      "source": "form",
+      "value": 400,
+      "observed_at": "2026-12-09T10:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "logistics",
+    "source": "firmographic",
+    "observed_at": "2026-06-15T10:00:00+00:00",
+    "confidence": 0.6074,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "logistics",
+      "observed_at": "2026-06-15T10:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6074
+     },
+     {
+      "source": "form",
+      "value": "logistics",
+      "observed_at": "2026-12-09T10:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "US",
+    "source": "firmographic",
+    "observed_at": "2026-06-15T10:00:00+00:00",
+    "confidence": 0.6074,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "US",
+      "observed_at": "2026-06-15T10:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6074
+     }
+    ]
+   },
+   "company": {
+    "value": "Vectorfern Works",
+    "source": "firmographic",
+    "observed_at": "2026-06-15T10:00:00+00:00",
+    "confidence": 0.6074,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Vectorfern Works",
+      "observed_at": "2026-06-15T10:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.6074
+     },
+     {
+      "source": "form",
+      "value": "Vectorfern Works",
+      "observed_at": "2026-12-09T10:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "VP Sales",
+    "source": "people",
+    "observed_at": "2026-10-08T10:00:00+00:00",
+    "confidence": 0.7111,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "VP Sales",
+      "observed_at": "2026-10-08T10:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.7111
+     },
+     {
+      "source": "form",
+      "value": "VP Sales",
+      "observed_at": "2026-12-09T10:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "vp",
+    "source": "derived:title",
+    "observed_at": "2026-10-08T10:00:00+00:00",
+    "confidence": 0.7111,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "paid_social",
+    "source": "lead",
+    "observed_at": "2026-12-09T10:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Currently evaluating another vendor.",
+    "source": "lead",
+    "observed_at": "2026-12-09T10:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Ivo",
+    "source": "lead",
+    "observed_at": "2026-12-09T10:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "sdr",
+   "sla_hours": 24
+  }
+ },
+ {
+  "lead": {
+   "id": "L0043",
+   "first_name": "Hana",
+   "last_name": "Fischer",
+   "email": "hana.fischer.0043@cedargridanalytics.example.com",
+   "company": "Cedargrid Analytics",
+   "domain": "cedargridanalytics.example.com",
+   "country": "NL",
+   "source": "pricing_page",
+   "notes": "Currently evaluating another vendor.",
+   "created_at": "2026-12-01T09:00:00+00:00",
+   "form": {
+    "company_size": 150,
+    "industry": "manufacturing",
+    "title": "VP Engineering",
+    "observed_at": "2026-12-01T09:00:00+00:00"
+   }
+  },
+  "enrichment": {
+   "company_size": {
+    "value": 150,
+    "source": "form",
+    "observed_at": "2026-12-01T09:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": true,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": 37,
+      "observed_at": "2024-07-31T09:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.1682
+     },
+     {
+      "source": "form",
+      "value": 150,
+      "observed_at": "2026-12-01T09:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "industry": {
+    "value": "manufacturing",
+    "source": "form",
+    "observed_at": "2026-12-01T09:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "manufacturing",
+      "observed_at": "2024-07-31T09:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.1682
+     },
+     {
+      "source": "form",
+      "value": "manufacturing",
+      "observed_at": "2026-12-01T09:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "country": {
+    "value": "NL",
+    "source": "firmographic",
+    "observed_at": "2024-07-31T09:00:00+00:00",
+    "confidence": 0.1682,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "NL",
+      "observed_at": "2024-07-31T09:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.1682
+     }
+    ]
+   },
+   "company": {
+    "value": "Cedargrid Analytics",
+    "source": "form",
+    "observed_at": "2026-12-01T09:00:00+00:00",
+    "confidence": 0.6,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "firmographic",
+      "value": "Cedargrid Analytics",
+      "observed_at": "2024-07-31T09:00:00+00:00",
+      "confidence": 0.85,
+      "effective_confidence": 0.1682
+     },
+     {
+      "source": "form",
+      "value": "Cedargrid Analytics",
+      "observed_at": "2026-12-01T09:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "title": {
+    "value": "VP Engineering",
+    "source": "people",
+    "observed_at": "2026-11-02T09:00:00+00:00",
+    "confidence": 0.7571,
+    "conflict": false,
+    "rule": "highest effective confidence (trust x 0.5^(age/365d)), then newest, then source order",
+    "candidates": [
+     {
+      "source": "people",
+      "value": "VP Engineering",
+      "observed_at": "2026-11-02T09:00:00+00:00",
+      "confidence": 0.8,
+      "effective_confidence": 0.7571
+     },
+     {
+      "source": "form",
+      "value": "VP Engineering",
+      "observed_at": "2026-12-01T09:00:00+00:00",
+      "confidence": 0.6,
+      "effective_confidence": 0.6
+     }
+    ]
+   },
+   "seniority": {
+    "value": "vp",
+    "source": "derived:title",
+    "observed_at": "2026-11-02T09:00:00+00:00",
+    "confidence": 0.7571,
+    "conflict": false,
+    "rule": "keyword match on title",
+    "candidates": []
+   },
+   "source": {
+    "value": "pricing_page",
+    "source": "lead",
+    "observed_at": "2026-12-01T09:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "notes": {
+    "value": "Currently evaluating another vendor.",
+    "source": "lead",
+    "observed_at": "2026-12-01T09:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   },
+   "first_name": {
+    "value": "Hana",
+    "source": "lead",
+    "observed_at": "2026-12-01T09:00:00+00:00",
+    "confidence": 1.0,
+    "conflict": false,
+    "rule": "own record",
+    "candidates": []
+   }
+  },
+  "expected": {
+   "route": "sdr",
+   "sla_hours": 24
+  }
+ }
+]

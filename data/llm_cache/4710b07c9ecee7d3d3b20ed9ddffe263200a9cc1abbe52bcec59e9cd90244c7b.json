@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "4710b07c9ecee7d3d3b20ed9ddffe263200a9cc1abbe52bcec59e9cd90244c7b",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"IN_PROGRESS\"\n    },\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Schedule demo with Zane\",\n      \"body\": \"Reach out to Zane, Head of Growth at Northpath Systems, who wants a demo next week since their current contract ends this quarter.\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Zane is Head of Growth at Northpath Systems in GB. Notes indicate they want a demo next week and their current contract ends this quarter.\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"country\",\n    \"notes\"\n  ],\n  \"rationale\": \"The lead requested a demo for next week and requires prompt sdr follow-up.\"\n}",
+ "recorded_at": "2026-12-19T11:36:08+00:00"
+}

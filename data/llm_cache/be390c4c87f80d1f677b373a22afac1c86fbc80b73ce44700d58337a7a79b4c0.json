@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "be390c4c87f80d1f677b373a22afac1c86fbc80b73ce44700d58337a7a79b4c0",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"OPEN\"\n    },\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Follow up with webinar lead Goran from Blueforge Retail\",\n      \"body\": \"Hi Goran, I saw you attended our recent webinar. As Head of Data at Blueforge Retail, I wanted to reach out regarding your needs about a HubSpot integration before buying. Would you be open to a brief chat about this?\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Lead came from webinar in SG, healthcare industry, company size 60. Notes: Needs a HubSpot integration before buying.\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"source\",\n    \"notes\"\n  ],\n  \"rationale\": \"The lead is routed to the sdr for initial contact within twenty-four hours because they are an open inbound lead from a webinar with specific integration needs.\"\n}",
+ "recorded_at": "2026-12-19T11:35:45+00:00"
+}

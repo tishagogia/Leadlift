@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "8f2e713f392fd97f537b670ed2c609727b45529f2413df98e50ebf4409e81662",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"IN_PROGRESS\"\n    },\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Follow up with Hana for demo\",\n      \"body\": \"Hi Hana, thanks for reaching out from Bluemint Works. As a Data Analyst, you noted you would like a demo next week since your current contract ends this quarter. Let's schedule a time to connect.\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Lead from AU in fintech industry, company size 400, source paid_social. Wants a demo next week; current contract ends this quarter.\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"notes\",\n    \"country\",\n    \"industry\",\n    \"company_size\",\n    \"source\"\n  ],\n  \"rationale\": \"Since the route is sdr and the lead requested a demo next week, we set the status to in progress, created a task to follow up, and added a CRM note using all relevant facts.\"\n}",
+ "recorded_at": "2026-12-19T11:35:28+00:00"
+}

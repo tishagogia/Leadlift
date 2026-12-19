@@ -82,6 +82,37 @@ def wait_for_approval(sf, pid, text: str) -> bool:
         )
 
 
+def undo_leftover_writes(sf, crm, ex) -> None:
+    """An earlier demo may have stopped after writing to HubSpot. Offer YOU the undo: the
+    rollback is recorded with your name as the approver, so it must be your decision."""
+    with sf() as s:
+        rows = s.execute(
+            select(Proposal, Lead)
+            .join(Lead, Lead.id == Proposal.lead_id)
+            .where(
+                Lead.source == "demo",
+                Proposal.status == "applied",
+                Proposal.action_type != "rollback",
+            )
+        ).all()
+    for p, lead in rows:
+        print(f"    earlier demo left contact {lead.hubspot_contact_id} with {p.patch} (applied)")
+        name = input(
+            "    Undo it now? Type your name to approve the rollback, or press Enter to skip: "
+        ).strip()
+        if not name:
+            continue
+        with sf.begin() as s:
+            comp = request_rollback(s, p.id, actor=name, reason="undo leftover from earlier demo")
+        out = run_executor(ex, comp.id)
+        print(
+            f"    rollback: {out.result if out else 'nothing'}; HubSpot now: "
+            f"{crm.get_record('contacts', lead.hubspot_contact_id, list(p.patch)).properties}"
+        )
+        crm.archive_object("contacts", lead.hubspot_contact_id)
+        print(f"    archived fake contact {lead.hubspot_contact_id}")
+
+
 def tidy_unfinished_runs(sf, crm) -> None:
     """A demo that stopped half-way leaves a pending proposal and a fake contact. Close both."""
     with sf.begin() as s:
@@ -149,6 +180,7 @@ def main() -> int:
 
     say("Step 0: check for an unfinished earlier demo")
     tidy_unfinished_runs(sf, crm)
+    undo_leftover_writes(sf, crm, ex)
 
     say("Step 1: create a fake contact in the HubSpot TEST account")
     email = f"test+leadlift-demo-{uuid.uuid4().hex[:8]}@example.com"
@@ -188,9 +220,14 @@ def main() -> int:
     say("Step 4a: rollback DRY RUN (changes nothing)")
     with sf.begin() as s:
         print("    " + dry_run(s, crm, p1).text())
-    wait("Step 4b: about to really undo it (job title back to 'Engineer')")
+    name = ""
+    while not name:
+        name = input(
+            "\n>>> Step 4b: really undo it (job title back to 'Engineer')?\n"
+            "    Type your name to approve the rollback: "
+        ).strip()
     with sf.begin() as s:
-        comp = request_rollback(s, p1, actor="tisha", reason="live demo rollback").id
+        comp = request_rollback(s, p1, actor=name, reason="live demo rollback").id
     out = run_executor(ex, comp)
     print(
         f"    rollback result: {out.result if out else 'nothing'}; original is now "

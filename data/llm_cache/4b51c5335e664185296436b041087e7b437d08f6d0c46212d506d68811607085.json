@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "4b51c5335e664185296436b041087e7b437d08f6d0c46212d506d68811607085",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"OPEN\"\n    },\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Follow up with Zane regarding team plan pricing\",\n      \"body\": \"Hi Zane, I saw your demo_request on our website and that you asked about pricing for the team plan at Bluegrid Systems. Since you are the CEO with a company size of 400 in the manufacturing industry in CA, I would love to connect to discuss the team plan pricing details. Let me know when you have time for a brief call.\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Inbound lead from CA in the manufacturing industry requested team plan pricing. Routed to AE.\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"company_size\",\n    \"industry\",\n    \"country\",\n    \"source\",\n    \"notes\"\n  ],\n  \"rationale\": \"Since the lead requested a demo and asked about pricing as a c_level executive at Bluegrid Systems, an AE task and CRM note were created to initiate contact within 4 hours.\"\n}",
+ "recorded_at": "2026-12-19T11:34:56+00:00"
+}

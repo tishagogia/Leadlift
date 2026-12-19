@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "7aab00f60ab9b96e99215c708e7643f1e321e829bb0a4dfd1f4639fadbe61475",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"OPEN\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Eli is a Data Analyst at Ironmint Health in CA, coming from a content download with notes that they are just researching options for now.\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"title\",\n    \"company\",\n    \"country\",\n    \"source\",\n    \"notes\"\n  ],\n  \"rationale\": \"The lead is routed for nurture within seventy-two hours and requires an initial CRM note and status update based on their content download source.\"\n}",
+ "recorded_at": "2026-12-19T11:36:56+00:00"
+}

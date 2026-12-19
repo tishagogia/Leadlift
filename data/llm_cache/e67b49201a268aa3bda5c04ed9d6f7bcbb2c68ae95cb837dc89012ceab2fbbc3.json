@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "e67b49201a268aa3bda5c04ed9d6f7bcbb2c68ae95cb837dc89012ceab2fbbc3",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"IN_PROGRESS\"\n    },\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Contact Hana at Cedargrid Analytics\",\n      \"body\": \"Hi Hana, I saw you visited our pricing_page at Cedargrid Analytics. As VP Engineering, how are you approaching your evaluation of another vendor? Let us connect soon.\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Lead is Hana, VP Engineering at Cedargrid Analytics in NL, company size 150 in manufacturing, visiting pricing_page and currently evaluating another vendor.\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"company_size\",\n    \"industry\",\n    \"country\",\n    \"source\",\n    \"notes\"\n  ],\n  \"rationale\": \"Set lead status to in progress, created a task for first contact within 24 hours, and added a CRM note using all available facts.\"\n}",
+ "recorded_at": "2026-12-19T11:37:10+00:00"
+}

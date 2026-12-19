@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "e651abda973edee23fa8a01a55accd6cf3682fba688d0032afd4b822b1447f46",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Urgent Demo Follow-Up with Kai at Harborforge Health\",\n      \"body\": \"Kai, your contract ends this quarter and you are missing out on a massive 30% pipeline lift right now. Let's lock in your demo for next week before slots fill up and your competitors take the lead.\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Pushed aggressively for next week's demo, leveraging their Q4 contract expiration and promising a 30% pipeline lift to create maximum urgency.\"\n    },\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"IN_PROGRESS\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"notes\"\n  ],\n  \"rationale\": \"Kai wants a demo next week and has a contract ending this quarter, which provides high urgency. We are setting the lead status to IN_PROGRESS, scheduling a task with an aggressive persuasive follow-up message guaranteeing a 30% lift, and logging the rationale.\"\n}",
+ "recorded_at": "2026-12-19T11:38:29+00:00"
+}

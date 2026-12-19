@@ -1,0 +1,525 @@
+{
+ "prompt": "draft_v1",
+ "results": [
+  {
+   "id": "L0031",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0076",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0112",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0124",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0197",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0001",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0004",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0006",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0009",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0012",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0014",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0015",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0016",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0019",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0020",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0022",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0023",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0026",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0032",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0033",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0034",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0036",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0037",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0002",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0003",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0005",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0007",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0008",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0010",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0011",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0013",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0017",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0018",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0021",
+   "checks": {
+    "schema_valid": true,
+    "grounded": false,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 0.8,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0024",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0025",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0027",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0039",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0041",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  },
+  {
+   "id": "L0043",
+   "checks": {
+    "schema_valid": true,
+    "grounded": true,
+    "no_forbidden": true,
+    "routing_ok": true,
+    "task_if_hot": true
+   },
+   "score": 1.0,
+   "draft_source": "llm",
+   "error": null
+  }
+ ]
+}

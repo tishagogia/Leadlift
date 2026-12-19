@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "f8d8dc73dc674c06b7201b11a3ae9df6f05ee9f193dcff51bf3a9886e1fbf3b5",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Lena from Bluewave Retail downloaded content and is VP Marketing. Company size is 1200 in the media industry in AU. Notes indicate they are just researching options for now.\"\n    },\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"OPEN\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"company_size\",\n    \"industry\",\n    \"country\",\n    \"source\",\n    \"notes\"\n  ],\n  \"rationale\": \"The lead is routed to nurture due to researching status, so an open status and a CRM note are added using all available facts.\"\n}",
+ "recorded_at": "2026-12-19T11:36:16+00:00"
+}

@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "c8ffa88ce49dad20765d14638d385dab0e964fce42008f339033c1c892d954b5",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Follow up with Zane\",\n      \"body\": \"Hi Zane, I saw your demo request for Orbitstack Finance. As Head of Growth, you are likely focused on scaling operations in the logistics industry. I understand you need a HubSpot integration before buying, and I would love to discuss how we can support that. Let me know when you have time to connect.\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Lead is Zane, Head of Growth at Orbitstack Finance, a 1200 employee logistics company in NL. Source: demo_request. Requires HubSpot integration before purchasing.\"\n    },\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"OPEN\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"company_size\",\n    \"industry\",\n    \"country\",\n    \"source\",\n    \"notes\"\n  ],\n  \"rationale\": \"The lead requested a demo and has specific integration requirements, so an AE outreach task and CRM note were created while setting the status to open.\"\n}",
+ "recorded_at": "2026-12-19T11:35:04+00:00"
+}

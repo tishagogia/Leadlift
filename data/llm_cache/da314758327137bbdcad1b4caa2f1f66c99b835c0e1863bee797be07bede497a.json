@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "da314758327137bbdcad1b4caa2f1f66c99b835c0e1863bee797be07bede497a",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"OPEN\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Lead Tomas from Northwave Systems attended the webinar and requires a HubSpot integration before purchasing.\"\n    },\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Send nurture email to Tomas\",\n      \"body\": \"Hi Tomas, thank you for attending our webinar. Since you are the COO at Northwave Systems in DE and mentioned needing a HubSpot integration, I wanted to share some relevant resources for media companies of your size.\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"company_size\",\n    \"industry\",\n    \"country\",\n    \"source\",\n    \"notes\"\n  ],\n  \"rationale\": \"The lead is routed to nurture with a status of OPEN, and an initial task and note are created using all the provided facts.\"\n}",
+ "recorded_at": "2026-12-19T11:36:49+00:00"
+}

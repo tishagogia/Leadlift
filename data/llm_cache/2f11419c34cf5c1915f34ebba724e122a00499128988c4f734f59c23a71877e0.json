@@ -1,0 +1,6 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "prompt_hash": "2f11419c34cf5c1915f34ebba724e122a00499128988c4f734f59c23a71877e0",
+ "text": "{\n  \"actions\": [\n    {\n      \"action\": \"set_lead_status\",\n      \"lead_status\": \"OPEN\"\n    },\n    {\n      \"action\": \"add_note\",\n      \"body\": \"Vik from Brightgrid Logistics, Director of RevOps, asked about pricing for the team plan.\"\n    },\n    {\n      \"action\": \"create_task\",\n      \"subject\": \"Contact Vik regarding team plan pricing\",\n      \"body\": \"Reach out to Vik, Director of RevOps at Brightgrid Logistics, who inquired about pricing for the team plan.\"\n    }\n  ],\n  \"facts_used\": [\n    \"first_name\",\n    \"company\",\n    \"title\",\n    \"notes\"\n  ],\n  \"rationale\": \"Since the route is sdr and Vik asked about team plan pricing, an initial task and CRM note are created to follow up within 24 hours.\"\n}",
+ "recorded_at": "2026-12-19T11:35:11+00:00"
+}
