@@ -57,6 +57,10 @@ Code: `spikes/spike_07_llm/` (`schema.py`, `leads.py`, `providers.py`, `run.py`)
 - 2026-12-19 | 429 writes nothing | `HubSpotAdapter` retries creates after 429, assuming nothing was created (ADR 0003). | assumption | UNVERIFIED
 - 2026-12-19 | Email case | Adapter and SimCRM lower-case emails before upsert/hash. Whether HubSpot treats emails case-insensitively was not tested. | assumption | UNVERIFIED
 
+- 2026-12-19 | Marker search via adapter, live | `HubSpotAdapter.find_by_marker` (`POST /crm/v3/objects/tasks/search`, `CONTAINS_TOKEN` on `hs_task_body` with the full `[leadlift:<uuid>]` marker) found the new task within the 60 s polling window; a different marker found nothing. Same contract test passes on SimCRM (search lag modelled as 7 s by default). | `LEADLIFT_LIVE_HUBSPOT=1 pytest tests/test_crm_contract.py` (16/16) | VERIFIED (one run)
+- 2026-12-19 | Approval UI | Plain HTML served by FastAPI instead of React + Vite (ADR 0004, accepted by Tisha) to save disk space. | ADR 0004 | DECIDED
+- 2026-12-19 | Library sizes | PyYAML 6.0.5 (wheel 0.15 MB) + Hypothesis 6.177.1 (wheel 1 MB) grew `.venv` from 128 MB to 134 MB. | own measurement | VERIFIED
+
 ## Items to verify in Phase 0
 - ~~Which webhook path works on my HubSpot account~~ static-auth project app, yes (2026-12-17)
 - ~~Webhook signature scheme (v1 vs v3) and replay window~~ v3, 5 minutes (2026-12-17)
