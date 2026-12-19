@@ -6,8 +6,10 @@
 - HubSpot app type: new-platform static-auth project app (ADR 0002, accepted 2026-12-08), because legacy private apps can no longer be created
 - Spike 7 decision (2026-12-17): **accept PARTIAL**. Format is proven; the 503 "busy" failures become a design rule (async LLM calls, retry, fallback provider, lead processing never waits on the AI). Groq stays an optional later add-on.
 - Client secret tab: Tisha does not remember; not recorded. It works (v3 signatures verified), so this item is closed.
-- ADR 0003 (DB-first idempotency) written 2026-12-17, status **Proposed**, waiting for Tisha's decision.
-- Next action: Tisha accepts or rejects ADR 0003; then the Phase 0 report (`docs/phase-reports/phase-0.md`), when Tisha says so.
+- ADR 0003 (DB-first idempotency) **Accepted** by Tisha 2026-12-17.
+- **Phase 0 DONE 2026-12-17**; report: `docs/phase-reports/phase-0.md`.
+- Working mode changed 2026-12-17 (see CLAUDE.md "Update" line): build phase by phase, Claude writes [LEARN] code and explains after, local Postgres 18.
+- Phase 1 in progress: **P1.1 done 2026-12-17**. Next: P1.2 (database models + migration) — waiting for Tisha to create the local Postgres user/databases and add `DATABASE_URL` / `TEST_DATABASE_URL` to `.env`.
 
 ## P0.3 history (paused 2026-12-10, finished 2026-12-17)
 Done:
@@ -34,6 +36,8 @@ To resume (steps left):
 ## Completed tasks
 | Date | Phase.Task | What was done | Tests | Suggested commit message |
 |---|---|---|---|---|
+| 2026-12-17 | P1.1 | Project skeleton: pyproject (deps, ruff, pytest), `src/leadlift` with FastAPI `/health` and settings (secrets as SecretStr), `.venv`, pre-commit (ruff + gitleaks), GitHub Actions CI (lint, tests with Postgres 18 service, gitleaks). Local Postgres 18 instead of docker-compose (Tisha's choice) | 2 new pytest PASS, 41 spike PASS, ruff clean, all pre-commit hooks PASS | several small commits |
+| 2026-12-17 | P0 end | Phase 0 report, ADR 0003 accepted, working-mode update in CLAUDE.md | docs only | several small commits |
 | 2026-12-17 | P0.4 | Spike 7: provider interface (Gemini/Groq/Ollama), Pydantic proposal schema, 5 fake leads, 20-call runner; results in decisions.md and spikes/README.md | 41 offline pytest PASS (24 new); live: 14/14 answers valid, 6/20 calls lost to HTTP 503 -> PARTIAL | `Add LLM structured-output spike 7 with provider interface` |
 | 2026-12-17 | P0.3 | Webhook spikes 4 and 5 run live; results, v3 algorithm and ngrok free limits in decisions.md and spikes/README.md | 17 offline pytest PASS; live run: 3 requests / 4 events, 3/3 v3 signatures valid | `Record HubSpot webhook spike 4 and 5 results` |
 | 2026-12-10 | P0.2 | CRM spikes 1, 2, 3, 6 scripts + helper; results in decisions.md and spikes/README.md | 3 offline pytest PASS; spikes 1, 2, 6 PASS, 3 PARTIAL (indexing delay) | `Add HubSpot CRM spikes 1, 2, 3 and 6 with results` |
